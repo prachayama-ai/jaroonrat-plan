@@ -1,0 +1,1347 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>แผนโตเพจรับสร้างบ้านพะเยา</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;700&family=Sarabun:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f5f3ee,#0a1020);--card:light-dark(#ffffff,#111a2e);--ink:light-dark(#121826,#e9edf5);--mute:light-dark(#5a6272,#a5afc3);
+--blue:light-dark(#0d3a9c,#8db0ff);--navy:#0b2f80;--navy2:#081f57;--gold:light-dark(#a86e05,#f2bd4a);--goldf:#f2bd4a;--line:light-dark(#e2ddd2,#24304a);
+--soft:light-dark(#eef2fb,#16223d);--warm:light-dark(#fff4dc,#33260a);--ok:light-dark(#166534,#7fdc9e);--okb:light-dark(#e5f5ea,#10301c);--bad:light-dark(#b42318,#ff8f80);--badb:light-dark(#fde6e2,#3d1611)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Sarabun,"Noto Sans Thai",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Kanit,Sarabun,sans-serif;line-height:1.2;margin:0 0 .45em;font-weight:500}
+h1{font-size:clamp(32px,4.6vw,52px);font-weight:700}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:700}
+h3{font-size:21px}
+h4{font-size:17px;font-weight:500}
+p{margin:0 0 .85em;max-width:76ch}
+a{color:var(--blue)}
+img{max-width:100%;height:auto;display:block}
+button{font:600 15px Sarabun,sans-serif;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--blue)}
+:focus-visible{outline:3px solid var(--goldf);outline-offset:2px}
+.topbar{background:var(--navy2);color:#fff;padding:12px max(3vw,16px);display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.topbar b{font-family:Kanit,sans-serif;font-weight:500;font-size:18px}
+.topbar span{color:#b9c8ee;font-size:14px}
+.shell{display:grid;grid-template-columns:280px minmax(0,1fr);min-height:100vh}
+.side{background:var(--navy);color:#fff;padding:20px 14px;position:sticky;top:0;height:100vh;overflow-y:auto}
+.side a{display:flex;gap:10px;align-items:center;color:#dbe5ff;text-decoration:none;padding:9px 12px;border-radius:10px;font-size:16px;line-height:1.3;min-height:44px}
+.side a:hover{background:rgba(255,255,255,.08)}
+.side a.on{background:var(--goldf);color:#0b2f80;font-weight:700}
+.side a i{font-style:normal;font-family:Kanit,sans-serif;font-size:13px;min-width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.12)}
+.side a.on i{background:#0b2f80;color:var(--goldf)}
+.side small{display:block;color:#9fb3e6;font-size:13px;margin:14px 12px 6px}
+.side small:first-child{margin-top:0}
+main{padding:0 0 40px}
+.topic{display:none}
+.topic.show{display:block}
+.thead{background:var(--navy);color:#fff;padding:clamp(28px,4vw,52px) max(4vw,16px) clamp(24px,3vw,40px)}
+.thead .k{color:var(--goldf);font-weight:700;margin-bottom:.3em;font-size:15px}
+.thead p{color:#d5e0ff;font-size:18px}
+.thead .goal{display:inline-block;background:rgba(255,255,255,.1);border-radius:10px;padding:8px 14px;color:#fff;font-size:16px;margin-top:6px}
+.thead .goal b{color:var(--goldf)}
+.body{padding:clamp(22px,3vw,40px) max(4vw,16px);max-width:1240px}
+.lead{font-size:18px;max-width:80ch}
+.sec{margin-bottom:38px}
+.sec>h3{border-bottom:2px solid var(--line);padding-bottom:8px;margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.note{font-size:14px;color:var(--mute)}
+.pill{display:inline-block;font-size:13px;font-weight:700;padding:2px 10px;border-radius:999px;background:var(--soft);color:var(--blue);margin:0 4px 6px 0}
+.pill.gold{background:var(--warm);color:var(--gold)}
+.pill.ok{background:var(--okb);color:var(--ok)}
+.pill.bad{background:var(--badb);color:var(--bad)}
+ul,ol{padding-left:1.25em;margin:.3em 0 .6em}
+li{margin-bottom:.4em}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.steps>li{counter-increment:s;position:relative;padding:0 0 20px 56px;margin:0}
+.steps>li::before{content:counter(s);position:absolute;left:0;top:0;width:38px;height:38px;border-radius:50%;background:var(--navy);color:var(--goldf);font:700 17px/38px Kanit,sans-serif;text-align:center}
+.steps>li::after{content:"";position:absolute;left:18px;top:42px;bottom:4px;width:2px;background:var(--line)}
+.steps>li:last-child::after{display:none}
+.steps>li>b:first-child{display:block;font-family:Kanit,sans-serif;font-weight:500;font-size:18px;margin-bottom:2px}
+.howto{background:var(--soft);border-radius:12px;padding:12px 14px;margin-top:8px;font-size:16px}
+.howto ol,.howto ul{margin:0}
+.cost{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.cost span{font-size:14px;border-radius:8px;padding:3px 10px;background:var(--warm);color:var(--gold);font-weight:700}
+.cost span.r{background:var(--okb);color:var(--ok)}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.kpi b{display:block;font:700 clamp(26px,3vw,36px)/1.1 Kanit,sans-serif;color:var(--blue)}
+.kpi span{font-size:14px;color:var(--mute)}
+.ex{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.clip{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;height:100%}
+.clip .im{position:relative;aspect-ratio:9/16;background:#0b2f80;overflow:hidden}
+.clip .im img{width:100%;height:100%;object-fit:cover}
+.clip .v{position:absolute;left:8px;bottom:8px;background:rgba(0,0,0,.72);color:#fff;font:700 15px Kanit,sans-serif;padding:3px 10px;border-radius:8px}
+.clip .f{position:absolute;left:8px;top:8px;background:var(--goldf);color:#0b2f80;font:500 13px Kanit,sans-serif;padding:2px 9px;border-radius:8px}
+.clip .tx{padding:12px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.clip .pg{font-size:14px;color:var(--mute);line-height:1.35}
+.clip .cap{font-size:15px;line-height:1.45}
+.clip .les{font-size:14px;background:var(--warm);border-radius:8px;padding:6px 9px;line-height:1.45}
+.clip .ln{display:flex;gap:8px;margin-top:auto;padding-top:4px}
+.clip .ln a{flex:1;text-align:center;text-decoration:none;font-weight:700;font-size:14px;border-radius:9px;padding:9px 6px;min-height:40px}
+.clip .ln a.w{background:var(--navy);color:#fff}
+.clip .ln a.p{background:var(--soft);color:var(--blue)}
+.rgn{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:30px 0 12px}
+.rgn h3{margin:0}
+.rgn .ins{flex-basis:100%;background:var(--card);border-left:4px solid var(--goldf);padding:10px 14px;border-radius:0 10px 10px 0;font-size:16px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;flex-wrap:wrap}
+.chips a{flex:none;text-decoration:none;padding:8px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink);font-size:15px}
+.shot{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);align-self:start}
+.mk{position:absolute;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:50%;background:#e11d48;color:#fff;font:700 15px/30px Kanit,sans-serif;text-align:center;box-shadow:0 0 0 3px #fff}
+.mklist{list-style:none;padding:0;margin:0}
+.mklist li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px;margin-bottom:14px}
+.mklist li>span{width:30px;height:30px;border-radius:50%;background:#e11d48;color:#fff;font:700 15px/30px Kanit,sans-serif;text-align:center}
+.mini{display:grid;grid-template-columns:90px minmax(0,1fr);gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.mini img{border-radius:8px;aspect-ratio:9/16;object-fit:cover}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr);gap:10px;align-items:center}
+.vs .arrow{font:700 28px Kanit,sans-serif;color:var(--gold);text-align:center}
+.vs .card img{border-radius:10px;aspect-ratio:9/16;object-fit:cover;max-height:340px;margin:0 auto 10px}
+.ct{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin-bottom:22px}
+.ct-h{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.ct-h h3{margin:0}
+.ct .g2{align-items:start}
+.ct .ex{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.ct .clip .tx{padding:8px 10px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15.5px;background:var(--card);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:Kanit,sans-serif;font-weight:500;color:#fff;background:var(--navy);font-size:15px}
+td.n{white-space:nowrap;font-weight:700}
+.wk{font-family:Kanit,sans-serif;font-weight:500;margin:22px 0 10px;font-size:19px}
+.wk span{color:var(--mute);font-size:15px}
+.cal{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.cal .c{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:15px;line-height:1.45;display:flex;flex-direction:column;gap:4px}
+.cal .c b{font-size:13px;color:var(--mute);font-weight:600}
+.cal .c i{font-style:normal;font-size:12.5px;font-weight:700;padding:0 7px;border-radius:6px;align-self:flex-start}
+.cal .c i.r{background:var(--soft);color:var(--blue)}
+.cal .c i.p{background:var(--warm);color:var(--gold)}
+.cal .c a{font-size:13.5px;margin-top:auto}
+.copy{display:flex;gap:10px;align-items:flex-start;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}
+.copy q{quotes:none;font-weight:600;white-space:pre-line}
+.copy button{flex:none}
+.phone{max-width:340px;margin:0 auto;background:#0b2f80;border-radius:36px;padding:14px;box-shadow:0 20px 40px rgba(8,31,87,.35)}
+.scr{background:#fff;border-radius:26px;overflow:hidden;color:#111}
+.scr .hd{background:#f1f3f7;padding:12px 16px;display:flex;gap:10px;align-items:center;border-bottom:1px solid #e3e6ec}
+.scr .hd .av{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#0b2f80,#f2bd4a)}
+.scr .hd b{font-size:14px;line-height:1.2}
+.scr .hd small{display:block;color:#16a34a;font-size:12px}
+.scr .ms{padding:14px 12px;display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:1.45}
+.bub{max-width:82%;padding:8px 12px;border-radius:16px}
+.bub.u{align-self:flex-end;background:#0866ff;color:#fff;border-bottom-right-radius:4px}
+.bub.b{align-self:flex-start;background:#eef0f4;border-bottom-left-radius:4px}
+.qr{display:flex;flex-wrap:wrap;gap:6px}
+.qr span{border:1px solid #0866ff;color:#0866ff;border-radius:999px;padding:3px 10px;font-size:12.5px}
+.road{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.road div{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--navy);border-radius:12px;padding:12px 14px}
+.road div:nth-child(5){border-top-color:#fe2c55}
+.road b{font-family:Kanit,sans-serif;font-weight:500;display:block;font-size:17px}
+.road span{font-size:13.5px;color:var(--mute);display:block;margin-bottom:4px}
+.road p{font-size:15px;margin:0}
+.tcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.tcards a{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.tcards a:hover{border-color:var(--blue)}
+.tcards b{font-family:Kanit,sans-serif;font-weight:500;font-size:18px;display:block;color:var(--blue)}
+.tcards span{font-size:14.5px;color:var(--mute)}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px;align-items:center}
+.hero svg{width:100%;height:auto}
+.nextprev{display:flex;justify-content:space-between;gap:12px;margin-top:30px;flex-wrap:wrap}
+.nextprev a{flex:1;min-width:200px;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;color:var(--ink)}
+.nextprev a span{display:block;font-size:13px;color:var(--mute)}
+.nextprev a b{font-family:Kanit,sans-serif;font-weight:500;color:var(--blue)}
+.nextprev a.nx{text-align:right}
+.map{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:center}
+.crop{border:1px solid var(--line);border-radius:10px;background-color:#fff;background-repeat:no-repeat;margin:10px 0 4px;max-width:560px}
+.crop+small{display:block;font-size:13px;color:var(--mute);margin-bottom:6px}
+mark{background:linear-gradient(transparent 52%,light-dark(#ffd76a,#7a5a0c) 52%);color:inherit;padding:0 1px;border-radius:2px}
+.todo{background:light-dark(#e7f6ec,#0f2c1a);border:2px solid light-dark(#34a463,#2f8a55);border-radius:14px;padding:14px 18px;margin-bottom:28px}
+.todo h4{color:var(--ok);margin:0 0 8px;display:flex;gap:8px;align-items:center}
+.todo h4::before{content:"";width:12px;height:12px;border-radius:3px;background:light-dark(#34a463,#5fd08c)}
+.todo ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 18px}
+.todo li{position:relative;padding-left:26px;margin:0;font-weight:600}
+.todo li::before{content:"";position:absolute;left:0;top:.35em;width:15px;height:15px;border:2px solid light-dark(#34a463,#5fd08c);border-radius:4px;background:var(--card)}
+.todo .dl{font-weight:400;color:var(--mute);font-size:14px;margin-top:8px}
+.side .gh{display:flex;gap:10px;align-items:center;color:var(--goldf);font:500 15px Kanit,sans-serif;margin:16px 6px 4px}
+.side .gh:first-child{margin-top:0}
+.side .gh b{min-width:26px;height:26px;border-radius:8px;background:var(--goldf);color:#0b2f80;display:grid;place-items:center;font-size:14px}
+.side a i{border-radius:7px;min-width:30px;font-size:12px}
+.sect{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.sect>div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;border-top:5px solid var(--navy)}
+.sect h4{display:flex;gap:10px;align-items:center;font-size:19px}
+.sect h4 b{min-width:30px;height:30px;border-radius:9px;background:var(--navy);color:var(--goldf);display:grid;place-items:center}
+.sect a{display:block;text-decoration:none;padding:5px 0;border-bottom:1px dashed var(--line)}
+.sect a:last-child{border:0}
+.sect p{font-size:15px;color:var(--mute);margin:0 0 6px}
+.gantt{display:grid;grid-template-columns:200px repeat(5,minmax(0,1fr));gap:4px;font-size:14.5px;min-width:640px}
+.gantt>div{padding:6px 8px}
+.gantt .h{font:500 14px Kanit,sans-serif;background:var(--navy);color:#fff;border-radius:6px;text-align:center}
+.gantt .r{font-weight:600}
+.gantt .b{border-radius:6px;background:var(--soft)}
+.gantt .b.on{background:var(--navy);color:var(--goldf);font-size:12.5px}
+.gantt .b.gd{background:var(--goldf);color:#0b2f80;font-size:12.5px}
+.gantt .b.tt{background:#fe2c55;color:#fff;font-size:12.5px}
+.usp{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.usp div{background:var(--navy);color:#fff;border-radius:14px;padding:14px 16px}
+.usp b{font:500 18px Kanit,sans-serif;color:var(--goldf);display:block;margin-bottom:4px}
+.usp span{font-size:15px;color:#d5e0ff}
+.sell{background:var(--warm);border:2px solid var(--goldf);border-radius:14px;padding:14px 18px}
+.sell h4{color:var(--gold);margin:0 0 6px;font-size:15px}
+.sell p{font:500 19px/1.4 Kanit,sans-serif;margin:0 0 6px;color:var(--ink)}
+.sell ul{margin:0;padding-left:1.1em;font-size:15.5px}
+.boxes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-bottom:30px}
+.boxes .todo{margin:0}
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.svc .sv{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:16/10;background:#0b2f80;color:#fff;display:flex;flex-direction:column;justify-content:flex-end}
+.svc .sv img,.svc .sv svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.svc .sv::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,16,40,0) 30%,rgba(6,16,40,.88) 100%)}
+.svc .sv .t{position:relative;z-index:1;padding:18px 22px}
+.svc .sv .tag{display:inline-block;font:600 12px Kanit,sans-serif;letter-spacing:.06em;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:2px 10px;margin-bottom:8px}
+.svc .sv h3{color:#fff;font-size:clamp(20px,2.2vw,26px);margin:0 0 4px}
+.svc .sv p{color:#dfe6f5;font-size:15px;margin:0;line-height:1.5}
+.svc .sv small{display:block;color:#f2bd4a;font-size:13px;margin-top:6px}
+.styles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.styles .st{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:3/4;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;background:#0b2f80}
+.styles .st img,.styles .st svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.styles .st::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(5,12,30,.9) 100%)}
+.styles .st .t{position:relative;z-index:1;padding:14px 16px}
+.styles .st b{font:600 18px/1.25 Kanit,sans-serif;display:block}
+.styles .st p{font-size:13.5px;line-height:1.45;color:#dfe6f5;margin:4px 0 0}
+.styles .st .bd{position:absolute;top:10px;left:10px;z-index:1;font:500 12px Kanit,sans-serif;padding:2px 9px;border-radius:999px;background:#f2bd4a;color:#0b2f80}
+.styles .st .bd.il{background:rgba(255,255,255,.85);color:#0b2f80}
+.styles .st .cd{position:absolute;top:10px;right:10px;z-index:1;font:600 12px Kanit,sans-serif;padding:2px 8px;border-radius:6px;background:rgba(0,0,0,.55)}
+.gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:auto auto;gap:10px}
+.gal figure{margin:0;position:relative;border-radius:14px;overflow:hidden;background:#ddd}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figure:first-child{grid-row:span 2}
+.gal figcaption{position:absolute;left:8px;bottom:8px;background:rgba(0,0,0,.62);color:#fff;font-size:12.5px;padding:2px 8px;border-radius:6px}
+.kn{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.kn>div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;border-top:5px solid var(--navy)}
+.kn h4{font-size:18px;margin-bottom:4px}
+.kn .sub{font-size:14px;color:var(--mute);margin-bottom:8px}
+.kn ol{padding-left:1.2em;margin:0;font-size:15px}
+.kn li{margin-bottom:8px}
+.kn li b{display:block;font-weight:700}
+.kn li span{color:var(--mute);font-size:14px}
+.lib-f{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.lib-f button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.lib-f input{font:15px Sarabun,sans-serif;min-height:44px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);flex:1;min-width:200px}
+@media(max-width:1000px){.kn{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.boxes,.svc{grid-template-columns:minmax(0,1fr)}.lib .row{grid-template-columns:minmax(0,1fr) 90px 90px}.lib .th{grid-column:1/-1}}
+@media(max-width:520px){.styles,.kn{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.gal{grid-template-columns:1fr 1fr}.gal figure:first-child{grid-column:span 2;grid-row:auto}}
+.lib{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.lc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:12px}
+.lc .lh{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.lc .lh b{font:600 18px/1.3 Kanit,sans-serif;display:block}
+.lc .lh span{font-size:14px;color:var(--mute)}
+.lc .lh a{flex:none;font-weight:700;font-size:14px;text-decoration:none;background:var(--soft);color:var(--blue);border-radius:9px;padding:8px 12px}
+.lc .nums{display:flex;gap:8px;flex-wrap:wrap}
+.lc .nums span{background:var(--soft);border-radius:8px;padding:3px 10px;font-size:13.5px}
+.lc .nums b{font:600 15px Kanit,sans-serif;color:var(--blue)}
+.lc .lth{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.lc .lth a{position:relative;display:block;border-radius:10px;overflow:hidden;background:#0b2f80}
+.lc .lth img{width:100%;aspect-ratio:9/16;object-fit:cover}
+.lc .lth a span{position:absolute;left:6px;bottom:6px;background:rgba(0,0,0,.72);color:#fff;font:600 13px Kanit,sans-serif;padding:2px 8px;border-radius:6px}
+.lc .case p{margin:0 0 8px;font-size:15px;line-height:1.55}
+.lc .case b{color:var(--navy);font-family:Kanit,sans-serif;font-weight:500;margin-right:4px}
+.lc .case p.use{background:var(--warm);border-radius:10px;padding:8px 11px;margin:0}
+.lc .case p.use b{color:var(--gold)}
+@media(max-width:860px){.lib{grid-template-columns:minmax(0,1fr)}}
+.jrtg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.3fr);gap:16px;align-items:stretch}
+@media(max-width:860px){.jrtg{grid-template-columns:repeat(3,minmax(0,1fr))}.jrtg>.card{grid-column:1/-1}}
+@media(max-width:520px){.jrtg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tt .thead{background:#111}
+.tt .thead .k{color:#25f4ee}
+@media(max-width:1000px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.road{grid-template-columns:repeat(2,minmax(0,1fr))}.cal{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){
+ .shell{grid-template-columns:minmax(0,1fr)}
+ .side{position:sticky;top:0;z-index:20;height:auto;display:flex;overflow-x:auto;gap:6px;padding:8px 10px}
+ .side small{display:none}
+ .side .gh{flex:none;margin:0 0 0 10px;align-self:center}
+ .side .gh:first-child{margin-left:0}
+ .side .gh span{display:none}
+ .side a{flex:none;padding:8px 12px;font-size:15px}
+ .g2,.g3,.hero,.vs,.map{grid-template-columns:minmax(0,1fr)}
+ .vs .arrow{transform:rotate(90deg)}
+}
+@media(max-width:520px){.g4,.road,.cal{grid-template-columns:minmax(0,1fr)}.ex{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.clip .tx{padding:10px}.ct{padding:16px}}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 10px;padding-inline-start:8.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute);font-weight:600}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div class="topbar"><b>จรูญรัตนคอนสตรัคชั่น พะเยา · แผนโตเพจ Facebook</b><span>ข้อมูลเพจและคลิปตัวอย่าง ดึงวันที่ 18 ธ.ค. 2569</span></div>
+<div class="shell">
+<nav class="side" id="side" aria-label="หัวข้อ"></nav>
+<main>
+
+<!-- ================= OVERVIEW ================= -->
+<section class="topic" id="overview" data-t="บทสรุปแผน" data-g="1">
+ <div class="thead">
+  <div class="hero">
+   <div>
+    <div class="k">ภาพรวมแผน 90 วัน ม.ค. ถึง มี.ค. 2570</div>
+    <h1>มีงานจริงให้ถ่ายเยอะ แต่คลิปยังไม่ได้เล่าเรื่อง</h1>
+    <p>แผนนี้ทำจากการเปิดดูเพจของจรูญรัตนเอง แล้วเทียบกับเพจรับสร้างบ้านอีก 36 เพจ ทั้งในพะเยา ภาคเหนือ และภาคอื่น สิ่งที่เห็นคือจรูญรัตนมีหน้างานจริงให้ถ่ายตลอด งานก็ดูเรียบร้อย แต่คลิปที่ลงยังเป็นภาพหน้างานอย่างเดียว ไม่มีใครพูด ไม่บอกว่าเป็นบ้านของใคร อยู่อำเภอไหน ใช้งบประมาณเท่าไหร่ คนที่เลื่อนผ่านเลยไม่มีเหตุให้หยุดดู Reels 10 ตัวล่าสุดจึงได้กันตัวละราว <b style="color:#f2bd4a">347 วิว</b></p>
+    <p>ส่วนที่น่าสนใจคือในพะเยายังไม่มีเพจรับสร้างบ้านเจ้าไหนทำออนไลน์ได้โดดเด่น คลิปที่ดีที่สุดของคู่แข่งในจังหวัดได้ราว 2,000 วิว ขณะที่เพจฝั่งเชียงรายซึ่งถ่ายงานแบบเดียวกันแต่เล่าเรื่องได้ ทำได้ตั้งแต่หลักหมื่นไปจนถึงหลักล้านวิว ถ้าเริ่มทำจริงจังตั้งแต่ตอนนี้ จรูญรัตนมีโอกาสเป็นชื่อแรกที่คนพะเยานึกถึงเวลาคิดจะสร้างบ้าน</p>
+    <span class="goal">เป้าหมายภายในสิ้น มี.ค. 2570: ผู้ติดตาม <b>2,500 คน</b> และมีคนทักถามงาน <b>30 แชทต่อเดือน</b></span>
+   </div>
+   <svg viewBox="0 0 520 360" role="img" aria-label="ภาพบ้านครึ่งหนึ่งกำลังสร้าง ครึ่งหนึ่งเสร็จแล้ว พร้อมแถบความคืบหน้า">
+    <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1747b5"/><stop offset="1" stop-color="#0b2f80"/></linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a3f4a"/><stop offset="1" stop-color="#22262e"/></linearGradient>
+    <clipPath id="rh"><rect x="262" y="0" width="300" height="400"/></clipPath><clipPath id="lh"><rect x="0" y="0" width="262" height="400"/></clipPath></defs>
+    <rect width="520" height="360" rx="18" fill="url(#sky)"/>
+    <circle cx="440" cy="66" r="32" fill="#f2bd4a" opacity=".9"/>
+    <path d="M0 236 Q120 190 240 218 T520 206 V360 H0Z" fill="#2a5ad0" opacity=".5"/>
+    <path d="M0 266 Q160 236 300 258 T520 248 V360 H0Z" fill="#163f9e"/>
+    <rect x="0" y="288" width="520" height="72" fill="#0a2466"/>
+    <g clip-path="url(#rh)"><rect x="80" y="166" width="380" height="124" fill="#f4efe6"/><rect x="80" y="166" width="380" height="16" fill="#e2d9c8"/>
+     <path d="M58 172 L270 80 L482 172Z" fill="url(#roof)"/><path d="M270 80 L482 172 L470 172 L270 88Z" fill="#555c69"/>
+     <rect x="300" y="202" width="56" height="44" rx="3" fill="#7fb3ff" stroke="#c8a36a" stroke-width="4"/><line x1="328" y1="202" x2="328" y2="246" stroke="#c8a36a" stroke-width="3"/>
+     <rect x="384" y="200" width="46" height="90" rx="3" fill="#a06a3a"/><circle cx="420" cy="248" r="3" fill="#f2bd4a"/></g>
+    <g clip-path="url(#lh)"><rect x="80" y="280" width="200" height="12" fill="#9aa3b2"/>
+     <g fill="#c9ccd3"><rect x="88" y="170" width="14" height="112"/><rect x="170" y="170" width="14" height="112"/><rect x="250" y="170" width="14" height="112"/></g>
+     <rect x="80" y="164" width="190" height="12" fill="#c9ccd3"/><path d="M58 172 L270 80" stroke="#c8a36a" stroke-width="8"/>
+     <g stroke="#c8a36a" stroke-width="5"><line x1="110" y1="150" x2="110" y2="166"/><line x1="160" y1="128" x2="160" y2="166"/><line x1="210" y1="106" x2="210" y2="166"/></g>
+     <g stroke="#f2bd4a" stroke-width="3" fill="none"><line x1="60" y1="140" x2="60" y2="288"/><line x1="140" y1="140" x2="140" y2="288"/><line x1="60" y1="200" x2="140" y2="200"/><line x1="60" y1="250" x2="140" y2="250"/><line x1="60" y1="200" x2="140" y2="250"/></g></g>
+    <line x1="262" y1="70" x2="262" y2="294" stroke="#f2bd4a" stroke-width="2" stroke-dasharray="6 6"/>
+    <g font-family="Kanit,sans-serif" font-size="15" fill="#fff"><text x="20" y="36">ถ่ายทุกงวดงานเก็บไว้</text><text x="296" y="36" fill="#f2bd4a">วันส่งมอบ คลิปที่คนดูมากสุด</text></g>
+    <rect x="20" y="314" width="480" height="20" rx="10" fill="#f2bd4a"/>
+    <g font-family="Kanit,sans-serif" font-size="13" fill="#0b2f80"><text x="34" y="329">ฐานราก</text><text x="150" y="329">โครงสร้าง</text><text x="270" y="329">หลังคา</text><text x="404" y="329">ส่งมอบ 100%</text></g>
+   </svg>
+  </div>
+ </div>
+ <div class="body">
+  <div class="g4 sec">
+   <div class="kpi"><b>568</b><span>ผู้ติดตามเพจตอนนี้</span></div>
+   <div class="kpi"><b>347</b><span>วิวต่อ Reel โดยเฉลี่ย (ค่ากลางของ 10 ตัวล่าสุด)</span></div>
+   <div class="kpi"><b>2,000</b><span>วิวสูงสุดที่เพจรับสร้างบ้านในพะเยาทำได้</span></div>
+   <div class="kpi"><b>2.1 ล้าน</b><span>วิวคลิปความรู้สั้นๆ ของเพจรับสร้างบ้านในเชียงราย</span></div>
+  </div>
+  <div class="sec">
+   <h3>สิ่งที่พบจากการสำรวจ</h3>
+   <div class="g3">
+    <div class="card"><span class="pill bad">ปัญหา</span><h4>คลิปไม่มีเรื่องเล่า</h4><p style="margin:0">Reels ทั้ง 10 ตัวเป็นภาพงานหน้างาน แคปชันมีแค่ชื่องานกับแฮชแท็ก ไม่มีคนพูด ไม่มีชื่อเจ้าของบ้าน อำเภอ หรืองบ คลิปจึงได้กันตัวละราว 347 วิว และยังไม่มีคนทักมาจากคลิป</p></div>
+    <div class="card"><span class="pill gold">โอกาส</span><h4>ตลาดออนไลน์ในพะเยายังว่าง</h4><p style="margin:0">เพจรับสร้างบ้านในพะเยา 7 เพจที่สำรวจ ยังไม่มีเจ้าไหนทำคลิปได้เกิน 2,000 วิว ใครทำสม่ำเสมอก่อนมีโอกาสเป็นชื่อแรกที่คนในจังหวัดนึกถึง</p></div>
+    <div class="card"><span class="pill ok">หลักฐาน</span><h4>เพจภาคเหนือทำได้จริง</h4><p style="margin:0">เพจในเชียงรายที่ถ่ายงานแบบเดียวกันแต่เล่าเรื่องเป็น ได้ตั้งแต่หลักหมื่นจนถึง 2.1 ล้านวิว แปลว่าปัญหาไม่ได้อยู่ที่พื้นที่หรือขนาดเพจ แต่อยู่ที่วิธีเล่า</p></div>
+   </div>
+  </div>
+  <div class="sec">
+   <h3>กลยุทธ์หลัก 3 ข้อ</h3>
+   <div class="g3">
+    <div class="card" style="border-top:5px solid var(--goldf)"><h4>เล่างานจริงให้เป็นเรื่อง</h4><p style="margin:0">ใช้งานที่มีอยู่แล้วทุกวัน มาทำเป็นซีรีส์บ้านลูกค้า คลิปส่งมอบ และคลิปความรู้ ทุกคลิปบอกชื่อเจ้าของบ้าน อำเภอ ขนาด และงบ ไม่ต้องเพิ่มต้นทุนการถ่ายมาก</p></div>
+    <div class="card" style="border-top:5px solid var(--goldf)"><h4>เจาะเฉพาะพื้นที่ที่รับงาน</h4><p style="margin:0">ยิงแอดเฉพาะพะเยาและจังหวัดรอบข้าง ร่วมกับป้ายหน้าไซต์และร้านวัสดุ ให้ได้ผู้ติดตามที่เป็นลูกค้าได้จริง ไม่ใช่ตัวเลขจากทั่วประเทศ</p></div>
+    <div class="card" style="border-top:5px solid var(--goldf)"><h4>ตอบเร็ว ติดตามทุกราย</h4><p style="margin:0">ใช้บอทตอบทันทีด้วยระบบรหัสแบบบ้าน แล้วจดทุกแชทลงสมุดลูกค้า เพื่อให้รู้ว่าเงินแอดแต่ละบาทได้งานกลับมาเท่าไหร่</p></div>
+   </div>
+  </div>
+  <div class="sec">
+   <h3>ลำดับการทำ</h3>
+   <p class="lead">ทำเรียงตามช่วงเวลา เพราะแต่ละขั้นต้องใช้ผลของขั้นก่อนหน้า ถ้ายิงแอดตั้งแต่หน้าเพจยังไม่พร้อมและยังไม่รู้ว่าคลิปแบบไหนคนชอบ เงินส่วนใหญ่จะหมดไปกับการลองผิดลองถูก</p>
+   <div class="road">
+    <div><span>21 ถึง 31 ธ.ค. 2569</span><b>จัดหน้าเพจ</b><p>แก้ชื่อ หมวดหมู่ ลิงก์ เปิด LINE ตั้งบอทตอบแชทแบบฟรี และขอรีวิวจากลูกค้าเก่า</p></div>
+    <div><span>ม.ค. 2570</span><b>ลงคลิปสม่ำเสมอ</b><p>Reels สัปดาห์ละ 3 ตัวตามปฏิทิน บูสต์เล็กน้อยเพื่อดูว่าคลิปไหนคนดูจริง</p></div>
+    <div><span>ก.พ. 2570</span><b>แอดเพิ่มผู้ติดตาม</b><p>เอาคลิปที่คนดูเยอะไปยิงแอดหาคนในภาคเหนือ พร้อมเริ่มซีรีส์บ้านลูกค้า</p></div>
+    <div><span>มี.ค. 2570</span><b>แอดหาลูกค้า</b><p>ยิงแอดให้คนทักแชท และยิงซ้ำหาคนที่เคยดูคลิปไปแล้ว</p></div>
+    <div><span>ตั้งแต่ เม.ย. 2570</span><b>เปิด TikTok</b><p>นำคลิปแนวตั้งที่สะสมไว้ไปลง TikTok ไม่ต้องถ่ายใหม่</p></div>
+   </div>
+  </div>
+  <div class="sec">
+   <h3>เนื้อหาในแผนนี้ 6 ส่วน</h3>
+   <p class="lead">อ่านเรียงจากส่วนที่ 1 ถึง 6 ได้เหมือนเอกสารเสนองาน หรือกดเฉพาะหัวข้อที่ต้องการจากเมนูด้านซ้าย (ในมือถือเป็นแถบด้านบน) ทุกหัวข้อมีกล่องสีเขียว "สิ่งที่ต้องทำ" อยู่ด้านบน ตัวเลขสำคัญจะมีแถบสีเหลืองเน้นไว้</p>
+   <div class="sect" id="tcards"></div>
+  </div>
+ </div>
+</section>
+
+<!-- ================= AUDIT ================= -->
+<section class="topic" id="audit" data-t="ตรวจหน้าเพจ" data-g="1">
+ <div class="thead"><div class="k">ตรวจหน้าเพจและวิธีแก้</div><h2>7 จุดที่ควรแก้ก่อนเริ่มลงคลิปจริง</h2><p>คนที่เห็นคลิปแล้วสนใจ จะกดเข้ามาดูหน้าเพจเป็นอย่างแรก ถ้าเห็นว่ายังไม่มีรีวิวเลย ลิงก์กดไม่ได้ หรือโพสต์ล่าสุดเป็นป้ายโฆษณา ความเชื่อใจจะลดลงทันที ทุกข้อในหน้านี้ทำเองได้ ใช้เวลารวมไม่เกินครึ่งวัน และไม่เสียเงิน</p><span class="goal">ควรทำให้เสร็จภายใน <b>31 ธ.ค. 2569</b></span></div>
+ <div class="body">
+  <div class="sec">
+   <h3>หน้าเพจตอนนี้</h3>
+   <p>ภาพหน้าเพจวันที่ 18 ธ.ค. 2569 หมุดสีแดงวางไว้ข้างจุดที่ควรปรับ รายละเอียดแต่ละจุดอยู่ใต้ภาพ</p>
+   <div class="shot" id="shot"><img src="img/jrt_page.jpg" alt="ภาพหน้าเพจจรูญรัตนปัจจุบัน" width="1316" height="917"></div>
+   <ol class="mklist g2" id="mklist" style="margin-top:16px"></ol>
+  </div>
+  <div class="sec">
+   <h3>วิธีแก้ทีละจุด</h3>
+   <ol class="steps">
+    <li data-crop="cat"><b>เปลี่ยนหมวดหมู่เพจ</b>ตอนนี้เพจอยู่ในหมวด "อสังหาริมทรัพย์" ซึ่ง Facebook จะจับกลุ่มไว้กับคนขายบ้านและนายหน้า เวลาคนค้นหาคำว่าผู้รับเหมาหรือรับสร้างบ้าน เพจเราจะขึ้นมาน้อยกว่าที่ควร
+     <div class="howto"><ol><li>เปิดแอป Facebook แล้วสลับไปใช้งานในนามเพจ โดยกดรูปโปรไฟล์มุมขวาแล้วเลือกเพจจรูญรัตน</li><li>เข้าหน้าเพจ เลือกแท็บ "เกี่ยวกับ" แล้วเลือก "ข้อมูลติดต่อและข้อมูลพื้นฐาน"</li><li>ตรงหมวดหมู่ให้กดรูปดินสอ ลบ "อสังหาริมทรัพย์" ออก แล้วพิมพ์ "ผู้รับเหมาทั่วไป" และ "บริการก่อสร้าง" ใส่ได้ไม่เกิน 3 หมวด</li><li>กดบันทึก</li></ol></div></li>
+    <li data-crop="name"><b>ปรับชื่อเพจให้สั้นลง</b>ชื่อเพจตอนนี้ยาวมาก มีคำว่ารับเหมาก่อสร้างครบวงจรซ้ำกับคำอธิบาย และคำว่าคอนสตรัคชั่นสะกดไม่ตรงกันในแต่ละที่ ชื่อเพจควรขึ้นต้นด้วยคำที่คนพิมพ์ค้นหา เพราะ Facebook ให้น้ำหนักกับคำต้นชื่อ
+     <div class="howto">ชื่อที่แนะนำคือ <b>รับสร้างบ้านพะเยา จรูญรัตนคอนสตรัคชั่น</b><ol><li>เข้าเมนูเพจ เลือก "การตั้งค่าและความเป็นส่วนตัว" ต่อด้วย "การตั้งค่า" แล้วหาเมนู "ชื่อ" ในส่วนข้อมูลเพจ</li><li>พิมพ์ชื่อใหม่แล้วส่งให้ Facebook ตรวจ ปกติใช้เวลา 1 ถึง 3 วัน</li><li>Facebook ไม่ให้เปลี่ยนชื่อบ่อย จึงควรตกลงชื่อให้เรียบร้อยก่อนส่ง</li></ol></div></li>
+    <li data-crop="url"><b>ตั้งชื่อผู้ใช้ (ลิงก์สั้นของเพจ)</b>ตอนนี้ลิงก์เพจเป็นตัวเลขยาว facebook.com/profile.php?id=100063536944104 ซึ่งพิมพ์ใส่ป้ายหรือนามบัตรไม่ได้ และจำไม่ได้ ควรตั้งเป็นชื่อที่อ่านออก
+     <div class="howto"><ol><li>เข้า "การตั้งค่าและความเป็นส่วนตัว" แล้ว "การตั้งค่า" หาเมนู "ชื่อผู้ใช้" (บางเวอร์ชันอยู่ในส่วน "การตั้งค่าเพจ")</li><li>ลองพิมพ์ jaroonrat.phayao ถ้ามีคนใช้แล้วให้ลอง jaroonratphayao หรือ jrt.phayao</li><li>ได้ลิงก์ facebook.com/ชื่อที่ตั้ง เอาไปใช้บนป้ายหน้าไซต์ เสื้อทีมงาน และนามบัตร (ดูหัวข้อ "ทำให้คนรู้จักเพจ")</li></ol></div></li>
+    <li data-crop="rev"><b>เปิดรีวิวและขอรีวิวจากลูกค้าเก่า</b>หน้าเพจตอนนี้ขึ้นว่า "ยังไม่มีคะแนน" สำหรับคนที่กำลังจะจ่ายเงินหลักล้าน การไม่เห็นเสียงจากลูกค้าคนอื่นเลยทำให้ลังเล ตั้งเป้าให้มี 10 รีวิวภายในเดือนมกราคม
+     <div class="howto"><ol><li>ตรวจว่าเปิดรับรีวิวแล้ว ในการตั้งค่าเพจ หาเมนู "คำแนะนำ" หรือ "รีวิว" แล้วเปิดไว้ (ถ้าหน้าเพจมีแท็บ "รีวิว" อยู่แล้ว แปลว่าเปิดแล้ว)</li><li>คัดลอกลิงก์แท็บรีวิวของเพจ</li><li>ส่งหาลูกค้าเก่าทาง LINE ทีละคน ไม่ส่งรวมในกลุ่ม ใช้ข้อความสำเร็จรูปในหัวข้อ "เพิ่มผู้ติดตาม" ได้</li><li>ขอให้แนบรูปบ้านมาด้วย รีวิวที่มีรูปดูน่าเชื่อกว่ามาก</li></ol></div></li>
+    <li data-crop="link"><b>เปลี่ยนลิงก์ goo.gl เป็น LINE และแผนที่</b>Google ปิดบริการย่อลิงก์ goo.gl ไปแล้ว ลิงก์บนเพจอาจกดแล้วไม่ไปไหน ให้ลองกดดูก่อน ถ้าใช้ไม่ได้ให้เปลี่ยน
+     <div class="howto"><ol><li>สร้าง LINE Official Account ก่อน (ขั้นตอนอยู่ในหัวข้อ "บอทตอบแชท") จะได้ลิงก์ lin.ee มา</li><li>ในหน้าเพจกด "แก้ไขรายละเอียด" แล้วหา "เว็บไซต์และลิงก์โซเชียล" ลบลิงก์ goo.gl แล้วใส่ลิงก์ LINE กับลิงก์ Google Maps ของออฟฟิศแทน</li><li>ปุ่ม "ส่งข้อความ" สีน้ำเงินเก็บไว้เหมือนเดิม เพราะบอทจะตอบใน Messenger</li></ol></div></li>
+    <li data-crop="intro"><b>เขียนคำแนะนำเพจใหม่</b>คำแนะนำสั้นๆ ใต้ชื่อเพจเป็นจุดที่คนอ่านก่อนตัดสินใจกดติดตาม ควรบอกให้ครบว่าเราเป็นใคร ต่างจากเจ้าอื่นตรงไหน และติดต่อยังไง
+     <div class="howto" id="introcopy"></div></li>
+    <li data-crop="post"><b>เปลี่ยนภาพปกและปักหมุดโพสต์ที่ดีที่สุด</b>ภาพปกตอนนี้เป็นกราฟิกโลโก้ คนที่เข้ามาครั้งแรกยังไม่เห็นว่าเราสร้างบ้านออกมาหน้าตาแบบไหน
+     <div class="howto"><ol><li>ทำภาพปกขนาด 1640 x 624 พิกเซลใน Canva (ใช้ฟรี) ใช้รูปบ้านจริงที่ส่งมอบแล้วเต็มภาพ ใส่ตัวหนังสือสั้นๆ ว่า "รับสร้างบ้านพะเยา ทีมงานในพื้นที่ ไม่ทิ้งงาน โทร 082 888 0589"</li><li>ในหน้าเพจกดที่ภาพปก แล้วเลือก "อัปโหลดรูปภาพ"</li><li>โพสต์ที่คนดูมากที่สุดของเดือน ให้กดจุดสามจุดที่มุมโพสต์แล้วเลือก "ปักหมุดโพสต์" และเปลี่ยนทุกต้นเดือน</li></ol></div></li>
+   </ol>
+  </div>
+  <div class="sec">
+   <h3>Reels ของจรูญรัตนตอนนี้</h3>
+   <div class="jrtg" id="jrtg">
+    <div id="jrtclips" style="display:contents"></div>
+    <div class="card"><h4>ทำไมได้แค่หลักร้อยวิว</h4><p>ฟุตเทจของจรูญรัตนเป็นงานจริงที่ดูมีคุณภาพ ปัญหาอยู่ที่วิธีเล่ามากกว่าตัวงาน</p><ul><li>สามวินาทีแรกเป็นภาพงานเฉยๆ ไม่มีตัวหนังสือหรือคำพูดบอกว่าคลิปนี้เกี่ยวกับอะไร คนส่วนใหญ่เลยเลื่อนผ่านก่อนจะรู้</li><li>แคปชันมีแค่ชื่องาน เช่น "งานถมดิน บดอัด" ไม่บอกว่าเป็นบ้านของใคร อยู่อำเภอไหน ขนาดเท่าไหร่</li><li>ในคลิปไม่มีคนพูด ไม่เห็นเจ้าของบ้านหรือหัวหน้างาน คนดูเลยไม่รู้สึกผูกพันกับบ้านหลังนั้น</li><li>ท้ายคลิปไม่ได้ชวนให้ทำอะไรต่อ ไม่ชวนคอมเมนต์ ไม่ชวนทักแชท ไม่ชวนติดตามดูตอนต่อไป</li></ul><p style="margin:0">ฟุตเทจชุดเดิมนี้ ถ้าเล่าใหม่ก็มีโอกาสได้วิวหลักหมื่น ดูตัวอย่างการเปรียบเทียบได้ในหัวข้อ <a href="#clips">วางแผนถ่ายและตัดต่อ</a></p></div>
+   </div>
+  </div>
+  <div class="nextprev"></div>
+ </div>
+</section>
+
+<!-- ================= EXAMPLES ================= -->
+<section class="topic" id="examples" data-t="คู่แข่งและตัวอย่างแยกภาค" data-g="1">
+ <div class="thead"><div class="k">ตัวอย่างจริงจากเพจรับสร้างบ้าน 6 โซน</div><h2 id="exh">คลิปที่คนดูเยอะ กดดูคลิปจริงได้ทุกตัว</h2><p>ส่วนนี้รวบรวมคลิปจริงจากเพจรับสร้างบ้านทั่วประเทศ แบ่งตามภาค จะได้เห็นว่าแต่ละพื้นที่ทำคลิปแบบไหนแล้วมีคนดู วิธีเลือกคือเปิดแท็บ Reels ของแต่ละเพจ ดู 10 คลิปล่าสุด แล้วหยิบตัวที่วิวสูงสุดมาไม่เกิน 3 ตัว ตัวเลขบนรูปคือยอดดู ส่วนความรู้สึกคือจำนวนคนกดถูกใจรวมอีโมจิอื่น ทั้งหมดเป็นตัวเลขที่ Facebook แสดงในวันที่ 18 ธ.ค. 2569</p><p>กดปุ่ม "ดูคลิป" เพื่อเปิดคลิปใน Facebook หรือกด "เพจ" เพื่อเข้าไปดูเพจนั้นทั้งหมด</p></div>
+ <div class="body">
+  <div class="chips" id="rchips"></div>
+  <p class="note" style="margin-top:24px;border-top:1px solid var(--line);padding-top:12px">หมายเหตุ: ป้าย "น่าจะใช้แอด *" ติดไว้กับคลิปที่มีคนกดถูกใจน้อยมากเมื่อเทียบกับยอดวิว (ไม่ถึง 2 คนต่อ 1,000 วิว) ยอดวิวของคลิปเหล่านี้จึงน่าจะมาจากการจ่ายค่าโฆษณา ไอเดียของคลิปยังนำมาใช้ได้ แต่ไม่ควรคาดว่าจะได้ยอดวิวระดับเดียวกันโดยไม่ใช้งบ เป็นการประเมินจากตัวเลขที่เห็นเท่านั้น</p>
+  <div id="exlist"></div>
+  <div class="nextprev"></div>
+ </div>
+</section>
+
+<!-- ================= LIBRARY ================= -->
+<section class="topic" id="library" data-t="คลังเพจรับเหมาภาคเหนือ" data-g="1">
+ <div class="thead"><div class="k"></div><h2>คลังข้อมูลเพจรับเหมาในพะเยาและภาคเหนือ</h2><p>รวมเพจรับสร้างบ้านและรับเหมาก่อสร้างในพะเยาและจังหวัดภาคเหนือไว้ในที่เดียว ใช้เป็นข้อมูลอ้างอิงว่าคู่แข่งในพื้นที่มีกี่เจ้า ผู้ติดตามเท่าไหร่ คลิปของแต่ละเพจได้วิวประมาณเท่าไหร่ และคลิปไหนของเขาที่คนดูมากที่สุด กดที่รูปปกเพื่อเปิดคลิปจริง หรือกดชื่อเพจเพื่อเข้าไปดูทั้งเพจ</p><p>กรองตามจังหวัด หรือพิมพ์ชื่อเพจและอำเภอในช่องค้นหาได้ ตัวเลขทั้งหมดเป็นค่าที่ Facebook แสดง ณ วันที่เก็บข้อมูล</p></div>
+ <div class="body">
+  <div class="lib-f" id="libf"></div>
+  <p class="note" id="libcount"></p>
+  <div class="lib" id="lib"></div>
+  <p class="note" style="margin-top:16px;border-top:1px solid var(--line);padding-top:12px">หมายเหตุ: "วิวต่อคลิป" คือค่ากลางของ Reels ล่าสุดที่ตรวจ (ไม่เกิน 10 ตัว) หมายถึงคลิปทั่วไปของเพจนั้นได้วิวประมาณนี้ ส่วนรูปปกด้านขวาคือคลิปที่วิวสูงสุดของเพจ ช่องที่เป็นขีดคือข้อมูลที่ Facebook ไม่แสดง</p>
+  <div class="nextprev"></div>
+ </div>
+</section>
+
+<script type="application/json" id="libextra">[]</script>
+
+<!-- ================= FORMULAS ================= -->
+<section class="topic" id="formulas" data-t="ถอดสูตรคลิปที่ได้ผล" data-g="1">
+ <div class="thead"><div class="k">ถอดสูตรและวิธีนำมาใช้</div><h2>8 แบบที่เจอซ้ำในคลิปยอดวิวสูงทุกภาค</h2><p>หลังจากดูคลิปทั้งหมด จะเห็นว่าคลิปที่คนดูเยอะไม่ได้มาจากกล้องแพงหรือการตัดต่อหวือหวา แต่เกือบทุกตัวมีอย่างน้อยหนึ่งในแปดแบบด้านล่าง แต่ละแบบมีคลิปต้นแบบให้กดดู และมีตัวอย่างว่าจรูญรัตนจะถ่ายแบบนี้จากงานที่มีอยู่ได้อย่างไร</p></div>
+ <div class="body">
+  <div id="flist"></div>
+  <div class="card sec" style="border-color:var(--bad)"><span class="pill bad">แบบที่ไม่ค่อยได้ผล</span><ul style="margin:0"><li>ฟุตเทจหน้างานอย่างเดียว แคปชันมีแค่ชื่องาน แบบที่จรูญรัตนลงอยู่ตอนนี้ ได้ประมาณ 347 วิวต่อคลิป</li><li>โปสเตอร์ลิสต์ของแถม "ฟรี ฟรี ฟรี" H.K.Home ที่เชียงใหม่ลงแบบนี้ได้ราว 600 วิว ขณะที่คลิปส่งมอบของเพจเดียวกันได้ 4,200</li><li>คลิปไลฟ์สไตล์ที่ไม่เกี่ยวกับงานสร้างบ้าน เช่น ปลูกผัก ได้วิวพอสมควร แต่คนกดถูกใจแค่ 17 คนและไม่ได้นำไปสู่การจ้างงาน</li><li>คลิปที่ไม่มีแคปชันเลย Facebook จะแสดงแค่ "ชื่อเพจ on Reels" คนดูไม่รู้ว่าคลิปเกี่ยวกับอะไร</li></ul></div>
+  <div class="nextprev"></div>
+ </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="topic" id="services" data-t="บริการและผลงานจริง" data-g="2">
+ <div class="thead"><div class="k"></div><h2>รับก่อสร้างทุกประเภท ตั้งแต่บ้านจนถึงงานถนน</h2><p>ก่อนจะวางแผนคลิป ต้องชัดก่อนว่าจรูญรัตนขายอะไร จากหน้าเพจและโพสต์ที่ผ่านมา จรูญรัตนไม่ได้รับแค่สร้างบ้าน แต่รับงานก่อสร้างเกือบทุกประเภท ทั้งต่อเติม อาคาร งานโครงสร้าง งานถนน และงานดิน ซึ่งเป็นจุดแข็งที่เพจรับสร้างบ้านส่วนใหญ่ในพะเยาไม่มี คลิปควรพูดถึงงานเหล่านี้ด้วย เพื่อให้คนที่มีงานประเภทอื่นรู้ว่าทักมาได้</p><p>จรูญรัตนไม่รับงานตกแต่งภายในและงานบิวท์อิน ในแคปชันและบอทควรบอกให้ชัด เพื่อไม่ให้เสียเวลาทั้งสองฝ่าย</p></div>
+ <div class="body">
+  <div class="sec"><h3>บริการของจรูญรัตน</h3>
+   <div class="svc" id="svc"></div>
+   <p class="note" style="margin-top:10px">ภาพบ้านและภาพงานโครงสร้างเป็นภาพจริงจากเพจของจรูญรัตน ภาพเครื่องจักรตัดมาจากโพสต์บริการรถขุดของเพจ ภาพงานถนนเป็นภาพประกอบ ให้เจ้าของส่งรูปงานถนนจริงมาเปลี่ยน รายการบริการรวบรวมจากหน้าเพจและโพสต์ ให้เจ้าของยืนยันขอบเขตงานอีกครั้ง</p>
+  </div>
+  <div class="sec"><h3>ผลงานจริงจากเพจ</h3>
+   <p>บ้านพักอาศัย คสล. ชั้นเดียว 3 ห้องนอน 2 ห้องน้ำ ห้องครัว ห้องโถง ห้องแต่งตัว และระเบียงหน้าบ้าน งบประมาณก่อสร้างเริ่มต้น 1.4 ถึง 1.8 ล้านบาท ไม่รวมบิวท์อิน (ข้อมูลจากโพสต์ส่งมอบบ้านที่ปักหมุดอยู่บนเพจ) รูปชุดนี้ถ่ายสวยและเป็นวัตถุดิบที่ดีที่สุดที่เพจมีตอนนี้ ควรนำมาตัดเป็น Reel ส่งมอบบ้านเป็นคลิปแรก</p>
+   <div class="gal">
+    <figure><img src="img/jr_house_front.jpg" alt="บ้านชั้นเดียวที่จรูญรัตนส่งมอบ ด้านหน้า" width="1100" height="1100" loading="lazy"><figcaption>ด้านหน้าบ้าน</figcaption></figure>
+    <figure><img src="img/jr_house_inside.jpg" alt="ภายในบ้าน" width="1100" height="1100" loading="lazy"><figcaption>ภายในบ้าน</figcaption></figure>
+    <figure><img src="img/jr_house_window.jpg" alt="รายละเอียดหน้าต่าง" width="1100" height="733" loading="lazy"><figcaption>รายละเอียดหน้าต่าง</figcaption></figure>
+    <figure><img src="img/jr_house_porch.jpg" alt="ระเบียงหน้าบ้าน" width="1100" height="733" loading="lazy"><figcaption>ระเบียงหน้าบ้าน</figcaption></figure>
+    <figure><img src="img/jr_site_river2.jpg" alt="งานโครงสร้างริมลำน้ำ ภาพมุมสูง" width="1000" height="563" loading="lazy"><figcaption>งานโครงสร้าง ภาพมุมสูง</figcaption></figure>
+   </div>
+   <p class="note" style="margin-top:8px">หมายเหตุ: โพสต์ส่งมอบบ้านหลังนี้ระบุชื่อทีมงานก่อสร้างและช่างบิวท์อินอื่นร่วมด้วย ก่อนใช้เป็นผลงานในคลิปหรือโฆษณา ให้เจ้าของยืนยันว่าเป็นงานที่จรูญรัตนรับผิดชอบ</p>
+  </div>
+  <div class="sec"><h3>แบบบ้านที่รับสร้าง</h3>
+   <p class="lead">จัดแบบบ้านเป็นชุดพร้อมรหัส ใช้ทั้งในอัลบั้มแคตตาล็อก ในคลิป และในบอทตอบแชท ลูกค้าเห็นแบบที่ชอบแล้วพิมพ์รหัสถามได้ทันที แบบแรกเป็นผลงานจริง แบบอื่นเป็นภาพประกอบสไตล์ที่คนภาคเหนือนิยม ให้เจ้าของเลือกเฉพาะแบบที่รับทำจริง แล้วเปลี่ยนเป็นรูปผลงานเมื่อมี</p>
+   <div class="styles" id="styles"></div>
+  </div>
+  <div class="sec"><h3>นำไปใช้บนเพจยังไง</h3>
+   <ol class="steps">
+    <li><b>ทำอัลบั้ม "แบบบ้านและราคาเริ่มต้น"</b><div class="howto">สร้างอัลบั้มในเพจ หนึ่งรูปต่อหนึ่งแบบ ใส่รหัส ขนาด จำนวนห้อง และราคาเริ่มต้นไว้บนรูปและในคำบรรยาย ทำรูปใน Canva ด้วยเทมเพลตเดียวกันทุกแบบ</div></li>
+    <li><b>ทำอัลบั้ม "บริการของเรา"</b><div class="howto">แยกรูปละหนึ่งบริการ บ้าน ต่อเติม อาคาร ถนน งานดิน ใช้รูปงานจริง ปิดท้ายด้วยรูปที่บอกว่าไม่รับงานตกแต่งภายใน</div></li>
+    <li><b>ปักหมุดโพสต์แคตตาล็อก</b><div class="howto">ปักหมุดสลับกับคลิปที่ดีที่สุดของเดือน คนที่เข้ามาครั้งแรกจะเห็นภาพรวมงานทั้งหมดในโพสต์เดียว</div></li>
+    <li><b>ใส่รหัสเดียวกันในบอท</b><div class="howto">ทุกรหัสที่อยู่ในอัลบั้ม ต้องมีคำตอบตั้งไว้ในบอท (ดูหัวข้อ 4.2)</div></li>
+   </ol>
+  </div>
+  <div class="sec"><h3>ข้อความหลักที่ทุกคลิปต้องสื่อ</h3>
+   <p class="lead">ก่อนเลือกหัวข้อคลิป ต้องตกลงกันก่อนว่าอยากให้คนจำจรูญรัตนว่าอะไร ทุกคลิปไม่ว่าประเภทไหนควรสื่ออย่างน้อยหนึ่งในสี่ข้อนี้ ซ้ำไปเรื่อยๆ จนคนดูจำได้ ข้อความด้านล่างเป็นข้อเสนอจากสิ่งที่เห็นในเพจ ให้เจ้าของยืนยันว่าตรงกับการทำงานจริงก่อนใช้</p>
+   <div class="usp"><div><b>ทีมพะเยา ตามงานได้</b><span>ออฟฟิศอยู่บ้านต๊ำ ช่างเป็นคนในพื้นที่ เรียกดูงานได้ตลอด</span></div><div><b>มีตัวตน ตรวจสอบได้</b><span>เป็นห้างหุ้นส่วนจดทะเบียน มีเลขผู้เสียภาษี ไม่ใช่ช่างรายบุคคล</span></div><div><b>เห็นงานทุกงวด</b><span>ถ่ายคลิปรายงานความคืบหน้าทุกงวด เจ้าของบ้านอยู่ไกลก็ติดตามได้</span></div><div><b>จ่ายตามงานจริง</b><span>แบ่งงวดตามงานที่เสร็จ ไม่ต้องจ่ายล่วงหน้าก้อนใหญ่</span></div></div>
+  </div>
+  <div class="nextprev"></div>
+ </div>
+</section>
+
+<!-- ================= CLIP TOPICS ================= -->
+<section class="topic" id="cliptopics" data-t="หัวข้อคลิป 6 ประเภท" data-g="2">
+ <div class="thead"><div class="k">หัวข้อคลิปแยกตามประเภท</div><h2>6 ประเภทคลิปที่เพจรับสร้างบ้านควรมี</h2><p>คนที่จะจ้างสร้างบ้านต้องผ่านหลายขั้นก่อนตัดสินใจ เริ่มจากรู้ว่ามีบริษัทนี้อยู่ เชื่อว่าทำงานได้จริง เห็นว่างานออกมาดี ได้ยินจากลูกค้าคนอื่น แล้วจึงอยากถามราคา คลิปแต่ละประเภทด้านล่างช่วยในแต่ละขั้น เพจที่ลงแต่คลิปประเภทเดียวมักได้แค่คนดู แต่ไม่ได้คนทัก</p><p>แต่ละประเภทบอกว่าทำไมได้ผล ถ่ายอย่างไร ควรลงบ่อยแค่ไหน และมีคลิปจริงให้กดดูเป็นตัวอย่าง</p></div>
+ <div class="body">
+  <div class="sec"><h3>สัดส่วนต่อเดือน (ลงประมาณ 12 ถึง 14 คลิป)</h3>
+   <div class="scroll"><table class="stack"><thead><tr><th>ประเภทคลิป</th><th>ต่อเดือน</th><th>ช่วยเรื่องอะไร</th></tr></thead><tbody id="ctmix"></tbody></table></div>
+   <p class="note" style="margin-top:8px">อีก 1 ถึง 2 คลิปต่อเดือนใช้แบบความรู้หรือช่างตรวจงานจากหัวข้อ "ถอดสูตร" ซึ่งเป็นแบบที่มีโอกาสได้วิวสูงที่สุด</p>
+  </div>
+  <div id="ctlist"></div>
+  <div class="nextprev"></div>
+ </div>
+</section>
+
+<!-- ================= KNOWLEDGE ================= -->
+<section class="topic" id="knowledge" data-t="คลิปให้ความรู้ก่อนสร้างบ้าน" data-g="2">
+ <div class="thead"><div class="k"></div><h2>สอนสิ่งที่ลูกค้าต้องรู้ ก่อนเขาจะเริ่มคุยกับผู้รับเหมา</h2><p>คนที่จะสร้างบ้านครั้งแรกส่วนใหญ่ไม่รู้ว่าต้องเตรียมอะไร ไม่รู้ว่างบจริงต้องเผื่ออะไรบ้าง ที่ดินต้องถมสูงแค่ไหน ต้องขออนุญาตที่ไหน หรือใบเสนอราคาที่ได้มาถูกหรือแพง คนกลุ่มนี้กำลังหาคำตอบอยู่ ถ้าคำตอบมาจากคลิปของจรูญรัตน เขาจะจำได้ว่าใครให้ความรู้ และเมื่อพร้อมสร้างก็มีแนวโน้มจะทักมาที่เราก่อน</p><p>คลิปความรู้ยังเป็นแบบที่ได้วิวสูงที่สุดจากที่สำรวจ คลิปเดียวของเพจในเชียงรายที่ตอบว่าทำไมทางเดินปูนไม่เทติดกับตัวบ้าน ได้ถึง 2.1 ล้านวิว และคนมักกดบันทึกไว้ดูทีหลัง</p></div>
+ <div class="body">
+  <div class="sec"><h3>15 หัวข้อ แบ่งตามช่วงที่ลูกค้ากำลังเจอ</h3>
+   <p class="lead">เรียงตามลำดับที่คนสร้างบ้านต้องผ่าน ลงสัปดาห์ละหนึ่งตัว ครบ 15 หัวข้อในเกือบสี่เดือน แต่ละหัวข้อคือคำถามที่ลูกค้าถามบ่อย เขียนเป็นประโยคเปิดคลิปได้เลย ใต้หัวข้อคือสิ่งที่ควรอธิบายในคลิป</p>
+   <div class="kn" id="kn"></div>
+   <p class="note" style="margin-top:10px">หมายเหตุ: เรื่องกฎหมาย การขออนุญาต และสินเชื่อ ขั้นตอนต่างกันตามพื้นที่และธนาคาร ก่อนถ่ายให้เช็กกับเทศบาลหรืออบต. และธนาคารในพื้นที่ แล้วพูดเฉพาะสิ่งที่ยืนยันแล้ว</p>
+  </div>
+  <div class="sec"><h3>คลิปความรู้ที่ได้ผลจากเพจอื่น</h3><div class="ex" id="knex"></div></div>
+  <div class="sec"><h3>ทำคลิปความรู้หนึ่งตัว</h3>
+   <ol class="steps">
+    <li><b>เลือกคำถามจริงจากลูกค้า</b><div class="howto">ดูจากแชทและคอมเมนต์ว่าลูกค้าถามอะไรซ้ำ คำถามที่มีคนถามจริงได้ผลกว่าหัวข้อที่เราคิดเอง</div></li>
+    <li><b>เปิดด้วยคำถามในสามวินาทีแรก</b><div class="howto">ขึ้นตัวหนังสือใหญ่เป็นคำถาม เช่น "ถมดินกี่เมตรถึงจะพอ" แล้วตอบทันทีในประโยคถัดไป ไม่เกริ่นนาน</div></li>
+    <li><b>ตอบไม่เกินสามข้อ</b><div class="howto">ให้หัวหน้างานหรือวิศวกรพูดที่หน้างานจริง ใช้ภาพงานจริงประกอบทุกข้อ ความยาว 30 ถึง 60 วินาที</div></li>
+    <li><b>ปิดด้วยการชวนถามต่อ</b><div class="howto">"สงสัยเรื่องไหนอีก คอมเมนต์ไว้ คลิปหน้าจะตอบให้" คนที่คอมเมนต์จะกลายเป็นหัวข้อคลิปถัดไป</div></li>
+    <li><b>ทำเช็กลิสต์แจกในแชท</b><div class="howto">ทำไฟล์ "เช็กลิสต์ก่อนสร้างบ้าน" หนึ่งหน้าใน Canva ท้ายคลิปความรู้ทุกตัวบอกว่า "พิมพ์ เช็กลิสต์ ทักแชทมา รับไฟล์ฟรี" ตั้งบอทให้ส่งไฟล์อัตโนมัติ คนที่ทักมาขอคือรายชื่อลูกค้าที่กำลังวางแผนสร้างบ้าน</div><div class="cost"><span>ไม่มีค่าใช้จ่าย</span><span class="r">ได้รายชื่อคนที่กำลังวางแผนสร้างบ้าน</span></div></li>
+   </ol>
+  </div>
+  <div class="nextprev"></div>
+ </div>
+</section>
+
+<!-- ================= CLIPS ================= -->
+<section class="topic" id="clips" data-t="ขั้นตอนถ่ายและตัดต่อ" data-g="2">
+ <div class="thead"><div class="k">วางแผนถ่าย ตัดต่อ และลงคลิป</div><h2>งานเดียวกัน เล่าต่างกัน วิวต่างกัน 30 เท่า</h2><p>ตัวอย่างที่เห็นชัดที่สุดคืองานเทคานชั้น 1 จรูญรัตนลงเป็นคลิปงานหน้างานได้ 545 วิว ส่วน Art-Home ภาคตะวันออกถ่ายงานเดียวกันแต่ตั้งเป็นตอนที่สองของซีรีส์ "บ้านคุณกิตติพงษ์" ได้ 17,000 วิว ความต่างอยู่ที่การบอกว่าเป็นบ้านของใคร และทำให้คนอยากรู้ว่าตอนต่อไปเป็นอย่างไร ไม่ได้อยู่ที่กล้องหรือฝีมือตัดต่อ</p></div>
+ <div class="body">
+  <div class="sec vs" id="vs"></div>
+  <div class="sec">
+   <h3>ขั้นตอนทำคลิปหนึ่งตัว ตั้งแต่ถ่ายจนลงเพจ</h3>
+   <p class="lead">หลังทำไปสองสามสัปดาห์ ทีมจะใช้เวลาประมาณหนึ่งชั่วโมงต่อคลิป สิ่งสำคัญคือให้หัวหน้างานถ่ายทุกครั้งที่เข้าไซต์ จะได้มีฟุตเทจสะสมไว้ ไม่ต้องรอวันที่ว่างแล้วค่อยออกไปถ่าย</p>
+   <ol class="steps">
+    <li><b>วางแผนประจำสัปดาห์ (วันอาทิตย์ ประมาณ 30 นาที)</b>
+     <div class="howto"><ol><li>ดูว่าสัปดาห์นี้แต่ละไซต์จะทำงานอะไร เช่น เทพื้น มุงหลังคา หรือส่งมอบ</li><li>เลือกหัวข้อจากปฏิทินคอนเทนต์ 3 คลิป แล้วจับคู่ว่าจะถ่ายที่ไซต์ไหน</li><li>ส่งรายการช็อตที่ต้องการให้หัวหน้างานในกลุ่ม LINE ของทีม</li></ol></div></li>
+    <li><b>ถ่ายหน้างาน 5 ช็อตทุกครั้งที่เข้าไซต์ (ประมาณ 10 นาที)</b>
+     <div class="howto"><ol><li>ภาพมุมกว้างจากจุดเดิมทุกครั้ง ทำเครื่องหมายจุดยืนไว้ จะได้ภาพก่อนและหลัง และนำมาต่อเป็นไทม์แลปส์ได้</li><li>มือช่างกำลังทำงาน ถ่ายใกล้ๆ ประมาณ 10 วินาที ภาพที่มีการเคลื่อนไหวดึงสายตาคนดูได้ดีที่สุด</li><li>รายละเอียดวัสดุ เช่น ยี่ห้อปูน ขนาดเหล็ก ความหนาของพื้น เป็นหลักฐานว่าไม่ได้ลดสเปก</li><li>หัวหน้างานพูดหนึ่งประโยค เช่น "วันนี้เราเทคานชั้นหนึ่งบ้านคุณสมชายครับ"</li><li>บรรยากาศรอบไซต์ ท้องฟ้า ภูเขา ทุ่งนา ให้คนดูรู้ว่าเป็นทีมในพื้นที่</li></ol><p style="margin:.6em 0 0">ถ่ายแนวตั้งทุกช็อต เพราะจะนำไปลง TikTok ได้ทันทีในเฟสถัดไป ช่างที่อยู่ในภาพควรใส่หมวกและรองเท้านิรภัย ขออนุญาตเจ้าของบ้านก่อนถ่าย และระวังไม่ให้เห็นบ้านเลขที่</p></div></li>
+    <li><b>ตัดต่อในแอป CapCut (ใช้ฟรี ประมาณ 20 ถึง 30 นาที)</b>
+     <div class="howto"><ol><li>เปิด CapCut กด "โปรเจกต์ใหม่" เลือกคลิปที่ถ่ายมา แล้วตั้งสัดส่วนเป็น 9:16</li><li>เอาภาพที่น่าสนใจที่สุดไว้ต้นคลิป ตัดแต่ละช็อตให้สั้น 1 ถึง 2 วินาที ความยาวรวมประมาณ 20 ถึง 45 วินาที</li><li>กด "ข้อความ" พิมพ์ประโยคเปิดตัวใหญ่หนึ่งบรรทัดให้ขึ้นในสามวินาทีแรก (มีประโยคเปิดสำเร็จรูปด้านล่าง)</li><li>กด "คำบรรยาย" แล้วเลือกสร้างคำบรรยายอัตโนมัติภาษาไทย ตรวจคำผิดอีกรอบ เพราะคนส่วนใหญ่ดูคลิปแบบปิดเสียง</li><li>ใส่เพลงจากคลังของ CapCut ที่ระบุว่าใช้เชิงพาณิชย์ได้ ปรับให้เสียงเพลงเบากว่าเสียงคนพูด</li><li>ช็อตสุดท้ายใส่โลโก้ บอกช่องทางติดต่อ และชวนกดติดตามดูตอนต่อไป</li><li>ส่งออกที่ 1080p 30fps แล้วเก็บไฟล์ต้นฉบับไว้ในโฟลเดอร์ของบ้านหลังนั้น</li></ol></div>
+     <div class="cost"><span>CapCut ใช้ฟรีได้ ถ้าต้องการฟีเจอร์เพิ่มมีแบบ Pro ราว ฿200 ถึง 300 ต่อเดือน</span></div></li>
+    <li><b>เขียนแคปชันตามแบบ</b>แคปชันที่ดีควรมีชื่อเจ้าของบ้าน อำเภอ ขนาดบ้าน รหัสแบบ และบอกคนดูว่าถ้าสนใจต้องทำอะไรต่อ
+     <div class="howto" id="capcopy"></div></li>
+    <li><b>ลงคลิปเป็น Reel</b>
+     <div class="howto"><ol><li>ในแอป Facebook (ใช้งานในนามเพจ) กดปุ่มเครื่องหมายบวก แล้วเลือก Reel จากนั้นเลือกไฟล์ที่ตัดจาก CapCut</li><li>กดถัดไป วางแคปชัน แล้วกด "เพิ่มตำแหน่ง" เลือกอำเภอในพะเยาที่บ้านหลังนั้นตั้งอยู่</li><li>กด "แก้ไขภาพปก" เลือกเฟรมที่เห็นตัวบ้านหรือหน้าคนชัดๆ</li><li>ตั้งกลุ่มเป้าหมายเป็นสาธารณะ แล้วกดแชร์ตามเวลาในปฏิทิน ช่วงที่คนดูเยอะคือเที่ยง และสองทุ่มถึงสามทุ่ม</li></ol></div></li>
+    <li><b>ชั่วโมงแรกหลังลงคลิป</b>Facebook ดูว่าคลิปมีคนคุยกันหรือไม่ในช่วงแรก ถ้ามีจะส่งคลิปไปให้คนเห็นมากขึ้น
+     <div class="howto"><ol><li>ตอบทุกคอมเมนต์ และถามกลับหนึ่งคำถามเพื่อให้คนคุยต่อ</li><li>ลงคลิปเดียวกันใน Story ของเพจหนึ่งครั้ง</li><li>ส่งลิงก์ให้เจ้าของบ้านช่วยแชร์ต่อ</li><li>ทุกวันศุกร์ดูว่าคลิปไหนได้วิวสูงสุดของสัปดาห์ คลิปนั้นคือตัวที่จะเอาไปบูสต์</li></ol></div></li>
+   </ol>
+  </div>
+  <div class="g2 sec">
+   <div class="card"><h4>ประโยคเปิดคลิปสำเร็จรูป (กดคัดลอกได้)</h4><div id="hooks"></div></div>
+   <div class="card"><h4>อุปกรณ์ที่ควรมี (ซื้อครั้งเดียว)</h4>
+    <div class="scroll"><table class="stack"><thead><tr><th>อุปกรณ์</th><th>ราคาประมาณ</th><th>ใช้ทำอะไร</th></tr></thead><tbody>
+     <tr><td>มือถือที่มีอยู่</td><td class="n">฿0</td><td>ถ่ายแนวตั้ง 1080p ได้ก็เพียงพอ</td></tr>
+     <tr><td>ไม้กันสั่นมือถือ</td><td class="n">฿1,200–3,500</td><td>ใช้เดินพาชมบ้าน ภาพจะไม่สั่น</td></tr>
+     <tr><td>ไมค์ไร้สายแบบหนีบปกเสื้อ</td><td class="n">฿600–1,500</td><td>ให้เสียงหัวหน้างานและเจ้าของบ้านชัด ไม่มีเสียงลมหรือเสียงเครื่องจักรกลบ</td></tr>
+     <tr><td>ขาตั้งมือถือ</td><td class="n">฿300–600</td><td>ตั้งมุมเดิมทุกครั้งเพื่อทำไทม์แลปส์</td></tr>
+     <tr><td><b>รวม</b></td><td class="n">ราว ฿2,100–5,600</td><td></td></tr>
+    </tbody></table></div>
+    <p class="note" style="margin-top:8px">ราคาตามร้านค้าออนไลน์โดยประมาณ ถ้าจ้างฟรีแลนซ์ตัดต่อให้ ราคาราว ฿300 ถึง 800 ต่อคลิป</p>
+   </div>
+  </div>
+  <div class="nextprev"></div>
+ </div>
+</section>
+
+<!-- ================= CALENDAR ================= -->
+<section class="topic" id="calendar" data-t="ปฏิทินเดือนแรก" data-g="2">
+ <div class="thead"><div class="k">ปฏิทินคอนเทนต์</div><h2>4 สัปดาห์แรก 4 ถึง 31 ม.ค. 2570</h2><p>สัปดาห์ละ 5 โพสต์ เป็น Reel 3 ตัวกับโพสต์รูปหรือข้อความ 2 โพสต์ เรียงเนื้อหาให้คนค่อยๆ รู้จัก ค่อยๆ เชื่อใจ จนกล้าทักมาถามราคา ช่องที่มีลิงก์ "ดูคลิปต้นแบบ" คือคลิปตัวอย่างจากเพจอื่นที่ใช้แบบเดียวกัน</p></div>
+ <div class="body">
+  <div class="card sec"><h4>ก่อนเริ่ม (21 ถึง 31 ธ.ค. 2569)</h4><ul style="margin:0"><li>ตัด Reels สำรองจากงานเก่าเก็บไว้ 6 ตัว เช่น จากอัลบั้มบ้าน คสล. ชั้นเดียวที่ส่งมอบเมื่อเดือนสิงหาคม เอาไว้ใช้ช่วงที่ไม่มีงานใหม่ให้ถ่าย</li><li>ลงโพสต์อวยพรปีใหม่ และประกาศเปิดรับจองคิวสร้างบ้านช่วงหน้าแล้งปี 2570</li><li>ทุกวันที่เข้าไซต์ ลง Story 1 ถึง 3 อัน ไม่ต้องตัดต่อ</li></ul></div>
+  <div class="sec"><h3>Reels กับโพสต์ปกติ ลงอะไร เท่าไหร่ เมื่อไหร่</h3>
+   <p class="lead">สองแบบนี้ทำหน้าที่ต่างกัน Reels ใช้หาคนใหม่ เพราะ Facebook ส่งไปให้คนที่ยังไม่ได้ติดตามเพจเห็น ส่วนโพสต์ปกติใช้ให้คนที่ติดตามอยู่แล้วเชื่อใจมากขึ้น และเป็นหน้าร้านให้คนที่กดเข้ามาดูเพจ จึงต้องวางเนื้อหาแยกกัน</p>
+   <div class="g2">
+    <div class="card" style="border-top:5px solid var(--navy)"><span class="pill">Reels วิดีโอแนวตั้ง</span><h3 style="margin-top:8px">สัปดาห์ละ 3 ตัว เดือนละ 12 ตัว</h3>
+     <p><b>วันและเวลา</b> จันทร์ พุธ ศุกร์ ช่วง 19.00 ถึง 20.30 น. เป็นช่วงที่คนเลิกงานแล้วเล่นมือถือ ลงเวลาเดิมทุกครั้งเพื่อให้คนจำได้</p>
+     <p><b>เป้าหมาย</b> ให้คนใหม่เห็นและกดติดตาม</p>
+     <h4>เนื้อหาที่ควรลงเป็น Reels</h4>
+     <ul style="margin:0"><li>ซีรีส์ความคืบหน้าบ้านลูกค้า บอกเปอร์เซ็นต์ (ทุกจันทร์)</li><li>คลิปความรู้ หรือหัวหน้างานตรวจงาน (ทุกพุธ)</li><li>ส่งมอบบ้าน เดินชมบ้าน หรือคุยกับเจ้าของบ้าน (ทุกศุกร์)</li><li>แนะนำบริษัท และโปรโมชัน เดือนละครั้ง สลับเข้ามาแทน</li><li>งานดิน งานถนน และงานอาคาร เดือนละ 1 ถึง 2 ตัว ให้คนรู้ว่ารับงานอื่นด้วย</li></ul>
+     <p class="note" style="margin-top:8px">ความยาว 15 ถึง 60 วินาที ประโยคแรกต้องอยู่ในสามวินาทีแรก</p>
+    </div>
+    <div class="card" style="border-top:5px solid var(--goldf)"><span class="pill gold">โพสต์ปกติ รูปและข้อความ</span><h3 style="margin-top:8px">สัปดาห์ละ 2 โพสต์ เดือนละ 8 โพสต์</h3>
+     <p><b>วันและเวลา</b> อังคาร 12.00 ถึง 13.00 น. ช่วงพักเที่ยง และเสาร์ 9.00 ถึง 10.00 น. ช่วงที่คนว่างและวางแผนเรื่องบ้าน</p>
+     <p><b>เป้าหมาย</b> ให้คนที่ติดตามแล้วเชื่อใจ ตอบคอมเมนต์ และทักมาคุย</p>
+     <h4>เนื้อหาที่ควรลงเป็นโพสต์</h4>
+     <ul style="margin:0"><li>อัลบั้มส่งมอบบ้าน 8 ถึง 15 รูป พร้อมขนาด จำนวนห้อง อำเภอ และงบ</li><li>รีวิวลูกค้า รูปบ้านคู่กับข้อความจริงของลูกค้า</li><li>แบบบ้านพร้อมรหัสและราคาเริ่มต้น ทีละแบบ</li><li>โพสต์ชวนตอบ เช่น ทายงบ หรือให้เลือกระหว่างสองแบบ</li><li>ตารางงวดงาน ใบอนุญาต หรือเอกสารบริษัท (ปิดข้อมูลส่วนตัวลูกค้า)</li></ul>
+     <p class="note" style="margin-top:8px">ข้อความไม่เกิน 5 บรรทัดก่อนคำว่า "ดูเพิ่มเติม" บรรทัดแรกต้องบอกเรื่องที่สำคัญที่สุด</p>
+    </div>
+   </div>
+   <p class="note" style="margin-top:10px">หมายเหตุ: เวลาที่แนะนำเป็นจุดเริ่มต้นที่ใช้กันทั่วไป หลังลงครบ 4 สัปดาห์ ให้เปิด Meta Business Suite เมนู "ข้อมูลเชิงลึก" แล้วดูช่วงเวลาที่ผู้ติดตามของเพจออนไลน์มากที่สุด แล้วปรับตามนั้น</p>
+  </div>
+  <div class="sec"><h3>มาตรฐานคุณภาพ ให้ภาพคมชัดและไม่แตก</h3>
+   <p class="lead">ภาพที่แตกหรือมืดทำให้คนเลื่อนผ่านทันที และทำให้บริษัทดูไม่มืออาชีพ ไม่ต้องใช้กล้องแพง มือถือรุ่นปัจจุบันถ่ายได้พอ ขอให้ตั้งค่าและส่งออกไฟล์ตามตารางนี้ทุกครั้ง</p>
+   <div class="scroll"><table class="stack"><thead><tr><th>เรื่อง</th><th>Reels</th><th>โพสต์รูปและอัลบั้ม</th></tr></thead><tbody>
+    <tr><td><b>สัดส่วนภาพ</b></td><td>แนวตั้ง 9:16 ขนาด 1080 x 1920 พิกเซล</td><td>แนวตั้ง 4:5 ขนาด 1080 x 1350 พิกเซล (เห็นเต็มจอที่สุดในฟีด) หรือจัตุรัส 1:1 ขนาด 1080 x 1080</td></tr>
+    <tr><td><b>ตั้งค่ากล้องตอนถ่าย</b></td><td>1080p หรือ 4K ที่ 30 เฟรมต่อวินาที เปิดกันสั่น</td><td>ใช้กล้องหลัก ไม่ซูมด้วยนิ้ว ถ้าต้องการใกล้ขึ้นให้เดินเข้าไป</td></tr>
+    <tr><td><b>ความยาวหรือจำนวน</b></td><td>15 ถึง 60 วินาที คลิปส่งมอบยาวได้ถึง 90 วินาที</td><td>อัลบั้ม 8 ถึง 15 รูป รูปแรกต้องเป็นรูปที่สวยที่สุด</td></tr>
+    <tr><td><b>แสง</b></td><td colspan="2">ถ่ายช่วงเช้า 8.00 ถึง 10.00 น. หรือบ่าย 15.00 ถึง 17.00 น. ให้แดดอยู่ด้านหลังคนถ่าย ไม่ถ่ายย้อนแสง เช็ดเลนส์ก่อนถ่ายทุกครั้ง เพราะฝุ่นที่ไซต์ทำให้ภาพมัว</td></tr>
+    <tr><td><b>เสียง</b></td><td>ใช้ไมค์หนีบปกเสื้อ ห่างจากเครื่องจักร เพลงประกอบเบากว่าเสียงพูด</td><td>ไม่เกี่ยว</td></tr>
+    <tr><td><b>ตัวหนังสือบนจอ</b></td><td>ใส่ซับไตเติลทุกคลิป เพราะคนส่วนใหญ่ดูแบบปิดเสียง ตัวหนังสืออยู่กลางจอ เว้นขอบบนและล่างไว้ราว 15% เพราะปุ่มของ Facebook จะทับ</td><td>ตัวหนังสือบนรูปไม่เกินสองบรรทัด ใช้ฟอนต์และสีเดียวกันทุกโพสต์</td></tr>
+    <tr><td><b>ส่งออกไฟล์</b></td><td>CapCut เลือกความละเอียด 1080p เฟรม 30 และอัตราบิตแบบ "สูง"</td><td>Canva ดาวน์โหลดเป็น PNG หรือ JPG คุณภาพสูงสุด ขนาด 1080 พิกเซลขึ้นไป</td></tr>
+   </tbody></table></div>
+   <h4 style="margin-top:20px">อัปโหลดยังไงให้ภาพไม่แตก</h4>
+   <ol class="steps">
+    <li><b>เปิดอัปโหลดแบบ HD ในแอป Facebook</b><div class="howto">กดรูปโปรไฟล์ เลือก "การตั้งค่าและความเป็นส่วนตัว" แล้ว "การตั้งค่า" เลื่อนหา "สื่อ" ตั้งคุณภาพวิดีโอและรูปภาพเป็นคุณภาพสูงสุด (HD) ทำครั้งเดียวในมือถือทุกเครื่องที่ใช้โพสต์</div></li>
+    <li><b>อัปโหลดผ่าน Wi-Fi</b><div class="howto">ถ้าสัญญาณมือถือช้า Facebook จะลดคุณภาพไฟล์ให้อัตโนมัติ หรือใช้ Meta Business Suite บนคอมพิวเตอร์ ซึ่งตั้งเวลาโพสต์ล่วงหน้าได้ด้วย</div></li>
+    <li><b>ใช้ไฟล์ต้นฉบับเสมอ</b><div class="howto">ไม่ดาวน์โหลดคลิปจาก Facebook, TikTok หรือ LINE แล้วอัปโหลดซ้ำ ไม่แคปหน้าจอรูปมาใช้ เพราะทุกครั้งที่ไฟล์ถูกบีบอัด ภาพจะแตกเพิ่ม ส่งไฟล์ในทีมผ่าน Google Drive แทน LINE</div></li>
+    <li><b>เช็กก่อนกดเผยแพร่</b><div class="howto">ดูตัวอย่างในมือถือหนึ่งรอบ ตัวหนังสือถูกปุ่มทับไหม ภาพเอียงไหม เสียงดังพอไหม</div></li>
+   </ol>
+  </div>
+  <div class="sec"><h3>ตาราง 4 สัปดาห์แรก</h3>
+   <div class="lib-f" id="calf"><button type="button" class="btn" data-f="all" aria-pressed="true">ทั้งหมด</button><button type="button" class="btn" data-f="r" aria-pressed="false">เฉพาะ Reels</button><button type="button" class="btn" data-f="p" aria-pressed="false">เฉพาะโพสต์</button></div>
+  <div id="cal"></div>
+  </div>
+  <div class="card sec" style="margin-top:24px"><h4>จังหวะประจำสัปดาห์หลังจากเดือนแรก</h4>
+   <div class="scroll"><table class="stack"><thead><tr><th>วัน</th><th>ประเภท</th><th>เนื้อหา</th></tr></thead><tbody>
+    <tr><td>จันทร์</td><td>Reel</td><td>ซีรีส์บ้านลูกค้า อัปเดตความคืบหน้าเป็นเปอร์เซ็นต์</td></tr>
+    <tr><td>อังคาร</td><td>โพสต์</td><td>อัลบั้มรูป รีวิว หรือตอบคำถามที่ลูกค้าถามบ่อย</td></tr>
+    <tr><td>พุธ</td><td>Reel</td><td>คลิปความรู้ หรือหัวหน้างานตรวจงาน</td></tr>
+    <tr><td>ศุกร์</td><td>Reel</td><td>ส่งมอบบ้าน เดินชมบ้าน หรือคุยกับเจ้าของบ้าน</td></tr>
+    <tr><td>เสาร์</td><td>โพสต์</td><td>โพสต์ชวนคอมเมนต์ เช่น ทายงบประมาณ หรือให้เลือกระหว่างสองแบบ</td></tr>
+   </tbody></table></div>
+  </div>
+  <div class="nextprev"></div>
+ </div>
+</section>
+
+<!-- ================= FOLLOWERS ================= -->
+<section class="topic" id="followers" data-t="เพิ่มผู้ติดตามแบบไม่ใช้เงิน" data-g="3">
+ <div class="thead"><div class="k">เพิ่มผู้ติดตาม</div><h2>จาก 568 เป็น 2,500 คนใน 3 เดือน</h2><p>ผู้ติดตามที่มีค่าสำหรับธุรกิจรับสร้างบ้าน คือคนในพื้นที่ที่มีที่ดินอยู่แล้ว หรือกำลังเก็บเงินจะสร้างบ้านในอีกหนึ่งถึงสามปี คนกลุ่มนี้จะเห็นคลิปของเราไปเรื่อยๆ จนวันที่พร้อม แล้วนึกถึงเราเป็นเจ้าแรก</p><p>ไม่ควรซื้อผู้ติดตามจากบริการปั๊มยอด เพราะส่วนใหญ่เป็นบัญชีปลอมหรือคนต่างประเทศ เมื่อ Facebook เห็นว่าคนติดตามไม่สนใจโพสต์ ก็จะส่งคลิปไปหาคนน้อยลง และเวลายิงแอดจะแพงขึ้นด้วย</p><span class="goal">เป้าหมายสะสม: ม.ค. <b>900</b> ก.พ. <b>1,500</b> มี.ค. <b>2,500</b></span></div>
+ <div class="body">
+  <p class="lead">หกวิธีด้านล่างเรียงจากใช้เงินน้อยไปมาก ห้าวิธีแรกไม่ต้องใช้เงิน ทำพร้อมกันได้ตั้งแต่เดือนแรก ส่วนวิธีสุดท้ายคือการยิงแอด มีรายละเอียดแยกไว้ในหัวข้อ "แอดเพิ่มผู้ติดตามภาคเหนือ"</p>
+  <ol class="steps sec">
+   <li><b>ชวนคนรู้จักมากดติดตาม</b>เป็นฐานแรกที่ได้เร็วที่สุด และคนกลุ่มนี้มักช่วยกดถูกใจและแชร์คลิปช่วงแรกให้ด้วย
+    <div class="howto"><ol><li>ใช้งานในนามเพจ เข้าหน้าเพจ กดปุ่มจุดสามจุดใต้ภาพปก แล้วเลือก "เชิญเพื่อน"</li><li>เจ้าของและทีมงานทุกคนเชิญเพื่อนในบัญชีส่วนตัวของตัวเอง เช่น ญาติ ลูกค้าเก่า ช่างที่เคยทำงานด้วย และร้านวัสดุ</li><li>แชร์โพสต์แนะนำบริษัทลงหน้าโปรไฟล์ส่วนตัว เขียนสั้นๆ ว่าฝากกดติดตามเพจบริษัทด้วย</li></ol></div>
+    <div class="cost"><span>ไม่มีค่าใช้จ่าย</span><span class="r">คาดว่าได้ประมาณ 150 ถึง 300 คน</span></div></li>
+   <li><b>จบทุกคลิปด้วยการชวนติดตาม</b>โดยเฉพาะคลิปที่เป็นซีรีส์มีตอนต่อ คนที่อยากรู้ว่าบ้านหลังนั้นจะออกมาเป็นอย่างไรจะกดติดตามไว้
+    <div class="howto">ท้ายคลิปใส่ตัวหนังสือว่า "กดติดตาม ดูบ้านหลังนี้ตอนต่อไป" และเขียนประโยคเดียวกันเป็นบรรทัดสุดท้ายของแคปชัน ดูตัวอย่างได้จากคลิป Art-Home EP.2 ที่ได้ 17,000 วิว ในหัวข้อตัวอย่างคลิป</div>
+    <div class="cost"><span>ไม่มีค่าใช้จ่าย</span><span class="r">เพิ่มสัดส่วนคนดูที่กลายเป็นผู้ติดตาม</span></div></li>
+   <li><b>แชร์คลิปเข้ากลุ่ม Facebook ในพื้นที่</b>คนพะเยาจำนวนมากหาช่างและถามเรื่องบ้านในกลุ่มของจังหวัดและอำเภอ
+    <div class="howto"><ol><li>ค้นหาใน Facebook ด้วยคำว่า คนพะเยา ซื้อขายที่ดินพะเยา ตลาดนัดพะเยา คนเชียงคำ คนดอกคำใต้ แล้วขอเข้าร่วม</li><li>อ่านกฎของกลุ่มก่อน บางกลุ่มห้ามโฆษณา กลุ่มแบบนั้นให้แชร์เฉพาะคลิปความรู้ เช่น "ดินพะเยาต้องถมสูงแค่ไหน"</li><li>แชร์สัปดาห์ละ 1 ถึง 2 กลุ่ม ไม่ควรแชร์เข้าหลายกลุ่มในวันเดียว Facebook อาจมองว่าเป็นสแปมแล้วจำกัดการใช้งานบัญชี</li><li>เวลามีคนถามเรื่องสร้างบ้านในกลุ่ม ให้ตอบด้วยความรู้ก่อน ไม่ขายตรง แล้วค่อยชวนทักมาที่เพจ</li></ol></div>
+    <div class="cost"><span>ไม่มีค่าใช้จ่าย</span><span class="r">ได้คนในพื้นที่ที่ตรงกลุ่มที่สุด</span></div></li>
+   <li><b>ให้เจ้าของบ้านช่วยแชร์คลิปบ้านของตัวเอง</b>เพื่อนและญาติของเจ้าของบ้านส่วนใหญ่เป็นคนในพื้นที่ที่เคยเห็นบ้านหลังนั้นจริง คนกลุ่มนี้เชื่อสิ่งที่เห็นมากกว่าโฆษณา
+    <div class="howto"><ol><li>ขออนุญาตเจ้าของบ้านก่อน แล้วแท็กชื่อเจ้าของบ้านตอนลงคลิป</li><li>ส่งลิงก์คลิปให้เจ้าของบ้านทาง LINE พร้อมขอให้ช่วยแชร์ให้ญาติดู (มีข้อความสำเร็จรูปด้านล่าง)</li></ol></div>
+    <div class="cost"><span>ไม่มีค่าใช้จ่าย</span><span class="r">การแชร์หนึ่งครั้งทำให้คนเห็นเพิ่มหลักร้อย</span></div></li>
+   <li><b>ตอบทุกคอมเมนต์ภายในชั่วโมงแรก</b>คลิปที่มีคนคุยกันต่อเนื่อง Facebook จะส่งไปให้คนเห็นมากขึ้น และคนที่คอมเมนต์ถามมักเป็นคนที่สนใจจริง
+    <div class="howto">ตอบให้มีคำถามกลับเสมอ เช่น มีคนถามว่าหลังนี้ราคาเท่าไหร่ ให้ตอบว่า "หลังนี้ประมาณ 1.5 ล้านครับ ที่ดินอยู่อำเภอไหนครับ เดี๋ยวทักไปให้รายละเอียดเพิ่ม" แล้วกดตอบกลับแบบส่วนตัว (ใต้คอมเมนต์มีปุ่มส่งข้อความส่วนตัว)</div>
+    <div class="cost"><span>ไม่มีค่าใช้จ่าย</span><span class="r">คอมเมนต์คือรายชื่อลูกค้าที่สนใจ</span></div></li>
+   <li><b>ยิงแอดเพิ่มผู้ติดตาม (เริ่มเดือนกุมภาพันธ์)</b>เอาคลิปที่คนดูเยอะไปยิงหาคนในภาคเหนือ อ่านวิธีตั้งค่าทีละขั้นได้ที่ <a href="#northads">แอดเพิ่มผู้ติดตามภาคเหนือ</a>
+    <div class="cost"><span>ประมาณ ฿4,500 ต่อเดือน</span><span class="r">คาดว่าได้ 900 ถึง 2,200 คน (ราว ฿2 ถึง 5 ต่อคน)</span></div></li>
+  </ol>
+  <div class="card sec"><h4>ข้อความขอรีวิวและขอให้แชร์ (กดคัดลอกได้)</h4><div id="followcopy"></div></div>
+  <div class="nextprev"></div>
+ </div>
+</section>
+
+<!-- ================= NORTH ADS ================= -->
+<section class="topic" id="northads" data-t="แอดผู้ติดตามภาคเหนือ" data-g="3">
+ <div class="thead"><div class="k">ยิงแอดเพิ่มผู้ติดตาม เจาะภาคเหนือ</div><h2>ได้ผลไหม และตั้งค่ายังไง</h2><p>คำตอบสั้นๆ คือได้ผล ถ้าทำสามอย่างนี้ให้ครบ อย่างแรกใช้คลิปที่พิสูจน์แล้วว่าคนดูชอบ อย่างที่สองจำกัดพื้นที่ให้ตรงกับที่รับงานจริง และอย่างที่สามคือต้องมีคลิปใหม่ลงต่อเนื่อง ให้คนที่เพิ่งกดติดตามมีอะไรดูต่อ ถ้าเอาโปสเตอร์ไปยิง หรือยิงกว้างทั้งประเทศ จะได้ผู้ติดตามราคาถูกแต่ไม่ใช่คนที่จะจ้างสร้างบ้าน</p><span class="goal">งบแนะนำ <b>฿150 ต่อวัน</b> ราว <b>฿4,500 ต่อเดือน</b> เริ่มเดือน ก.พ. 2570</span></div>
+ <div class="body">
+  <div class="g2 sec">
+   <div class="card"><span class="pill ok">ข้อดี</span><ul style="margin:0"><li>ได้ฐานคนในพื้นที่เร็วกว่ารอให้คลิปโตเองหลายเท่า</li><li>คลิปที่ลงหลังจากนั้นจะมีคนเห็นตั้งต้นมากขึ้น เพราะ Facebook ส่งคลิปให้ผู้ติดตามก่อน</li><li>หน้าเพจที่มีผู้ติดตามหลักพันดูน่าเชื่อถือกว่าหลักร้อย ช่วยเวลาลูกค้ากดเข้ามาดูก่อนทัก</li><li>ต่างจังหวัดค่าโฆษณามักถูกกว่ากรุงเทพ</li></ul></div>
+   <div class="card"><span class="pill bad">ข้อควรระวัง</span><ul style="margin:0"><li>ผู้ติดตามที่ได้จากแอดจำนวนหนึ่งจะไม่กลับมาดูคลิปอีก เป็นเรื่องปกติ</li><li>ถ้าหยุดลงคลิปหลังยิงแอด คนที่เพิ่งติดตามจะลืมเพจ เงินที่จ่ายไปก็ได้ผลน้อย</li><li>ผู้ติดตามยังไม่ใช่ลูกค้า ต้องตามด้วยแอดให้ทักแชทในเดือนถัดไป</li><li>ไม่ควรเริ่มยิงตอนที่ยังมีคลิปในเพจไม่ถึง 10 ตัว</li></ul></div>
+  </div>
+  <div class="sec map">
+   <svg viewBox="0 0 360 380" role="img" aria-label="แผนผังพื้นที่ยิงแอด พะเยาอยู่ตรงกลาง ล้อมด้วยเชียงราย ลำปาง แพร่ น่าน และเชียงใหม่">
+    <rect width="360" height="380" rx="16" fill="#0b2f80"/>
+    <g font-family="Kanit,sans-serif" text-anchor="middle">
+     <rect x="128" y="30" width="150" height="70" rx="12" fill="#2a5ad0"/><text x="203" y="62" font-size="16" fill="#fff">เชียงราย</text><text x="203" y="83" font-size="12" fill="#d5e0ff">ชุด B</text>
+     <rect x="20" y="110" width="100" height="120" rx="12" fill="#1a3f8f" stroke="#5f7fc8" stroke-dasharray="5 5"/><text x="70" y="166" font-size="15" fill="#b9c8ee">เชียงใหม่</text><text x="70" y="186" font-size="12" fill="#b9c8ee">ยังไม่ยิง</text>
+     <rect x="128" y="110" width="150" height="110" rx="14" fill="#f2bd4a"/><text x="203" y="160" font-size="22" fill="#0b2f80" font-weight="700">พะเยา</text><text x="203" y="184" font-size="12" fill="#0b2f80">ชุด A งบหลัก</text>
+     <rect x="286" y="110" width="58" height="150" rx="12" fill="#2a5ad0"/><text x="315" y="180" font-size="15" fill="#fff">น่าน</text><text x="315" y="200" font-size="12" fill="#d5e0ff">ชุด B</text>
+     <rect x="70" y="240" width="110" height="80" rx="12" fill="#2a5ad0"/><text x="125" y="275" font-size="15" fill="#fff">ลำปาง</text><text x="125" y="295" font-size="12" fill="#d5e0ff">ชุด B</text>
+     <rect x="188" y="230" width="90" height="90" rx="12" fill="#2a5ad0"/><text x="233" y="270" font-size="15" fill="#fff">แพร่</text><text x="233" y="290" font-size="12" fill="#d5e0ff">ชุด B</text>
+     <text x="180" y="355" font-size="12" fill="#d5e0ff">ชุด C ยิงแยก: คนในกรุงเทพและปริมณฑล</text>
+    </g>
+   </svg>
+   <div>
+    <h3>แบ่งพื้นที่เป็น 3 ชุด</h3>
+    <p>แยกพื้นที่เป็นชุดโฆษณาคนละชุด เพื่อจะได้เห็นว่าจังหวัดไหนได้ผู้ติดตามราคาเท่าไหร่ ถ้ารวมทุกจังหวัดไว้ในชุดเดียว Facebook จะเทงบไปที่จังหวัดที่ถูกที่สุด ซึ่งอาจไม่ใช่พะเยา</p>
+    <p>เชียงใหม่ยังไม่แนะนำในช่วงแรก เพราะมีเพจรับสร้างบ้านใหญ่ๆ อยู่หลายเจ้า และระยะทางไกลสำหรับการคุมงาน ถ้าจะรับงานที่เชียงใหม่จริง ค่อยเพิ่มเป็นชุดที่สี่หลังจากชุด A และ B ได้ผลดีแล้ว</p>
+    <p>ชุด C ทดลองหาคนพะเยาที่ไปทำงานต่างถิ่น ซึ่งเป็นกลุ่มที่มักส่งเงินกลับมาสร้างบ้านให้พ่อแม่ Facebook ไม่มีตัวเลือกให้เลือกคนตามบ้านเกิดโดยตรงแล้ว จึงใช้วิธียิงในกรุงเทพด้วยคลิปและแคปชันที่พูดถึงพะเยาชัดๆ ให้คนที่เกี่ยวข้องหยุดดูเอง</p>
+   </div>
+  </div>
+  <div class="sec"><h3>โครงสร้างแคมเปญ</h3>
+   <div class="scroll"><table class="stack"><thead><tr><th>ชุดโฆษณา</th><th>พื้นที่</th><th>อายุ</th><th>งบต่อวัน</th><th>คลิปที่ใช้</th></tr></thead><tbody>
+    <tr><td><b>A พะเยา</b></td><td>จังหวัดพะเยาทั้งจังหวัด</td><td>28–60</td><td class="n">฿80</td><td>คลิปส่งมอบหรือคลิปความรู้ที่ได้วิวสูงสุด 2 ถึง 3 ตัว</td></tr>
+    <tr><td><b>B เหนือตอนบน</b></td><td>เชียงราย ลำปาง แพร่ น่าน</td><td>28–60</td><td class="n">฿50</td><td>คลิปเดียวกับชุด A แต่แคปชันบอกว่ารับงานในจังหวัดนั้นด้วย</td></tr>
+    <tr><td><b>C คนพะเยาต่างถิ่น</b></td><td>กรุงเทพ นนทบุรี ปทุมธานี สมุทรปราการ</td><td>28–55</td><td class="n">฿20–30</td><td>คลิป "สร้างบ้านให้พ่อแม่ที่พะเยา" ลองหนึ่งเดือนแล้วดูผล</td></tr>
+   </tbody></table></div>
+   <p class="note" style="margin-top:8px">รวมประมาณ ฿150 ถึง 160 ต่อวัน หรือราว ฿4,500 ถึง 4,800 ต่อเดือน</p>
+  </div>
+  <div class="sec"><h3>ตั้งค่าใน Ads Manager ทีละขั้น</h3>
+   <p class="lead">ใช้คอมพิวเตอร์จะง่ายกว่ามือถือ ชื่อเมนูในขั้นตอนอ้างอิงจากหน้าภาษาไทยของ Ads Manager ซึ่ง Facebook เปลี่ยนคำบ่อย ถ้าไม่เจอคำตรงตัว ให้หาคำที่ความหมายใกล้เคียง</p>
+   <ol class="steps">
+    <li><b>เตรียมก่อนเริ่ม</b>ต้องมีคลิปที่ผ่านการบูสต์ในเดือนมกราคมแล้วว่าคนดูจนจบเยอะ อย่างน้อย 2 ตัว และให้เจ้าของเพจผูกบัตรหรือเติมเงินในบัญชีโฆษณาให้เรียบร้อย
+     <div class="howto">วิธีดูว่าคลิปไหนดี เข้า Meta Business Suite แล้วไปที่ "ข้อมูลเชิงลึก" เลือกเนื้อหา ดูคลิปที่ยอดดูสูงและเวลาดูเฉลี่ยนาน หรือดูจากผลบูสต์เดือนมกราคม ตัวที่ต้นทุนต่อการดูต่ำกว่า ฿0.30 ถือว่าดี</div></li>
+    <li><b>สร้างแคมเปญ</b>
+     <div class="howto"><ol><li>เข้า adsmanager.facebook.com เลือกบัญชีโฆษณาของเพจจรูญรัตน แล้วกดปุ่ม "สร้าง"</li><li>เลือกวัตถุประสงค์ "การมีส่วนร่วม" แล้วกดดำเนินการต่อ</li><li>ตั้งชื่อแคมเปญให้จำง่าย เช่น "ผู้ติดตาม ภาคเหนือ ก.พ.70"</li><li>ถ้าระบบถามเรื่องหมวดหมู่โฆษณาพิเศษ (เช่น ที่อยู่อาศัย) ให้อ่านคำอธิบายก่อน ข้อกำหนดนี้ใช้กับโฆษณาในบางประเทศ ถ้าไม่ได้บังคับให้เลือก ไม่ต้องเลือก</li></ol></div></li>
+    <li><b>ตั้งค่าชุดโฆษณา A พะเยา</b>
+     <div class="howto"><ol><li>ตรง "ตำแหน่งการแปลง" เลือก "เพจ Facebook" แล้วเลือกเพจจรูญรัตน</li><li>ตรง "เป้าหมายประสิทธิภาพ" เลือก "เพิ่มจำนวนการกดถูกใจเพจให้ได้มากที่สุด"</li><li>งบประมาณรายวัน ฿80 ตั้งวันเริ่ม และวันสิ้นสุดอีก 30 วัน</li><li>กลุ่มเป้าหมาย ตรงตำแหน่งที่ตั้ง ลบ "ประเทศไทย" ออก แล้วพิมพ์ "พะเยา" เลือกรายการที่เป็นจังหวัด</li><li>อายุ 28 ถึง 60 ปี เพศทั้งหมด ภาษาไทย</li><li>ความสนใจไม่ต้องใส่ในรอบแรก เพราะพะเยาเป็นจังหวัดเล็ก ถ้าใส่ความสนใจเพิ่ม กลุ่มจะแคบเกินไปจนค่าโฆษณาแพง ปล่อยให้ระบบหาคนที่มีแนวโน้มจะกดถูกใจเอง</li><li>ตำแหน่งจัดวาง เลือกแบบกำหนดเอง ติ๊กเฉพาะ Facebook ฟีด และ Facebook Reels ตัด Audience Network ออก เพราะมักได้การกดจากแอปเกมที่ไม่ใช่คนสนใจจริง</li></ol></div></li>
+    <li><b>ใส่ตัวโฆษณา</b>
+     <div class="howto"><ol><li>เลือก "ใช้โพสต์ที่มีอยู่" แล้วเลือก Reel ที่คนดูเยอะ ข้อดีคือยอดถูกใจและคอมเมนต์ที่มีอยู่แล้วจะติดไปกับโฆษณา ทำให้ดูน่าเชื่อกว่าโพสต์ใหม่ที่ยังไม่มีใครกด</li><li>สร้างโฆษณา 2 ถึง 3 ตัวในชุดเดียวกัน คนละคลิป ระบบจะเลือกตัวที่ได้ผลดีกว่าให้เอง</li><li>กดเผยแพร่ แล้วรอ Facebook ตรวจ ปกติไม่เกิน 24 ชั่วโมง</li></ol></div></li>
+    <li><b>ทำชุด B และ C</b>
+     <div class="howto">กลับไปที่ชุดโฆษณา A กดทำสำเนา แล้วเปลี่ยนแค่พื้นที่ งบ และคลิปตามตารางด้านบน ไม่ต้องตั้งใหม่ทั้งหมด</div></li>
+    <li><b>ปล่อยให้วิ่ง 3 ถึง 4 วันโดยไม่แก้</b>ช่วงแรก Facebook ยังเรียนรู้ว่าควรส่งโฆษณาให้ใคร ถ้าแก้บ่อยจะต้องเริ่มเรียนรู้ใหม่ ค่าโฆษณาจะสูงขึ้น
+     <div class="howto">หลังวันที่สี่ ดูคอลัมน์ "ราคาต่อการกดถูกใจเพจ" ถ้าโฆษณาตัวไหนแพงกว่าค่าเฉลี่ยของชุดเกินสองเท่า ให้ปิดตัวนั้น ถ้าทั้งชุดแพงเกิน ฿5 ต่อคน ให้เปลี่ยนคลิปก่อน ยังไม่ต้องแตะกลุ่มเป้าหมาย</div></li>
+    <li><b>ตรวจว่าได้คนตรงพื้นที่หรือไม่ ทุกวันจันทร์</b>
+     <div class="howto">เข้า Meta Business Suite เลือก "ข้อมูลเชิงลึก" แล้ว "กลุ่มเป้าหมาย" ดูเมืองของผู้ติดตาม ถ้าผู้ติดตามใหม่ส่วนใหญ่อยู่ในพะเยา เชียงราย ลำปาง แพร่ และน่าน แปลว่ายิงถูกกลุ่ม ถ้ามีจังหวัดอื่นปนมาเยอะ ให้กลับไปตรวจการตั้งค่าพื้นที่</div></li>
+   </ol>
+  </div>
+  <div class="g2 sec">
+   <div class="card"><h4>ทางลัดสำหรับคนไม่ถนัด Ads Manager</h4><p>ในแอป Facebook หน้าเพจจะมีปุ่ม "โปรโมท" หรือ "โฆษณา" กดแล้วเลือกเป้าหมายแบบ "รับการกดถูกใจเพจเพิ่มขึ้น" ถ้ามีให้เลือก จากนั้นสร้างกลุ่มเป้าหมายใหม่ ใส่พื้นที่และอายุตามตารางด้านบน แล้วตั้งงบรายวัน</p><p style="margin:0">ทางนี้ง่ายกว่า แต่แยกพื้นที่เป็นหลายชุดไม่ได้ และบางบัญชีไม่มีเป้าหมายแบบกดถูกใจเพจให้เลือกแล้ว ถ้าไม่เจอให้ใช้ Ads Manager ตามขั้นตอนด้านบน</p></div>
+   <div class="card"><h4>แคปชันสำหรับแอดผู้ติดตาม (กดคัดลอกได้)</h4><div id="nacopy"></div></div>
+  </div>
+  <div class="sec"><h3>ผลที่คาดได้</h3>
+   <div class="scroll"><table class="stack"><thead><tr><th>งบต่อเดือน</th><th>ผู้ติดตามที่คาด</th><th>คนที่เห็นคลิปโดยประมาณ</th><th>เหมาะกับ</th></tr></thead><tbody>
+    <tr><td class="n">฿3,000</td><td>600 ถึง 1,500 คน</td><td>20,000 ถึง 40,000 คน</td><td>ยิงเฉพาะชุด A พะเยา</td></tr>
+    <tr><td class="n">฿4,500</td><td>900 ถึง 2,200 คน</td><td>30,000 ถึง 60,000 คน</td><td>แผนแนะนำ ชุด A B C</td></tr>
+    <tr><td class="n">฿9,000</td><td>1,800 ถึง 4,000 คน</td><td>60,000 ถึง 110,000 คน</td><td>เมื่อมีคลิปที่ได้ผลดีหลายตัวแล้ว</td></tr>
+   </tbody></table></div>
+   <p class="note" style="margin-top:8px">คิดจากค่าผู้ติดตามราว ฿2 ถึง 5 ต่อคน ซึ่งเป็นช่วงที่พบบ่อยในต่างจังหวัด ตัวเลขจริงขึ้นกับคุณภาพคลิปเป็นหลัก ไม่ใช่การรับประกัน ใช้ผลของสัปดาห์แรกมาปรับประมาณการใหม่</p>
+  </div>
+  <div class="nextprev"></div>
+ </div>
+</section>
+
+<!-- ================= AWARENESS ================= -->
+<section class="topic" id="awareness" data-t="ทำให้คนรู้จักเพจ" data-g="3">
+ <div class="thead"><div class="k">ทำให้คนรู้จักเพจมากขึ้น</div><h2>ใช้งานจริงที่หน้าไซต์ให้เป็นป้ายโฆษณา</h2><p>ธุรกิจรับสร้างบ้านได้เปรียบเรื่องหนึ่ง คือมีไซต์งานตั้งอยู่กลางหมู่บ้านเป็นเดือนๆ คนในละแวกนั้นขับรถผ่านทุกวัน และคนที่เห็นบ้านกำลังขึ้นโครงมักสงสัยว่าใครสร้าง ถ้าที่ไซต์มีป้ายชื่อเพจกับ QR code คนกลุ่มนี้จะกลายเป็นผู้ติดตามที่อยู่ใกล้และสนใจจริง</p><p>หัวข้อนี้รวมวิธีทำให้คนรู้จักเพจทั้งนอกออนไลน์และในออนไลน์ เรียงจากสิ่งที่ควรทำก่อน ทุกข้อบอกค่าใช้จ่ายโดยประมาณ</p></div>
+ <div class="body">
+  <div class="sec"><h3>นอกออนไลน์</h3>
+   <ol class="steps">
+    <li><b>ป้ายหน้าไซต์งานทุกหลัง</b>เป็นวิธีที่คุ้มที่สุด ป้ายหนึ่งผืนใช้ได้ตลอดช่วงก่อสร้าง 4 ถึง 6 เดือน แล้วย้ายไปไซต์ใหม่ได้
+     <div class="howto"><ol><li>ทำป้ายไวนิลขนาดประมาณ 1 x 2 เมตร ใส่ชื่อ "รับสร้างบ้านพะเยา จรูญรัตน" ตัวใหญ่ เบอร์โทร และ QR code ที่ลิงก์ไปเพจ</li><li>สร้าง QR code ได้ฟรีจากแอป Facebook โดยเข้าหน้าเพจ กดจุดสามจุด แล้วเลือก "QR code" หรือใช้เว็บสร้าง QR ทั่วไปกับลิงก์ชื่อผู้ใช้ของเพจ</li><li>เขียนข้อความเชิญชวนสั้นๆ เช่น "สแกนดูบ้านหลังนี้ตั้งแต่วันแรก" คนจะสแกนเพราะอยากรู้</li><li>ขออนุญาตเจ้าของบ้านก่อนติดป้าย</li></ol></div>
+     <div class="cost"><span>ป้ายละ ฿300 ถึง 600</span><span class="r">ได้คนในหมู่บ้านและคนที่สัญจรผ่าน</span></div></li>
+    <li><b>สติกเกอร์บนรถทีมงาน</b>รถกระบะของทีมวิ่งทั่วจังหวัดทุกวัน ไปร้านวัสดุ ไปหลายไซต์ เป็นป้ายเคลื่อนที่
+     <div class="howto">ติดชื่อเพจ เบอร์โทร และ QR code ที่ท้ายกระบะและประตูข้าง ใช้สีน้ำเงินทองเดียวกับโลโก้ ร้านป้ายในเมืองพะเยารับทำได้</div>
+     <div class="cost"><span>คันละ ฿1,500 ถึง 3,000</span><span class="r">ใช้ได้นานหลายปี</span></div></li>
+    <li><b>เสื้อทีมงานพิมพ์ชื่อเพจ</b>ทำให้ทีมดูเป็นมืออาชีพในคลิป และเป็นป้ายเดินได้ตอนอยู่ที่ไซต์หรือร้านวัสดุ
+     <div class="howto">สกรีนโลโก้ด้านหน้า และชื่อเพจกับ QR code ด้านหลัง ทำทั้งเสื้อยืดและเสื้อสะท้อนแสง ให้ช่างใส่ทุกครั้งที่มีการถ่ายคลิป</div>
+     <div class="cost"><span>ตัวละ ฿150 ถึง 250 ทำ 10 ตัวราว ฿1,500 ถึง 2,500</span></div></li>
+    <li><b>ฝากนามบัตรและใบปลิวที่ร้านวัสดุก่อสร้าง</b>คนที่กำลังจะสร้างบ้านมักไปเดินดูวัสดุก่อนหาช่าง ร้านวัสดุจึงเป็นจุดที่เจอลูกค้าก่อนเจ้าอื่น
+     <div class="howto"><ol><li>เลือกร้านวัสดุที่ทีมซื้อของเป็นประจำ 3 ถึง 5 ร้าน</li><li>ขอวางนามบัตรหรือใบปลิว A5 ที่เคาน์เตอร์ ใบปลิวใส่รูปบ้านที่สร้างเสร็จ 3 หลัง พร้อม QR code ไปเพจ</li><li>ตอบแทนร้านด้วยการซื้อวัสดุต่อเนื่อง หรือแท็กชื่อร้านในคลิปตอนพูดถึงวัสดุ</li></ol></div>
+     <div class="cost"><span>นามบัตรและใบปลิวรวมราว ฿800 ถึง 1,500</span></div></li>
+    <li><b>เปิดบ้านให้คนดูหนึ่งวัน (Open house)</b>คนที่ยังลังเลอยากเห็นงานจริงก่อน การเปิดบ้านที่เพิ่งสร้างเสร็จให้เข้าชมตอบโจทย์นี้ตรงที่สุด
+     <div class="howto"><ol><li>ขออนุญาตเจ้าของบ้านที่เพิ่งรับมอบ ตกลงวันและเวลา เช่น วันเสาร์ 9 โมงถึงบ่าย 3</li><li>โพสต์ประกาศล่วงหน้า 1 สัปดาห์ และยิงแอดเฉพาะรัศมี 15 กิโลเมตรรอบบ้านหลังนั้น งบประมาณ ฿500</li><li>วันงานให้หัวหน้างานพาเดินอธิบายโครงสร้าง วัสดุ และเปิดไลฟ์ในเพจ</li><li>เตรียมแบบฟอร์มให้คนที่สนใจกรอกชื่อ เบอร์ และอำเภอที่จะสร้าง</li><li>มอบของขวัญขอบคุณเจ้าของบ้านที่ให้ใช้สถานที่</li></ol></div>
+     <div class="cost"><span>แอด ฿500 ของว่างและของขวัญราว ฿1,500 ถึง 3,000</span><span class="r">ได้รายชื่อคนสนใจจริงพร้อมคลิปอีกหลายตัว</span></div></li>
+    <li><b>ร่วมมือกับคนที่เจอลูกค้าก่อนเรา</b>คนขายที่ดิน นายหน้า ธนาคารที่ปล่อยสินเชื่อปลูกสร้าง ร้านเฟอร์นิเจอร์และผ้าม่าน ล้วนเจอลูกค้าที่กำลังจะสร้างบ้าน
+     <div class="howto"><ol><li>ไปแนะนำตัวกับฝ่ายสินเชื่อของธนาคารในพะเยา เช่น ธอส. หรือ ธ.ก.ส. สาขาในเมือง พร้อมแฟ้มผลงาน</li><li>คุยกับนายหน้าที่ดินในพื้นที่ ตกลงค่าแนะนำเมื่อลูกค้าเซ็นสัญญา</li><li>แชร์โพสต์ของกันและกัน เช่น ร้านเฟอร์นิเจอร์แชร์คลิปส่งมอบบ้าน เพจเราแนะนำร้านในคลิปเดินชมบ้าน</li></ol></div>
+     <div class="cost"><span>จ่ายเมื่อได้งาน ตัวเลขค่าแนะนำให้เจ้าของกำหนดเอง</span></div></li>
+    <li><b>ให้ลูกค้าเก่าแนะนำต่อ</b>ลูกค้าเก่าที่พอใจคือคนที่พูดถึงเราได้น่าเชื่อที่สุด ระบบแนะนำต่อช่วยให้มีเหตุผลที่จะพูด
+     <div class="howto">ตั้งเงื่อนไขชัดเจน เช่น ถ้าแนะนำคนมาเซ็นสัญญาได้ ลูกค้าเก่ารับเงินขอบคุณหรือบัตรกำนัลตามที่บริษัทกำหนด ส่วนลูกค้าใหม่ได้ส่วนลดเล็กน้อย ประกาศในโพสต์ปักหมุด และส่ง LINE บอกลูกค้าเก่าทุกคน</div>
+     <div class="cost"><span>จ่ายเฉพาะเมื่อมีการเซ็นสัญญา</span></div></li>
+   </ol>
+  </div>
+  <div class="sec"><h3>ในออนไลน์</h3>
+   <ol class="steps">
+    <li><b>แอดเข้าถึงคนรอบไซต์ที่กำลังสร้าง</b>ใช้วัตถุประสงค์ "การรับรู้" ยิงคลิปบ้านหลังนั้นให้คนในรัศมีใกล้ๆ เห็น คนในหมู่บ้านที่เห็นบ้านจริงทุกวันจะจำได้ทันที
+     <div class="howto"><ol><li>ใน Ads Manager สร้างแคมเปญ เลือกวัตถุประสงค์ "การรับรู้" แล้วเลือกเป้าหมาย "การเข้าถึง"</li><li>ตรงตำแหน่งที่ตั้ง ปักหมุดที่ไซต์ แล้วตั้งรัศมี 10 ถึง 15 กิโลเมตร</li><li>อายุ 25 ถึง 65 ปี งบ ฿100 ต่อวัน 7 วัน</li><li>ใช้คลิปบ้านหลังนั้น แคปชันเช่น "บ้านที่กำลังสร้างแถวบ้านต๊ำ เป็นของใคร สร้างโดยใคร ดูตั้งแต่วันแรกได้ที่นี่"</li></ol></div>
+     <div class="cost"><span>ราว ฿700 ต่อไซต์</span><span class="r">คาดว่าคนเห็นราว 8,000 ถึง 15,000 คน</span></div></li>
+    <li><b>ลงโพสต์ในเพจชุมชนหรือเพจข่าวของพะเยา</b>เพจท้องถิ่นที่คนพะเยาติดตามเยอะมักรับลงโพสต์แนะนำธุรกิจ
+     <div class="howto"><ol><li>ค้นหาเพจข่าว เพจท่องเที่ยว หรือเพจของกินในพะเยาที่มีผู้ติดตามหลักหมื่นขึ้นไป</li><li>ทักไปถามราคาลงโพสต์ ขอดูสถิติคนเห็นโพสต์ของโพสต์ที่เคยรับลง</li><li>ส่งคลิปส่งมอบบ้านหรือคลิปเปิดบ้านไปให้ลง ดีกว่าส่งภาพโปสเตอร์</li></ol></div>
+     <div class="cost"><span>ประมาณ ฿500 ถึง 3,000 ต่อโพสต์ (ควรขอใบเสนอราคา)</span></div></li>
+    <li><b>ใช้ชื่อเดียวกันทุกช่องทาง</b>ให้คนค้นเจอได้จากชื่อเดียว ทั้ง Facebook, LINE, Google Maps และ TikTok ในเฟสถัดไป
+     <div class="howto">ใช้ชื่อ "รับสร้างบ้านพะเยา จรูญรัตน" ทุกที่ ใช้โลโก้และสีเดียวกัน ส่วน Google Maps ดูวิธีตั้งค่าในหัวข้อ <a href="#extra">ระบบเสริม</a></div>
+     <div class="cost"><span>ไม่มีค่าใช้จ่าย</span></div></li>
+    <li><b>ไลฟ์จากหน้างานในวันสำคัญ</b>วันเทพื้น วันยกโครงหลังคา หรือวันทำบุญขึ้นบ้านใหม่ เป็นวันที่มีเรื่องให้ดู และ Facebook มักแจ้งเตือนผู้ติดตามเมื่อเพจเริ่มไลฟ์
+     <div class="howto">ไลฟ์ 10 ถึง 20 นาที ให้หัวหน้างานอธิบายว่ากำลังทำอะไรและทำไมต้องทำแบบนี้ ระหว่างไลฟ์ให้ทีมงานอีกคนช่วยตอบคอมเมนต์ จบไลฟ์แล้วตัดช่วงที่ดีที่สุดมาเป็น Reel</div>
+     <div class="cost"><span>ไม่มีค่าใช้จ่าย</span></div></li>
+   </ol>
+  </div>
+  <div class="sec"><h3>สรุปค่าใช้จ่ายของหัวข้อนี้</h3>
+   <div class="scroll"><table class="stack"><thead><tr><th>รายการ</th><th>ราคาประมาณ</th><th>จ่ายเมื่อไหร่</th></tr></thead><tbody>
+    <tr><td>ป้ายหน้าไซต์ 3 ผืน</td><td class="n">฿900–1,800</td><td>ครั้งเดียว ย้ายใช้ได้</td></tr>
+    <tr><td>สติกเกอร์รถ 1 คัน</td><td class="n">฿1,500–3,000</td><td>ครั้งเดียว</td></tr>
+    <tr><td>เสื้อทีมงาน 10 ตัว</td><td class="n">฿1,500–2,500</td><td>ครั้งเดียว</td></tr>
+    <tr><td>นามบัตรและใบปลิว</td><td class="n">฿800–1,500</td><td>ครั้งเดียว</td></tr>
+    <tr><td>แอดรอบไซต์</td><td class="n">฿700 ต่อไซต์</td><td>ทุกครั้งที่เปิดไซต์ใหม่</td></tr>
+    <tr><td>เปิดบ้าน (Open house)</td><td class="n">฿2,000–3,500</td><td>2 ถึง 3 เดือนครั้ง</td></tr>
+    <tr><td><b>รวมค่าเริ่มต้นครั้งเดียว</b></td><td class="n">ราว ฿4,700–8,800</td><td></td></tr>
+   </tbody></table></div>
+   <p class="note" style="margin-top:8px">ราคาประมาณจากร้านป้ายและร้านสกรีนทั่วไปในต่างจังหวัด ควรขอราคาจากร้านในพะเยาก่อนสั่ง</p>
+  </div>
+  <div class="nextprev"></div>
+ </div>
+</section>
+
+<!-- ================= ADS ================= -->
+<section class="topic" id="ads" data-t="แอดให้คนทักแชท" data-g="4">
+ <div class="thead"><div class="k">ภาพรวมการยิงแอด 3 เดือน</div><h2>เริ่มจากดันคลิปที่ดีอยู่แล้ว แล้วค่อยยิงให้คนทักแชท</h2><p>แอดทำหน้าที่ขยายสิ่งที่ดีอยู่แล้วให้คนเห็นมากขึ้น ถ้าเอาเงินไปดันโปสเตอร์หรือคลิปที่คนไม่ดู จะได้คนดูราคาแพงและไม่ใช่กลุ่มลูกค้า แผนนี้จึงแบ่งเป็นสามช่วง เดือนแรกใช้งบน้อยเพื่อหาว่าคลิปไหนคนชอบ เดือนที่สองเอาคลิปนั้นไปหาผู้ติดตาม เดือนที่สามจึงยิงให้คนทักมาถามราคา</p><span class="goal">งบรวมสามเดือนประมาณ <b>฿15,000</b></span></div>
+ <div class="body">
+  <div class="sec"><h3>งบและผลที่คาดได้</h3>
+   <div class="scroll"><table class="stack"><thead><tr><th>เดือน</th><th>ทำอะไร</th><th>งบ</th><th>ผลที่คาด</th></tr></thead><tbody id="adplan"></tbody></table></div>
+   <p class="note" style="margin-top:8px">ผลที่คาดเป็นช่วงประมาณจากค่าโฆษณาทั่วไปของ Facebook ในต่างจังหวัด ไม่ใช่การรับประกัน หลังวิ่งจริงสองสัปดาห์ให้เอาตัวเลขของเพจเองมาปรับ ถ้าปิดงานได้หนึ่งหลังจาก 40 ถึง 90 แชท งบแอดสามเดือนจะคิดเป็นราว 1% ของบ้านราคา 1.5 ล้าน</p>
+  </div>
+  <div class="g2 sec">
+   <div><h3>บูสต์ Reel (เดือนที่ 1)</h3>
+    <p>บูสต์คือวิธียิงแอดที่ง่ายที่สุด กดได้จากใต้คลิปในแอป เดือนแรกใช้บูสต์เพื่อทดสอบว่าคลิปไหนคนดูจนจบ</p>
+    <ol class="steps"><li><b>เลือกคลิป</b>ใช้คลิปที่ได้วิวสูงสุดของสัปดาห์โดยที่ยังไม่ได้จ่ายเงิน แปลว่าคนชอบอยู่แล้ว</li>
+     <li><b>กดบูสต์</b><div class="howto">ใต้ Reel กดปุ่ม "บูสต์ Reel" แล้วเลือกเป้าหมาย "รับยอดดูวิดีโอเพิ่มขึ้น"</div></li>
+     <li><b>ตั้งกลุ่มเป้าหมายเอง</b><div class="howto">เลือกสร้างกลุ่มใหม่ ตำแหน่งที่ตั้งใส่พะเยาแล้วขยายรัศมี 40 กิโลเมตร อายุ 28 ถึง 60 ปี ไม่ต้องใส่ความสนใจ แล้วบันทึก</div></li>
+     <li><b>ตั้งงบ</b><div class="howto">วันละ ฿100 เป็นเวลา 5 วัน ตรวจช่องทางชำระเงิน แล้วกดบูสต์</div></li>
+     <li><b>ดูผลหลังครบ 5 วัน</b><div class="howto">ถ้าต้นทุนต่อการดูต่ำกว่า ฿0.30 ถือว่าคลิปดี เก็บไว้ใช้ยิงแอดผู้ติดตามในเดือนถัดไป</div></li></ol>
+   </div>
+   <div><h3>แอดให้คนทักแชท (เดือนที่ 3)</h3>
+    <p>เมื่อมีผู้ติดตามและคนที่เคยดูคลิปสะสมพอสมควรแล้ว จึงยิงแอดที่มีปุ่มส่งข้อความ คนที่กดจะเข้ามาคุยใน Messenger และเจอบอทตอบทันที</p>
+    <ol class="steps"><li><b>สร้างแคมเปญ</b>เข้า adsmanager.facebook.com เลือกบัญชีของเพจ แล้วกด "สร้าง"</li>
+     <li><b>เลือกวัตถุประสงค์ "การมีส่วนร่วม"</b><div class="howto">ตำแหน่งการแปลงเลือก "แอปรับส่งข้อความ" แล้วเลือกเฉพาะ Messenger</div></li>
+     <li><b>กลุ่มเป้าหมาย</b><div class="howto">พะเยาและรัศมี 40 กิโลเมตร อายุ 28 ถึง 60 ปี เปิดให้ระบบขยายกลุ่มเป้าหมายอัตโนมัติ ถ้าชุด C ในเดือนกุมภาพันธ์ได้ผลดี ให้ทำชุดคนพะเยาในกรุงเทพเพิ่ม</div></li>
+     <li><b>ข้อความต้อนรับ</b><div class="howto">ตั้งปุ่มคำถาม 4 ปุ่ม คือ ขอราคาบ้านชั้นเดียว ขอราคาบ้านสองชั้น ต่อเติมหรือรีโนเวท และนัดดูที่ดิน บอทจะตอบต่อจากปุ่มเหล่านี้ (ดูหัวข้อบอทตอบแชท)</div></li>
+     <li><b>ตัวโฆษณา</b><div class="howto">ใช้คลิปที่ได้ผลดี 2 ถึง 3 ตัว รวมกับคลิปแบบ "ความกลัวของคนจะสร้างบ้าน" งบวันละ ฿250 ปล่อย 3 ถึง 5 วันโดยไม่แก้</div></li></ol>
+   </div>
+  </div>
+  <div class="sec"><h3>ยิงซ้ำหาคนที่เคยดูคลิปแล้ว</h3>
+   <p>คนที่ดูคลิปเราไปแล้วครึ่งคลิปขึ้นไป คือคนที่สนใจระดับหนึ่ง ยิงแอดทักแชทหาคนกลุ่มนี้มักได้แชทราคาถูกกว่ายิงหาคนใหม่</p>
+   <div class="howto"><ol><li>ใน Ads Manager เข้าเมนู "กลุ่มเป้าหมาย" กด "สร้างกลุ่มเป้าหมาย" เลือก "กลุ่มเป้าหมายที่กำหนดเอง" แล้วเลือกแหล่งข้อมูลเป็น "วิดีโอ"</li><li>เลือก "ผู้ที่ดูวิดีโอของคุณอย่างน้อย 50%" เลือก Reels ทั้งหมดของเพจ ระยะเวลา 30 วัน</li><li>สร้างอีกกลุ่ม เลือกแหล่งข้อมูลเป็น "เพจ Facebook" แล้วเลือก "ทุกคนที่มีส่วนร่วมกับเพจ" ระยะเวลา 90 วัน</li><li>นำสองกลุ่มนี้ไปใช้กับแอดทักแชท งบวันละ ฿100</li></ol></div>
+  </div>
+  <div class="sec"><h3>เห็นตัวเลขแบบนี้ ควรปรับตรงไหน</h3>
+   <div class="scroll"><table class="stack"><thead><tr><th>ถ้าเห็น</th><th>หมายความว่า</th><th>ควรปรับ</th></tr></thead><tbody id="adfix"></tbody></table></div>
+   <p class="note" style="margin-top:8px">ตัวเลขเกณฑ์เป็นจุดตั้งต้น ปรับใหม่ได้หลังวิ่งจริงสองสัปดาห์ และควรปรับทีละอย่าง จะได้รู้ว่าอะไรทำให้ผลเปลี่ยน</p>
+  </div>
+  <div class="nextprev"></div>
+ </div>
+</section>
+
+<!-- ================= CHATBOT ================= -->
+<section class="topic" id="chatbot" data-t="บอทตอบแชท" data-g="4">
+ <div class="thead"><div class="k">บอทตอบแชท Messenger และ LINE</div><h2>เริ่มแบบฟรีได้เลย แล้วค่อยอัปเกรดเป็น AI</h2><p>คนที่ทักมาถามราคาแล้วรอนานเกิน 15 นาที ส่วนใหญ่จะไปทักเจ้าอื่นต่อ โดยเฉพาะคนที่ทักตอนกลางคืนหลังเลิกงาน บอทช่วยตอบทันทีตลอด 24 ชั่วโมง ให้ข้อมูลเบื้องต้น ถามคำถามคัดกรอง แล้วส่งต่อให้ทีมงานคุยต่อเมื่อลูกค้าพร้อม</p><p>บอทมีสองแบบ แบบแรกตอบตามคำที่ตั้งไว้ ใช้ฟรี ตอบตรงตามที่เรากำหนดทุกครั้ง แต่ตอบได้เฉพาะคำถามที่เราเดาไว้ แบบที่สองเป็น AI ที่อ่านข้อมูลที่เราใส่ไว้ แล้วเรียบเรียงคำตอบเองเหมือนคนพิมพ์ ตอบคำถามที่ไม่ได้เตรียมไว้ได้ แต่ช่วงแรกต้องคอยตรวจว่าตอบถูก</p></div>
+ <div class="body">
+  <div class="g2 sec" style="align-items:center">
+   <div>
+    <h3>ใช้รหัสแบบบ้านเชื่อมคลิปกับบอท</h3>
+    <p>ใส่รหัสแบบบ้านไว้ในทุกคลิปและแคปชัน เช่น JR-101 เหมือนที่จีพีโฮมเชียงรายใส่รหัส CT68147 ในคลิปส่งมอบทุกตัว เวลาลูกค้าเห็นบ้านที่ชอบ ก็พิมพ์รหัสนั้นทักมา บอทจะตอบขนาด จำนวนห้อง และช่วงราคาของแบบนั้นได้ทันที แล้วถามต่อว่ามีที่ดินหรือยัง อยู่อำเภอไหน</p>
+    <p>วิธีนี้ทำได้กับบอทแบบฟรี เพราะเป็นการตั้งคำตอบตามคำ ไม่ต้องใช้ AI และยังช่วยให้รู้ว่าลูกค้าแต่ละคนมาจากคลิปไหน</p>
+    <p class="note">ราคาในแชทตัวอย่างเป็นตัวเลขสมมติ ให้เจ้าของใส่ราคาจริงก่อนเปิดใช้</p>
+   </div>
+   <div class="phone"><div class="scr"><div class="hd"><div class="av"></div><div><b>รับสร้างบ้านพะเยา จรูญรัตน</b><small>ตอบกลับทันที</small></div></div>
+    <div class="ms">
+     <div class="bub u">บ้านในคลิป JR-101 ราคาเท่าไหร่ครับ</div>
+     <div class="bub b">สวัสดีครับ แบบ JR-101 เป็นบ้าน คสล. ชั้นเดียว 3 ห้องนอน 2 ห้องน้ำ พื้นที่ใช้สอย 120 ตร.ม. ราคาเริ่มต้นประมาณ 1.5 ถึง 1.7 ล้านบาท ขึ้นกับสภาพที่ดินและวัสดุที่เลือกครับ</div>
+     <div class="bub b">มีที่ดินแล้วหรือยังครับ อยู่อำเภอไหนครับ</div>
+     <div class="qr"><span>มีที่ดินแล้ว</span><span>ยังไม่มี</span><span>ขอดูแบบอื่น</span><span>คุยกับเจ้าหน้าที่</span></div>
+     <div class="bub u">มีแล้วครับ อ.ดอกคำใต้</div>
+     <div class="bub b">รับทราบครับ ฝากเบอร์โทรไว้ได้เลย ทีมงานจะโทรกลับภายในวันนี้ หรือทักต่อทาง LINE ได้ครับ</div>
+    </div></div></div>
+  </div>
+  <div class="sec"><h3>เทียบตัวเลือกบอท</h3>
+   <div class="scroll"><table class="stack"><thead><tr><th>ตัวเลือก</th><th>ทำอะไรได้</th><th>ค่าใช้จ่าย</th><th>ข้อจำกัด</th></tr></thead><tbody id="bots"></tbody></table></div>
+   <p class="note" style="margin-top:8px">ราคาจากหน้าราคาของผู้ให้บริการและบทความที่ค้นได้ในเดือน ธ.ค. 2569 ZWIZ คิดราคารายปี ตัวเลขรายเดือนคือหารเฉลี่ย LINE ยังไม่รวม VAT 7% ข้อที่ยังยืนยันไม่ได้เขียนไว้ในช่องข้อจำกัด</p>
+  </div>
+  <div class="g2 sec">
+   <div><h3>ตั้งบอทฟรีใน Messenger</h3>
+    <ol class="steps">
+     <li><b>เปิด Meta Business Suite</b><div class="howto">เข้า business.facebook.com หรือแอป Meta Business Suite เลือกเพจจรูญรัตน ไปที่ "กล่องข้อความ" แล้วหาเมนู "ระบบอัตโนมัติ" (อาจอยู่ใต้ไอคอนเฟืองหรือจุดสามจุด ขึ้นกับเวอร์ชัน)</div></li>
+     <li><b>ข้อความตอบกลับทันที</b><div class="howto">เปิด "ตอบกลับทันที" แล้วใส่ข้อความ เช่น "สวัสดีครับ จรูญรัตน รับสร้างบ้านพะเยา ขอบคุณที่ทักมาครับ เลือกหัวข้อด้านล่างได้เลย หรือพิมพ์รหัสแบบบ้านที่เห็นในคลิปมาได้ครับ"</div></li>
+     <li><b>คำถามที่พบบ่อยแบบปุ่มกด</b><div class="howto">เพิ่มคำถาม 4 ข้อ คือ ขอราคาบ้านชั้นเดียว ขอราคาบ้านสองชั้น ต่อเติมหรือรีโนเวท และนัดดูที่ดิน แต่ละข้อใส่คำตอบเป็นช่วงราคา และถามกลับเรื่องที่ดินกับอำเภอ</div></li>
+     <li><b>ตอบตามคำที่พิมพ์มา</b><div class="howto">เพิ่มคำที่ต้องการให้บอทตอบ เช่น ราคา เท่าไหร่ งบ JR-101 JR-102 แต่ละรหัสตอบสเปกและราคาของแบบนั้น</div></li>
+     <li><b>ข้อความนอกเวลาทำการ</b><div class="howto">ตั้งเวลาทำการ 8 โมงเช้าถึง 6 โมงเย็น นอกเวลาให้ตอบว่า "ทีมงานจะติดต่อกลับพรุ่งนี้เช้าครับ ฝากเบอร์โทรกับอำเภอที่จะสร้างไว้ได้เลย"</div></li>
+     <li><b>ทดลองก่อนใช้จริง</b><div class="howto">ใช้บัญชีส่วนตัวทักเข้าเพจ ลองพิมพ์คำว่าราคาและรหัสแบบบ้าน ดูว่าบอทตอบถูกทุกข้อ</div></li>
+    </ol>
+    <div class="cost"><span>ไม่มีค่าใช้จ่าย</span><span class="r">ตอบทันทีตลอด 24 ชั่วโมง เฉพาะคำถามที่ตั้งไว้</span></div>
+   </div>
+   <div><h3>ตั้ง LINE OA และลองใช้ AI ของ Meta</h3>
+    <ol class="steps">
+     <li><b>สร้าง LINE Official Account</b><div class="howto">ดาวน์โหลดแอป LINE Official Account สร้างบัญชีชื่อ "รับสร้างบ้านพะเยา จรูญรัตน" เลือกหมวดบริการก่อสร้าง จะได้ลิงก์ lin.ee ไปใส่หน้าเพจ</div></li>
+     <li><b>ข้อความทักทายและตอบกลับอัตโนมัติ</b><div class="howto">เข้าเมนู "ข้อความตอบกลับอัตโนมัติ" ตั้งคำเดียวกับใน Messenger เช่น ราคา และรหัสแบบบ้าน ข้อความตอบกลับแบบนี้ไม่นับรวมในโควตา 300 ข้อความต่อเดือนของแพ็กเกจฟรี</div></li>
+     <li><b>ทำเมนูปุ่มด้านล่าง (ริชเมนู)</b><div class="howto">ทำ 6 ปุ่ม คือ แบบบ้านและราคา ผลงาน ขั้นตอนสร้างบ้าน นัดดูที่ดิน โทรหาเรา และแผนที่ออฟฟิศ</div></li>
+     <li><b>ลองใช้ Business AI ของ Meta</b><div class="howto">Meta เปิดให้ธุรกิจในไทยทดลองใช้ AI ตอบแชทใน Messenger ตั้งแต่ราวเดือนมีนาคม 2569 AI จะเรียนรู้จากโพสต์ โฆษณา และข้อมูลในเพจ ถ้าในกล่องข้อความมีเมนูนี้ขึ้นมา ให้เขียนราคาเริ่มต้นและบริการไว้ในหน้าเกี่ยวกับและในโพสต์ปักหมุด เพื่อให้ AI มีข้อมูลไว้ตอบ</div></li>
+    </ol>
+    <div class="cost"><span>LINE แพ็กเกจฟรี ไม่มีค่าใช้จ่าย</span><span>Business AI ทดลองฟรี ราคาหลังทดลองยังไม่ประกาศชัด</span></div>
+   </div>
+  </div>
+  <div class="card sec"><h3>เมื่อไหร่ควรเปลี่ยนเป็นบอท AI แบบเสียเงิน</h3>
+   <p>บอทแบบฟรีน่าจะเพียงพอในสองเดือนแรก ควรเริ่มคิดเรื่อง AI เมื่อเจอสถานการณ์เหล่านี้</p>
+   <ul><li>มีแชทเกิน 30 แชทต่อเดือน และทีมตอบไม่ทัน</li><li>ลูกค้าถามคำถามที่บอทตอบไม่ได้บ่อยๆ เช่น "ที่ดิน 80 ตารางวาสร้างได้กี่ห้อง"</li><li>อยากให้ Messenger กับ LINE ตอบเหมือนกันจากที่เดียว ตัวเลือกที่ราคาเริ่มต้นต่ำคือ ZWIZ.AI แพ็กเกจ Premium ราว ฿417 ต่อเดือน (จ่ายรายปี ฿4,999) เชื่อมได้ทั้ง Facebook และ LINE มี AI ตอบ 1,000 ครั้งต่อปี ถ้าไม่พอซื้อเพิ่ม 5,000 ครั้งราคา ฿2,000</li><li>ถ้าต้องการ AI ที่อ่านตารางราคาทั้งหมดเองและคำนวณให้ลูกค้าได้ ต้องจ้างนักพัฒนาทำบอทเฉพาะ ค่ารัน AI ประมาณ ฿50 ถึง 150 ต่อ 1,000 บทสนทนา บวกค่าพัฒนาครั้งแรกอีก 2 ถึง 5 วันทำงาน</li></ul>
+  </div>
+  <div class="card sec"><h4>ข้อมูลที่ต้องเตรียมให้บอท (ใช้ได้ทั้งแบบฟรีและแบบ AI)</h4>
+   <div class="scroll"><table class="stack"><thead><tr><th>รหัส</th><th>แบบ</th><th>ขนาดและจำนวนห้อง</th><th>ราคาเริ่มต้น</th><th>คลิป</th></tr></thead><tbody>
+    <tr><td>JR-101</td><td>บ้าน คสล. ชั้นเดียว</td><td>________</td><td>________</td><td>ลิงก์คลิปส่งมอบ</td></tr>
+    <tr><td>JR-102</td><td>________</td><td>________</td><td>________</td><td>________</td></tr>
+    <tr><td>คำถามที่พบบ่อย</td><td colspan="4">แบ่งจ่ายกี่งวด รับประกันกี่ปี ช่วยยื่นขออนุญาตก่อสร้างไหม ใช้เวลาสร้างกี่เดือน รับงานอำเภอไหนบ้าง</td></tr>
+   </tbody></table></div>
+  </div>
+  <div class="nextprev"></div>
+ </div>
+</section>
+
+<!-- ================= EXTRA ================= -->
+<section class="topic" id="extra" data-t="ระบบติดตามลูกค้า" data-g="4">
+ <div class="thead"><div class="k">ระบบเสริมนอกเพจ</div><h2>ให้คนที่ค้นใน Google เจอ และไม่มีแชทตกหล่น</h2><p>นอกจากเพจ ยังมีอีกสามอย่างที่ควรตั้งไว้ให้ทำงานคู่กัน ได้แก่ Google Maps สำหรับคนที่ค้นหาผู้รับเหมาโดยตรง สมุดจดลูกค้าเพื่อดูว่าเงินแอดได้งานจริงเท่าไหร่ และที่เก็บไฟล์ให้ทีมหาคลิปเก่ามาใช้ซ้ำได้</p></div>
+ <div class="body">
+  <ol class="steps sec">
+   <li><b>Google Business Profile (ใช้ฟรี)</b>คนที่พิมพ์ "รับสร้างบ้านพะเยา" หรือ "ผู้รับเหมาใกล้ฉัน" ใน Google Maps จะเห็นจรูญรัตนพร้อมรูปผลงานและรีวิว คนกลุ่มนี้ตั้งใจหาผู้รับเหมาอยู่แล้ว
+    <div class="howto"><ol><li>เข้า google.com/business ด้วยอีเมลของบริษัท แล้วกด "จัดการเลย"</li><li>ใส่ชื่อธุรกิจ "จรูญรัตนคอนสตรัคชั่น รับสร้างบ้านพะเยา" เลือกหมวด "ผู้รับเหมาก่อสร้าง" และปักหมุดออฟฟิศ 246 ม.6 ต.บ้านต๊ำ</li><li>ใส่พื้นที่ให้บริการ พะเยา เชียงราย ลำปาง แพร่ น่าน และเชียงใหม่</li><li>ยืนยันตัวตนตามที่ Google ขอ ส่วนใหญ่เป็นการถ่ายวิดีโอหน้าออฟฟิศหรือป้ายบริษัท</li><li>อัปโหลดรูปผลงาน 10 รูป แล้วส่งลิงก์รีวิว Google ให้ลูกค้าเก่าพร้อมกับตอนขอรีวิว Facebook</li></ol></div>
+    <div class="cost"><span>ไม่มีค่าใช้จ่าย</span><span class="r">ได้ลูกค้าที่กำลังหาผู้รับเหมาอยู่</span></div></li>
+   <li><b>สมุดจดลูกค้า (Google Sheet ใช้ฟรี)</b>ทำให้รู้ว่าแชทแต่ละรายมาจากคลิปหรือแอดตัวไหน และสุดท้ายได้งานกี่หลัง
+    <div class="howto">ทำคอลัมน์ วันที่ทัก ชื่อ มาจากคลิปหรือแอดไหน อำเภอ มีที่ดินหรือยัง งบประมาณ สถานะ (คุยแล้ว นัดดูที่ เสนอราคา เซ็นสัญญา ไม่ไปต่อ) และหมายเหตุ ให้แอดมินกรอกทุกครั้งที่มีแชทใหม่</div></li>
+   <li><b>ที่เก็บไฟล์ต้นฉบับ</b>
+    <div class="howto">ใช้ Google Drive แยกโฟลเดอร์ละหนึ่งบ้าน ตั้งชื่อตามรหัสแบบ เช่น JR-101 คุณสมชาย ในแต่ละโฟลเดอร์แยกเป็นรูป คลิปดิบ และคลิปที่ตัดแล้ว ใช้ซ้ำได้ทั้ง Facebook, TikTok และตอนนำเสนอลูกค้า</div></li>
+   <li><b>แบ่งหน้าที่ในทีมให้ชัด</b>
+    <div class="howto">หัวหน้างานถ่าย 5 ช็อตทุกไซต์แล้วส่งเข้ากลุ่ม LINE แอดมินตัดต่อ ลงคลิป ตอบแชท และกรอกสมุดลูกค้า เจ้าของตรวจราคาที่ใส่ไว้ในบอท และดูตัวเลขทุกวันจันทร์ประมาณ 15 นาที</div></li>
+  </ol>
+  <div class="nextprev"></div>
+ </div>
+</section>
+
+<!-- ================= BUDGET ================= -->
+<section class="topic" id="budget" data-t="งบประมาณ 3 แบบ" data-g="5">
+ <div class="thead"><div class="k">ค่าใช้จ่ายทั้งหมดในที่เดียว</div><h2>เริ่มได้ตั้งแต่เดือนละ ฿3,000</h2><p>เลือกได้สามแบบตามงบที่มี ทุกแบบใช้แผนคอนเทนต์เดียวกัน ต่างกันที่งบแอดและเครื่องมือ ถ้ายังไม่แน่ใจ แนะนำให้เริ่มแบบประหยัดในเดือนแรก แล้วค่อยขยับเมื่อเห็นว่าคลิปแบบไหนได้ผล</p></div>
+ <div class="body">
+  <div class="g3 sec" id="plans"></div>
+  <div class="sec"><h3>ค่าใช้จ่ายครั้งเดียว</h3>
+   <div class="scroll"><table class="stack"><thead><tr><th>รายการ</th><th>ราคาประมาณ</th><th>จำเป็นไหม</th></tr></thead><tbody>
+    <tr><td>อุปกรณ์ถ่ายคลิป (ไม้กันสั่น ไมค์ ขาตั้ง)</td><td class="n">฿2,100–5,600</td><td>แนะนำ</td></tr>
+    <tr><td>ป้ายไซต์ สติกเกอร์รถ เสื้อทีม นามบัตร</td><td class="n">฿4,700–8,800</td><td>แนะนำ (รายละเอียดในหัวข้อทำให้คนรู้จักเพจ)</td></tr>
+    <tr><td>ภาพปกและเทมเพลตใน Canva</td><td class="n">฿0</td><td>จำเป็น</td></tr>
+    <tr><td>Google Business Profile และ LINE OA</td><td class="n">฿0</td><td>จำเป็น</td></tr>
+    <tr><td>พัฒนาบอท AI เฉพาะ (ถ้าเลือกทางนี้)</td><td class="n">ขอใบเสนอราคา</td><td>ยังไม่จำเป็นในช่วงแรก</td></tr>
+   </tbody></table></div>
+  </div>
+  <div class="nextprev"></div>
+ </div>
+</section>
+
+<!-- ================= RESULTS ================= -->
+<section class="topic" id="results" data-t="ไทม์ไลน์ ตัวชี้วัด และความเสี่ยง" data-g="5">
+ <div class="thead"><div class="k"></div><h2>วัดผลยังไงว่าแผนเดินถูกทาง</h2><p>แผนการตลาดที่ดีต้องวัดผลได้ทุกเดือน หน้านี้รวมไทม์ไลน์ 90 วันว่างานแต่ละเรื่องเริ่มและจบเมื่อไหร่ ตัวเลขที่ต้องดูพร้อมบอกว่าเปิดดูได้จากที่ไหน การประชุมสั้นประจำสัปดาห์ และความเสี่ยงที่อาจเกิดขึ้นพร้อมวิธีรับมือ</p></div>
+ <div class="body">
+  <div class="sec"><h3>ไทม์ไลน์ 90 วัน</h3>
+   <div class="scroll"><div class="gantt" id="gantt"></div></div>
+  </div>
+  <div class="sec"><h3>เป้าหมายรายเดือน (แผนแนะนำ)</h3>
+   <div class="scroll"><table class="stack"><thead><tr><th>ตัวชี้วัด</th><th>ม.ค.</th><th>ก.พ.</th><th>มี.ค.</th><th>ดูตัวเลขจากไหน</th></tr></thead><tbody>
+    <tr><td>ผู้ติดตามสะสม</td><td>900</td><td>1,500</td><td>2,500</td><td>Meta Business Suite หน้าข้อมูลเชิงลึก</td></tr>
+    <tr><td>Reels ที่ลงสะสม</td><td>12</td><td>26</td><td>40</td><td>นับจากแท็บ Reels ของเพจ</td></tr>
+    <tr><td>คลิปที่ได้เกิน 5,000 วิว</td><td>1</td><td>3</td><td>5</td><td>ข้อมูลเชิงลึก หัวข้อเนื้อหา</td></tr>
+    <tr><td>แชทถามงานต่อเดือน</td><td>5</td><td>15</td><td>30</td><td>สมุดจดลูกค้า</td></tr>
+    <tr><td>รีวิวบนเพจสะสม</td><td>10</td><td>15</td><td>20</td><td>แท็บรีวิวของเพจ</td></tr>
+    <tr><td>นัดดูที่ดินหรือประเมินราคา</td><td>1</td><td>3</td><td>6</td><td>สมุดจดลูกค้า</td></tr>
+   </tbody></table></div>
+   <p class="note" style="margin-top:8px">ตัวเลขเป้าตั้งไว้เพื่อใช้วัดผล ไม่ใช่การรับประกัน ทบทวนทุกสิ้นเดือนจากข้อมูลเชิงลึกของเพจและสมุดจดลูกค้า</p>
+  </div>
+  
+  <div class="sec"><h3>รอบการติดตามผล</h3>
+   <div class="g2">
+    <div class="card"><h4>ทุกวันจันทร์ 15 นาที</h4><ol style="margin:0"><li>เปิด Meta Business Suite ดูยอดผู้ติดตามเพิ่มในสัปดาห์ที่แล้ว</li><li>ดูว่าคลิปไหนได้วิวสูงสุด และคลิปไหนต่ำสุด แล้วคุยกันว่าต่างกันตรงไหน</li><li>เปิด Ads Manager ดูค่าผู้ติดตามต่อคนหรือค่าแชทต่อแชท เทียบกับเกณฑ์ในหัวข้อ 4.1</li><li>เปิดสมุดจดลูกค้า ดูแชทใหม่ที่ยังไม่มีคนโทรกลับ</li><li>ตกลงหัวข้อคลิปสามตัวของสัปดาห์นี้</li></ol></div>
+    <div class="card"><h4>สรุปสิ้นเดือน (หนึ่งหน้า)</h4><ul style="margin:0"><li>ตัวเลขหลักหกตัวตามตารางด้านบน เทียบกับเป้า</li><li>คลิปที่ดีที่สุดสามตัวของเดือน พร้อมเหตุผลว่าทำไมได้ผล</li><li>เงินที่ใช้ไปจริง แยกเป็นแอด เครื่องมือ และของใช้ครั้งเดียว</li><li>ลูกค้าที่ได้นัดดูที่ดินหรือเสนอราคา และมาจากช่องทางไหน</li><li>สิ่งที่จะเปลี่ยนในเดือนถัดไป ไม่เกินสามข้อ</li></ul></div>
+   </div>
+  </div>
+  <div class="sec"><h3>ความเสี่ยงและวิธีรับมือ</h3>
+   <div class="scroll"><table class="stack"><thead><tr><th>ถ้าเกิด</th><th>ผลกระทบ</th><th>รับมือยังไง</th></tr></thead><tbody id="risks"></tbody></table></div>
+  </div>
+  <div class="sec"><h3>อะไรทำต่อ อะไรต้องแก้ อะไรควรเลิก อะไรต้องเริ่ม</h3><div class="g2" id="ksss"></div></div>
+  <div class="nextprev"></div>
+ </div>
+</section>
+
+<!-- ================= TIKTOK ================= -->
+<section class="topic tt" id="tiktok" data-t="เปิด TikTok" data-g="6">
+ <div class="thead"><div class="k">เฟสถัดไป TikTok</div><h2>เปิด TikTok เดือนเมษายน 2570 ด้วยคลิปที่ถ่ายไว้แล้ว</h2><p>ช่วงแรกทุ่มแรงไปที่ Facebook ก่อน เพราะคนที่จ้างสร้างบ้านในต่างจังหวัดส่วนใหญ่อายุ 30 ปีขึ้นไป และกลุ่มชุมชนของพะเยาก็อยู่บน Facebook แต่ให้ถ่ายคลิปแนวตั้งตั้งแต่วันแรก พอถึงเวลาเปิด TikTok จะมีคลิปพร้อมลงทันทีโดยไม่ต้องถ่ายใหม่</p></div>
+ <div class="body">
+  <div class="g3 sec">
+   <div class="card"><h4>เริ่มเมื่อพร้อมครบ 3 ข้อ</h4><ul style="margin:0"><li>มี Reels สะสมแล้ว 30 ตัวขึ้นไป</li><li>รู้แล้วว่าคลิปแบบไหนของเพจได้วิวดีที่สุด</li><li>มีคนในทีมที่ตอบคอมเมนต์ TikTok ได้ทุกวัน</li></ul></div>
+   <div class="card"><h4>นำคลิป Facebook ไปใช้ซ้ำ</h4><ul style="margin:0"><li>ใช้ไฟล์ต้นฉบับจาก CapCut ไม่ใช้ไฟล์ที่ดาวน์โหลดจาก Facebook เพราะคุณภาพจะลดลง</li><li>ตัดช่วงเปิดให้เร็วขึ้น ภาพแรกควรมีการเคลื่อนไหวตั้งแต่วินาทีแรก</li><li>เปลี่ยนเพลงเป็นเสียงที่กำลังนิยมใน TikTok ช่วงนั้น</li></ul></div>
+   <div class="card"><h4>ต่างจาก Facebook ตรงไหน</h4><ul style="margin:0"><li>ลงถี่กว่า ถ้าทำได้วันละหนึ่งคลิป</li><li>คลิปดิบที่พูดหน้ากล้องเองมักได้ผลดีกว่าคลิปตัดต่อสวย</li><li>คนค้นหาใน TikTok ด้วย ให้ใส่คำว่า "รับสร้างบ้านพะเยา" ทั้งในแคปชันและตัวหนังสือบนคลิป</li><li>ตอบคอมเมนต์ด้วยคลิป และไลฟ์จากหน้างานในวันเทพื้น</li></ul></div>
+  </div>
+  <div class="sec"><h3>ขั้นตอนเปิดบัญชี</h3>
+   <ol class="steps">
+    <li><b>สมัครบัญชีธุรกิจ</b><div class="howto">ติดตั้ง TikTok สมัครด้วยอีเมลของบริษัท เข้าโปรไฟล์ กดเมนูสามขีด เลือก "การตั้งค่าและความเป็นส่วนตัว" ต่อด้วย "บัญชี" แล้วเลือก "สลับไปใช้บัญชีธุรกิจ" หมวดบริการหรือก่อสร้าง</div></li>
+    <li><b>ตั้งโปรไฟล์</b><div class="howto">ชื่อ "รับสร้างบ้านพะเยา จรูญรัตน" ใส่คำแนะนำตัวสามบรรทัดเดียวกับเพจ ใส่ลิงก์ LINE และใช้โลโก้เดียวกับเพจ</div></li>
+    <li><b>ลง 9 คลิปแรกในสัปดาห์แรก</b><div class="howto">เลือกคลิปที่ได้วิวดีที่สุดใน Facebook 9 ตัว หน้าโปรไฟล์จะดูมีผลงานตั้งแต่วันแรก หลังจากนั้นลงวันละหนึ่งคลิป</div></li>
+    <li><b>ดูสถิติทุกสัปดาห์</b><div class="howto">ในโปรไฟล์กดเมนูสามขีด เลือก "เครื่องมือธุรกิจ" แล้ว "Analytics" ดูเวลาที่ผู้ติดตามออนไลน์มากที่สุด และคลิปที่คนดูจนจบมากที่สุด</div></li>
+   </ol>
+   <div class="cost"><span>เริ่มต้นไม่มีค่าใช้จ่าย</span><span class="r">ใช้คลิปชุดเดียวกับ Facebook ไม่ต้องถ่ายเพิ่ม</span></div>
+  </div>
+  <div class="nextprev"></div>
+ </div>
+</section>
+
+</main>
+</div>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const fmt=n=>n>=1e6?(n/1e6).toFixed(1).replace('.0','')+' ล้าน':n>=1e5?(n/1e5).toFixed(1).replace('.0','')+' แสน':n>=1e4?(n/1e4).toFixed(1).replace('.0','')+' หมื่น':n>=1e3?(n/1e3).toFixed(1).replace('.0','')+' พัน':String(n);
+const reel=id=>'https://www.facebook.com/reel/'+id;
+
+/* ---------- topics nav ---------- */
+const secs=[...document.querySelectorAll('.topic')];
+const topics=secs.map(s=>[s.id,s.dataset.t,s.dataset.g]);
+const desc={audit:'จุดที่ต้องแก้บนหน้าเพจ พร้อมวิธีแก้ทีละขั้น',examples:'คลิปจริงจาก 6 โซน กดดูได้ทุกตัว',formulas:'8 แบบคลิปที่คนดูเยอะ และวิธีเอามาใช้',cliptopics:'แนะนำบริษัท อัปเดตงาน เดินชมบ้าน คุยกับลูกค้า โปรโมชัน ผลงาน',clips:'ถ่าย ตัดต่อ เขียนแคปชัน และลงคลิป',calendar:'แผนรายวันของ 4 สัปดาห์แรก',followers:'6 วิธี พร้อมขั้นตอนและงบ',northads:'ตั้งค่าแอดเจาะพะเยาและภาคเหนือ',awareness:'ป้ายไซต์ รถ เสื้อทีม เปิดบ้าน เพจท้องถิ่น',ads:'แผนงบแอด 3 เดือน และแอดให้คนทักแชท',chatbot:'บอทฟรีกับบอท AI และค่าใช้จ่าย',budget:'3 แผนงบ และเป้ารายเดือน',tiktok:'เริ่มเมื่อไหร่ ทำต่างจาก Facebook ยังไง',extra:'Google Maps สมุดลูกค้า ที่เก็บไฟล์'};
+let lastG='';
+$('side').innerHTML=topics.map(([id,t,g],i)=>{const h=g!==lastG?`<small>${esc(g)}</small>`:'';lastG=g;return h+`<a href="#${id}" data-id="${id}"><i>${i}</i>${esc(t)}</a>`}).join('');
+$('tcards').innerHTML=topics.slice(1).map(([id,t])=>`<a href="#${id}"><b>${esc(t)}</b><span>${esc(desc[id]||'')}</span></a>`).join('');
+secs.forEach((s,i)=>{const np=s.querySelector('.nextprev');if(!np)return;const p=topics[i-1],n=topics[i+1];np.innerHTML=(p?`<a href="#${p[0]}"><span>ก่อนหน้า</span><b>${esc(p[1])}</b></a>`:'<span></span>')+(n?`<a class="nx" href="#${n[0]}"><span>ถัดไป</span><b>${esc(n[1])}</b></a>`:'')});
+const show=()=>{const h=(location.hash||'').slice(1);const id=topics.some(t=>t[0]===h)?h:(document.getElementById(h)?.closest('.topic')?.id||'overview');secs.forEach(s=>s.classList.toggle('show',s.id===id));document.querySelectorAll('#side a').forEach(a=>a.classList.toggle('on',a.dataset.id===id));const el=document.getElementById(h);if(el&&!el.classList.contains('topic'))el.scrollIntoView();else window.scrollTo(0,0);const on=document.querySelector('#side a.on');if(on&&innerWidth<=860)on.scrollIntoView({inline:'center',block:'nearest'})};
+addEventListener('hashchange',show);
+
+/* ---------- examples data ---------- */
+const P={
+ niyom:['นิยมทรัพย์ รับสร้างบ้าน พะเยา-เชียงราย','598','https://www.facebook.com/profile.php?id=61559482950506'],
+ siriwat:['สิริวัฒน์ รับสร้างบ้านพะเยา เชียงราย','1 หมื่น','https://www.facebook.com/CKsiriwat'],
+ chantra:['จันทร์รัตน์ รับสร้างบ้าน พะเยา','3.5 พัน','https://www.facebook.com/Chantrarathomebuilder'],
+ rattana:['รัตนดิษฐ์ทอง รับสร้างบ้าน พะเยา','219','https://www.facebook.com/RATTANADITTONGHOME'],
+ maipa:['บ้านมีสุขเชียงราย','4 หมื่น','https://www.facebook.com/baanmeesuk.chiangrai'],
+ meesab:['มีทรัพย์อนันต์ รับสร้างบ้านภาคเหนือ','3.7 หมื่น','https://www.facebook.com/Meesabanan'],
+ home888:['Home888 รับสร้างบ้าน เชียงใหม่','3.4 หมื่น','https://www.facebook.com/Home888Property'],
+ thanat:['TNK Construction ภาคเหนือ','2.1 หมื่น','https://www.facebook.com/thanatkanconstruction'],
+ ngc:['NGC Construction เชียงใหม่','2.9 พัน','https://www.facebook.com/NGCconstruction11'],
+ gphome:['รับสร้างบ้านเชียงราย จีพีโฮม','9.5 หมื่น','https://www.facebook.com/GPHOMELANDSCAPE'],
+ ja:['จ๊ะสร้างบ้าน','3.1 แสน','https://www.facebook.com/profile.php?id=61554877894499'],
+ aab:['All about บ้าน','2.2 แสน','https://www.facebook.com/Allaboutban'],
+ webuild:['WE BUILD รับสร้างบ้าน','9.3 พัน','https://www.facebook.com/Webuildhomeofficial'],
+ b2b:['Built To Build Group','1.6 แสน','https://www.facebook.com/Builttobuildgroup'],
+ arthomene:['Art-Home ภาคอีสาน','9.2 พัน','https://www.facebook.com/arthome.northeast'],
+ asa:['ASA House ขอนแก่น','1.9 หมื่น','https://www.facebook.com/ASAHousebuilder'],
+ pd:['PD House ขอนแก่น','1.9 หมื่น','https://www.facebook.com/pdhouse.pdkhonkaen'],
+ pn:['PN Home Builder','2.4 พัน','https://www.facebook.com/PN.homebuilder'],
+ sahachok:['Sahachok Home จันทบุรี','1.1 หมื่น','https://www.facebook.com/sahachokhome'],
+ seacon:['Seacon รับสร้างบ้าน','1.4 แสน','https://www.facebook.com/Seacon.Co.Ltd'],
+ nathum:['บ้านคุณ ณ. ทำ ระยอง','1 หมื่น','https://www.facebook.com/Baankhunnathum53'],
+ arthomee:['Art-Home ภาคตะวันออก','6.9 พัน','https://www.facebook.com/arthome.eastern'],
+ pet:['เพชรธนินท์ สงขลา หาดใหญ่','3.7 พัน','https://www.facebook.com/PetthaninGroup'],
+ great:['Greathome หาดใหญ่','3.1 พัน','https://www.facebook.com/greathome.official'],
+ pim:['PIM Premium Construction สงขลา','3.3 พัน','https://www.facebook.com/pim.cons']
+};
+// [region, page, imgfile, reelId, views, reactions, shares, caption, formula, lesson]
+const X=[
+ ['phayao','niyom','phayao_niyom_1','800804772803173',2000,11,0,'งบ 1.3 ล้าน ทุกตารางเมตรคือความตั้งใจ ขอบคุณที่ไว้วางใจให้เราสร้างบ้านในฝัน','บอกงบ','ผู้ติดตามพอๆ กับจรูญรัตน แต่บอกงบไว้ในคลิป ได้วิวมากกว่าสามถึงสี่เท่า'],
+ ['phayao','niyom','phayao_niyom_2','1592117365529404',1800,17,0,'ส่งมอบบ้าน คุณนวรัตน์ ทุกหลังคือความตั้งใจ','ส่งมอบ',''],
+ ['phayao','chantra','phayao_chantra_1','419345799289599',788,29,0,'ตรวจงานมุงหลังคา บ้านคุณทราย','ช่างตรวจงาน','คลิปตรวจงานสั้นๆ แต่สัดส่วนคนกดถูกใจ 3.7% สูงที่สุดในพะเยา'],
+ ['phayao','siriwat','phayao_siriwat_1','2554412108413493',657,0,0,'บันทึกโครงการบ้านในฝันคุณออม EP.2 พิกัด บ้านดอนไชย อ.ภูซาง','ซีรีส์ EP','มีผู้ติดตามหนึ่งหมื่นคน แต่คลิปได้กันตัวละราว 470 วิว ผู้ติดตามเยอะไม่ได้แปลว่าคลิปจะไปถึงคนเยอะ'],
+ ['phayao','siriwat','phayao_siriwat_3','2055918808422262',630,0,0,'เดินงานมาถึง 20% ในไม่ถึงเดือน หน้างานบ้านหัวทุ่ง อ.เชียงคำ','ความคืบหน้า',''],
+ ['phayao','rattana','phayao_rattana_1','1450351322828901',218,0,0,'บ้านห้วยงิ้ว ต.ทุ่งรวงทอง อ.จุน บ้านพักอาศัย 1 ชั้น','ผลงาน',''],
+ ['north','maipa','north_maipa_1','3147849635370591',2100000,40000,0,'ทำไมทางเดินปูนไม่เทติดกับตัวบ้าน? เพราะช่วยลดแรงกด กันดินทรุด บ้านไม่แตกร้าว','ความรู้ 1 คำถาม','คลิปของเพจนี้ปกติได้ราว 1,500 วิว แต่คลิปความรู้ตัวนี้ได้ 2.1 ล้าน เพราะ Reels ส่งคลิปไปหาคนที่ยังไม่ได้ติดตามด้วย'],
+ ['north','meesab','north_meesab_1','1693755081375086',1400000,10000,0,'ขึ้นไปตรวจหลังคากัน!!','ช่างตรวจงาน','แคปชันมีแค่ไม่กี่คำ แต่ภาพคนปีนขึ้นไปตรวจเองทำให้คนดูจนจบ'],
+ ['north','home888','north_home888_1','1417759566187917',730000,7300,1200,'บ้าน 2 ชั้น สไตล์มูจิมินิมอล','แบบบ้านสไตล์ชัด','มีคนแชร์ 1,200 ครั้ง บ้านที่มีสไตล์ชัดเป็นสิ่งที่คนส่งต่อให้แฟนหรือครอบครัวดู'],
+ ['north','meesab','north_meesab_3','822974972981838',310000,1300,55,'ยินดีกับบ้านหลังใหม่ของครอบครัวพี่ตั๊กพี่แต พามาคีรีมาศ','ส่งมอบ',''],
+ ['north','maipa','north_maipa_3','3703655469939639',110000,1600,0,'บ้านมีสุขใช้อิฐบล็อกตัน เพื่อความแข็งแรง ทนทาน อยู่ได้เป็นสิบปี','โชว์สเปก','การโชว์วัสดุให้เห็นชัด เป็นหลักฐานว่าไม่ได้ลดสเปก'],
+ ['north','thanat','north_thanat_1','982364321194019',46000,3500,0,'ความประทับใจที่มากกว่าบ้าน คือความสบายใจตลอดการสร้าง เสียงยืนยันจากเจ้าของบ้าน','รีวิวลูกค้า','สัดส่วนคนกดถูกใจสูงถึง 7.6% คนเชื่อเจ้าของบ้านมากกว่าที่บริษัทพูดเอง'],
+ ['north','ngc','north_ngc_2','931882683305039',40000,228,0,'ผ่านไป 1 ปีกว่า กลับมาถามเจ้าของบ้าน ถ้าย้อนกลับไปได้ จะยังเลือกสร้างกับเราไหม?','รีวิวลูกค้า','เพจมีผู้ติดตามไม่ถึงสามพันคน แต่ได้สี่หมื่นวิวจากไอเดียกลับไปหาลูกค้าเก่า'],
+ ['north','ngc','north_ngc_1','1700385867680490',50000,56,0,'จากแบบ สู่บ้านจริง','ผลงาน',''],
+ ['north','home888','north_home888_2','978342974064894',20000,0,0,'EP.20 พาชมบ้านชั้นเดียวสไตล์ญี่ปุ่น','เดินชมบ้าน',''],
+ ['north','gphome','north_gphome_1','971826125793625',39000,680,0,'รีวิวส่งมอบบ้าน สไตล์คอนเทมโพรารี่ (CT68147) ต.ปล้อง อ.เทิง จ.เชียงราย จริงใจ ตรงปก งบไม่บาน','ส่งมอบ + รหัสแบบ','คลิปของเพจนี้ได้กันตัวละราว 2.8 หมื่นวิว เพราะทำแบบเดิมทุกหลัง ใส่รหัสแบบ ตำบล อำเภอ และสโลแกนเดิม'],
+ ['north','thanat','north_thanat_3','1516992783620943',3500,43,0,'เกือบได้ไปต่อ... แต่เจอแบบนี้ต้องแก้ทันที! ตรวจคุณภาพงานฉาบผนัง ลำปาง','ช่างตรวจงาน',''],
+ ['central','ja','central_ja_1','999911492959848',3400000,180000,0,'บอสใหญ่เข้าไปส่งมอบบ้านเดี่ยว 2 ชั้น ประเวศ อย่างเป็นทางการ','ส่งมอบ','คลิปที่วิวสูงที่สุดในทุกคลิปที่สำรวจ และคนกดถูกใจถึง 5.3%'],
+ ['central','aab','central_aab_1','1820065872548280',190000,1100,0,'การจัดผังห้องนอนและการให้แสงไฟ','ความรู้ 1 คำถาม',''],
+ ['central','aab','central_aab_2','1265437429140064',24000,382,0,'ห้องแถว ตึกแถว บ้านแถว บ้านแฝด แยกยังไง?','ความรู้ 1 คำถาม',''],
+ ['central','webuild','central_webuild_1','1831357387748510',160000,798,141,'สร้างบ้านทั้งที ทำไมต้องเสี่ยง? ทิ้งงาน งบบานปลาย ลดสเปก','ความกลัว','แคปชันเดียวกันนี้เพจลงอีกสองครั้งได้แค่ 319 และ 470 วิว ตัวนี้น่าจะเป็นตัวที่ใช้แอดดัน'],
+ ['central','ja','central_ja_3','1217526147885286',23000,282,0,'ปูนเก่า VS ปูนใหม่ เลือกสีรองพื้นให้ถูก','เทียบ 2 แบบ',''],
+ ['central','webuild','central_webuild_3','1081855631362572',20000,40,103,'คุณเคยกลัวเรื่องพวกนี้ไหม? กลัวผู้รับเหมาทิ้งงาน กลัวงบบานปลาย กลัวโดนลดสเปก','ความกลัว','คนกดถูกใจน้อย แต่แชร์ 103 ครั้ง คนแชร์เพื่อเตือนเพื่อนที่กำลังจะสร้างบ้าน'],
+ ['central','b2b','central_b2b_2','1640051234449336',10000,32,0,'เหตุผลสำคัญที่ผมตัดสินใจเลือกสร้างบ้านกับเรา คือมาตรฐานคุณภาพที่ชัดเจน','รีวิวลูกค้า',''],
+ ['isan','arthomene','isan_arthomene_1','1506573258161847',660000,527,0,'ลูกค้าจากอำเภอพิมาย มาดูบ้านจริงที่นครราชสีมา','พาดูบ้านจริง','คนกดถูกใจแค่ 0.08% ยอดวิวน่าจะมาจากแอด แต่ไอเดียพาลูกค้ามาดูบ้านจริงนำมาใช้ได้'],
+ ['isan','asa','isan_asa_2','1007866958767731',280000,796,127,'Site Update จ.ร้อยเอ็ด จากแบบ Render สู่โครงสร้างจริง วิศวกรควบคุมงานใกล้ชิดทุกขั้นตอน','ความคืบหน้า','วางภาพสามมิติเทียบกับงานจริง ลูกค้ามั่นใจว่าจะได้บ้านตรงแบบ'],
+ ['isan','arthomene','isan_arthomene_2','1325680569698148',280000,1500,45,'สำรวจหน้างานก่อนก่อสร้าง อ.เอราวัณ จ.เลย บริการครบวงจร','เบื้องหลังก่อนสร้าง',''],
+ ['isan','pd','isan_pd_1','1707736417374860',130000,217,0,'อัพเดตความคืบหน้างานก่อสร้าง จากงานฐานราก…','ความคืบหน้า',''],
+ ['isan','asa','isan_asa_3','1778244803149611',53000,131,0,'"ชอบมาก อยากกลับมาอยู่บ้านทุกวัน" – คุณหมวย','รีวิวลูกค้า',''],
+ ['isan','pn','isan_pn_1','28804168835884608',21000,268,0,'ส่งมอบบ้าน ขอขอบคุณคุณนุกรณ์และครอบครัวที่ไว้วางใจ','ส่งมอบ','เพจมีผู้ติดตาม 2.4 พันคน คลิปส่งมอบได้วิวเกือบเก้าเท่าของจำนวนผู้ติดตาม'],
+ ['east','sahachok','east_sahachok_1','4481263745522316',44000,144,0,'ทำสวนทุเรียนมาหลายปี พอถึงวันที่จะเอารายได้จากสวนมาสร้างบ้านให้ครอบครัว จะฝากบ้านไว้กับใคร?','เรื่องลูกค้า','เล่าอาชีพและความฝันของเจ้าของบ้านในพื้นที่ คนท้องถิ่นดูแล้วเห็นตัวเองในคลิป'],
+ ['east','seacon','east_seacon_1','1835511107472939',44000,338,22,'มีที่ดินว่างในบางแสน อย่าปล่อยให้เป็นแค่ที่ดินว่าง!','เจาะทำเล',''],
+ ['east','nathum','east_nathum_1','1330959858103712',32000,65,38,'รีวิวบ้านจากลูกค้า สไตล์นอร์ดิก สวยจนต้องร้องว้าว','ส่งมอบ','คลิปทั่วไปของเพจได้ราว 168 วิว แต่คลิปรีวิวบ้านตัวนี้ได้ 3.2 หมื่น'],
+ ['east','arthomee','east_arthomee_1','1601701301327711',26000,76,0,'เจองานหินตั้งแต่วันตีผัง! พาบุกหน้างานก่อนมาร์กจุดลงเสาเข็ม อ.บางละมุง','ปัญหาหน้างาน',''],
+ ['east','arthomee','east_arthomee_2','1810586456597980',24000,0,0,'เปิดประตูบ้าน 170 ตร.ม. พาชมทุกห้อง','เดินชมบ้าน',''],
+ ['east','arthomee','east_arthomee_3','4562171747372315',17000,69,0,'บ้านคุณกิตติพงษ์ EP.2 เทคานชั้น 1 แล้วครับ! กว่าจะถึงขั้นนี้ ทีมงานลุยอะไรกันไปบ้าง','ซีรีส์ EP','งานเทคานเหมือนคลิปของจรูญรัตน (545 วิว) แต่ตั้งเป็นซีรีส์บ้านลูกค้า ได้มากกว่า 30 เท่า'],
+ ['east','sahachok','east_sahachok_3','2341767646605336',10000,0,0,'มีงบสร้างบ้าน 5 ล้านขึ้นไป ปรึกษาเราได้','ชวนคุย/ข้อเสนอ',''],
+ ['east','seacon','east_seacon_3','1560487406134600',2400,79,0,'สร้างบ้านทั้งที กลัวที่สุดคือ…ผู้รับเหมาทิ้งงาน!','ความกลัว',''],
+ ['south','pet','south_pet_1','1727118469137592',19000,140,0,'มีที่ดิน มีงบประมาณ มีแบบบ้านในฝัน ปรึกษาเราได้เลย','ชวนคุย',''],
+ ['south','pet','south_pet_2','1787110615806110',18000,62,0,'อัพเดทหน้างาน งานก่ออิฐผนัง–ผ่าท่อสายไฟ ทุกเสา ทุกคาน ต้องมั่นใจ','ความคืบหน้า','งานก่ออิฐธรรมดา แต่บอกว่าทำไมขั้นนี้สำคัญ ได้ 1.8 หมื่นวิว'],
+ ['south','great','south_great_1','1480715640128346',2900,22,0,'พาลูกค้าเข้าเยี่ยมชมผลงาน ณ สถานที่ก่อสร้างจริง','พาดูบ้านจริง',''],
+ ['south','pim','south_pim_1','2172289956733707',2900,15,0,'พิธีลงฤกษ์เสาเอก ฤกษ์งามยามดี คุณฟ้าและครอบครัว คลองหอยโข่ง','เสาเอก','']
+];
+const R=[
+ ['phayao','พะเยา (คู่แข่งโดยตรง)','สำรวจเพจรับสร้างบ้านในพะเยาทั้งหมด 7 เพจ คลิปที่ดีที่สุดได้ราว 2,000 วิว และยังไม่มีเจ้าไหนเด่นในออนไลน์ เพจที่บอกงบประมาณตรงๆ อย่างนิยมทรัพย์ได้วิวดีที่สุด ทั้งที่มีผู้ติดตามพอๆ กับจรูญรัตน'],
+ ['north','ภาคเหนือ','ภาคที่มีคลิปยอดวิวสูงที่สุด คลิปความรู้สั้นๆ ของเพจในเชียงรายได้ 2.1 ล้านวิว คลิปช่างปีนขึ้นตรวจหลังคาได้ 1.4 ล้าน ส่วนจีพีโฮมเชียงรายทำคลิปส่งมอบแบบเดิมทุกหลัง จนคลิปได้กันตัวละราวสองหมื่นแปดพันวิว'],
+ ['central','ภาคกลางและกรุงเทพ','เพจใหญ่เน้นคลิปส่งมอบที่มีเจ้าของบ้านอยู่ในภาพ คลิปความรู้ และคลิปที่เปิดด้วยความกลัวของคนจะสร้างบ้าน คลิปแบบหลังมักใช้แอดช่วยดัน'],
+ ['isan','ภาคอีสาน','เน้นอัปเดตความคืบหน้าของไซต์ และพาลูกค้ามาดูบ้านจริง หลายคลิปยอดวิวสูงแต่คนกดถูกใจน้อย น่าจะใช้แอดช่วย'],
+ ['east','ภาคตะวันออก','เล่าเรื่องของเจ้าของบ้านในพื้นที่ เช่น ชาวสวนทุเรียน และทำซีรีส์ตามบ้านลูกค้าทีละตอน'],
+ ['south','ภาคใต้','ยอดวิวโดยรวมต่ำกว่าภาคอื่น คลิปที่ได้ผลคืองานหน้างานธรรมดาที่อธิบายเพิ่มว่าขั้นนั้นสำคัญอย่างไร']
+];
+const clipCard=(x,mini)=>{const [r,k,f,id,v,re,sh,cap,fo,les]=x;const pg=P[k];
+ if(mini)return `<a href="${reel(id)}" target="_blank" rel="noopener" style="text-decoration:none;color:inherit"><div class="clip"><div class="im"><img src="img/${esc(f)}.jpg" alt="ภาพปกคลิป ${esc(cap.slice(0,40))}" loading="lazy" width="270" height="480"><span class="v">▶ ${fmt(v)}</span></div><div class="tx"><div class="pg">${esc(pg[0])}</div></div></div></a>`;
+ const ratio=v?re/v*100:0;const tag=re?(ratio>=1?'<span class="pill ok">คนกดถูกใจ '+ratio.toFixed(1)+'%</span>':ratio<0.2?'<span class="pill bad">คนกดถูกใจ '+ratio.toFixed(2)+'% น่าจะใช้แอด</span>':'<span class="pill">คนกดถูกใจ '+ratio.toFixed(1)+'%</span>'):'';
+ return `<div class="clip"><div class="im"><img src="img/${esc(f)}.jpg" alt="ภาพปกคลิป ${esc(cap.slice(0,40))}" loading="lazy" width="270" height="480"><span class="f">${esc(fo)}</span><span class="v">▶ ${fmt(v)}</span></div><div class="tx"><div class="pg"><b>${esc(pg[0])}</b><br>ผู้ติดตาม ${esc(pg[1])}${re?' · ความรู้สึก '+fmt(re):''}${sh?' · แชร์ '+fmt(sh):''}</div><div>${tag}</div><div class="cap">${esc(cap)}</div>${les?`<div class="les">${esc(les)}</div>`:''}<div class="ln"><a class="w" href="${reel(id)}" target="_blank" rel="noopener">ดูคลิป</a><a class="p" href="${esc(pg[2])}" target="_blank" rel="noopener">เพจ</a></div></div></div>`};
+$('rchips').innerHTML=R.map(([r,n])=>`<a href="#rg-${r}">${esc(n)} ${X.filter(x=>x[0]===r).length} คลิป</a>`).join('');
+$('exlist').innerHTML=R.map(([r,n,ins])=>`<div class="rgn" id="rg-${r}"><h3>${esc(n)}</h3><span class="note">${X.filter(x=>x[0]===r).length} คลิป</span><div class="ins">${esc(ins)}</div></div><div class="ex">${X.filter(x=>x[0]===r).map(x=>clipCard(x)).join('')}</div>`).join('');
+const byId=id=>X.find(x=>x[3]===id);
+$('exh').textContent=X.length+' คลิปที่คนดูเยอะ กดดูคลิปจริงได้ทุกตัว';
+const minis=ids=>ids.map(id=>{const x=byId(id);return x?clipCard(x,true):''}).join('');
+
+/* ---------- audit ---------- */
+const mk=[[68.1,10.9,'ชื่อเพจยาว มีคำซ้ำ และสะกดไม่ตรงกัน'],[47.3,22.1,'หมวดหมู่เป็น "อสังหาริมทรัพย์" ควรเปลี่ยนเป็นผู้รับเหมา'],[26.2,53.1,'ยังไม่มีรีวิวเลย หน้าเพจขึ้นว่า "ยังไม่มีคะแนน"'],[18.6,79.6,'ลิงก์ goo.gl อาจกดแล้วเปิดไม่ได้แล้ว'],[67.6,44.7,'โพสต์แนะนำเป็นอัลบั้มเดือนสิงหาคม ห่างจากโพสต์ล่าสุดเกือบสี่เดือน'],[91.9,93.8,'โพสต์ล่าสุดเป็นป้ายกราฟิก คนมักเลื่อนผ่าน']];
+$('shot').insertAdjacentHTML('beforeend',mk.map(([x,y],i)=>`<span class="mk" style="left:${x}%;top:${y}%">${i+1}</span>`).join(''));
+$('mklist').innerHTML=mk.map(([,,t],i)=>`<li><span>${i+1}</span><div>${esc(t)}</div></li>`).join('')+'<li><span>+</span><div class="note">สิ่งที่ดีอยู่แล้ว ได้แก่ อัลบั้มส่งมอบบ้านที่รูปสวย การเป็นห้างหุ้นส่วนจดทะเบียนที่มีเลขผู้เสียภาษี เบอร์โทรและปุ่มส่งข้อความที่เห็นชัด และการระบุพื้นที่ให้บริการ 6 จังหวัด</div></li>';
+const jrt=[['phayao_jrt_1','1573427057814376',545,'งานเทคาน ค.ส.ล. ชั้นที่ 1 #รับเหมาก่อสร้าง #รับสร้างบ้านพะเยา'],['phayao_jrt_2','28789541064018019',447,'งานถมดิน บดอัด #ถมดิน #บดอัด #รับจ้างถมดิน'],['phayao_jrt_3','1773238363824400',376,'ตั้งตุ๊กตาค้ำยันคาน #รับสร้างบ้านพะเยา #วิศวกรบ้านนอก']];
+$('jrtclips').innerHTML=jrt.map(([f,id,v,c])=>`<a href="${reel(id)}" target="_blank" rel="noopener" style="text-decoration:none;color:inherit"><div class="clip"><div class="im"><img src="img/${f}.jpg" alt="ภาพปก Reel จรูญรัตน" loading="lazy" width="270" height="480"><span class="v">▶ ${fmt(v)} วิว</span></div><div class="tx"><div class="cap">${esc(c)}</div></div></div></a>`).join('');
+$('jrtg').insertAdjacentHTML('afterend','<p class="note" style="margin-top:8px">สามตัวที่วิวสูงสุดจาก 10 Reels ล่าสุด ทั้งสิบตัวได้กันตัวละราว 347 วิว</p>');
+
+/* ---------- copy helper ---------- */
+const cp=a=>a.map(t=>`<div class="copy"><q>${esc(t)}</q><button type="button" data-t="${esc(t)}">คัดลอก</button></div>`).join('');
+document.addEventListener('click',async e=>{const b=e.target.closest('button[data-t]');if(!b)return;try{await navigator.clipboard.writeText(b.dataset.t);b.textContent='คัดลอกแล้ว'}catch(_){b.textContent='คัดลอกไม่ได้'}setTimeout(()=>b.textContent='คัดลอก',1500)});
+$('introcopy').innerHTML='ในหน้าเพจกด "แก้ไขรายละเอียด" แล้วเลือก "คำแนะนำ" วางข้อความนี้แทนของเดิม'+cp(['รับสร้างบ้านพะเยา ทีมงานอยู่ในพื้นที่ ตามงานได้ ไม่ทิ้งงาน\nห้างหุ้นส่วนจดทะเบียน จ่ายตามงวดงานจริง ถ่ายคลิปรายงานทุกงวด\nรับงานพะเยา เชียงราย ลำปาง แพร่ น่าน โทร 082 888 0589']);
+$('followcopy').innerHTML=cp(['สวัสดีครับคุณ… จรูญรัตนเองครับ ขอบคุณที่ไว้ใจให้เราสร้างบ้านนะครับ ถ้าสะดวก รบกวนช่วยเขียนแนะนำเพจเราสั้นๆ สักหนึ่งสองประโยค พร้อมรูปบ้านได้ไหมครับ กดที่ลิงก์นี้ได้เลยครับ (ลิงก์รีวิว)','บ้านคุณ… ขึ้นเพจแล้วนะครับ ฝากกดแชร์ให้ญาติๆ กับเพื่อนดูด้วยครับ ขอบคุณมากครับ (ลิงก์คลิป)','กดติดตามไว้ได้เลยครับ ตอนหน้าจะพาไปดูบ้านหลังนี้ตอนขึ้นหลังคา']);
+$('capcopy').innerHTML=cp(['บ้านคุณ… อ.… จ.พะเยา EP.… (งานที่ทำวันนี้)\nบ้าน คสล. … ชั้น … ห้องนอน … ห้องน้ำ พื้นที่ … ตร.ม. รหัสแบบ JR-…\nขั้นนี้สำคัญเพราะ (อธิบายหนึ่งประโยค)\nอยากได้บ้านแบบนี้ พิมพ์ "สนใจ" ใต้คลิป หรือทัก LINE ได้เลยครับ\n#รับสร้างบ้านพะเยา #สร้างบ้านพะเยา #ผู้รับเหมาพะเยา #จรูญรัตน']);
+$('hooks').innerHTML=cp(['บ้านหลังนี้ใช้เวลาสร้าง … วัน ที่อำเภอ…','ทำไมต้อง… (ตอบคำถามที่ลูกค้าถามบ่อยหนึ่งข้อ)','ก่อนจ้างผู้รับเหมา ถามสามข้อนี้ก่อน','สร้างบ้าน 100 ตารางเมตรที่พะเยา ตอนนี้ต้องใช้งบเท่าไหร่','ถ้าเห็นแบบนี้ที่หน้างาน อย่าเพิ่งจ่ายเงินงวดถัดไป','ผ่านไปหนึ่งปี กลับไปถามเจ้าของบ้านว่า…','อยู่กรุงเทพ แต่อยากสร้างบ้านให้พ่อแม่ที่พะเยา ทำยังไงดี']);
+$('nacopy').innerHTML=cp(['คนพะเยาที่กำลังคิดจะสร้างบ้าน กดติดตามไว้ เราถ่ายให้ดูทุกงวดงาน ตั้งแต่วันถมดินจนถึงวันส่งกุญแจ','สร้างบ้านที่เชียงราย ลำปาง แพร่ น่าน ทีมพะเยารับงานถึง ดูงานจริงก่อนตัดสินใจ กดติดตามไว้ได้เลย','อยู่ไกลบ้าน แต่อยากสร้างบ้านให้พ่อแม่ที่พะเยา เราส่งคลิปความคืบหน้าให้ดูทุกงวด ไม่ต้องกลับมาคุมงานเอง']);
+
+/* ---------- vs ---------- */
+const a=byId('4562171747372315');
+$('vs').innerHTML=`<div class="card"><span class="pill bad">ก่อน: คลิปของจรูญรัตน</span><img src="img/phayao_jrt_1.jpg" alt="Reel งานเทคานของจรูญรัตน" loading="lazy" width="270" height="480"><b>545 วิว</b><p class="note" style="margin:4px 0 0">แคปชัน "งานเทคาน ค.ส.ล. ชั้นที่ 1 #รับเหมาก่อสร้าง #รับสร้างบ้านพะเยา"</p><p style="margin:8px 0 0"><a href="${reel('1573427057814376')}" target="_blank" rel="noopener">ดูคลิป</a></p></div><div class="arrow">→</div><div class="card"><span class="pill ok">หลัง: เล่าเป็นซีรีส์บ้านลูกค้า</span><img src="img/${a[2]}.jpg" alt="Reel ซีรีส์บ้านคุณกิตติพงษ์ EP.2" loading="lazy" width="270" height="480"><b>17,000 วิว (Art-Home ภาคตะวันออก)</b><p class="note" style="margin:4px 0 0">แคปชัน "บ้านคุณกิตติพงษ์ EP.2 เทคานชั้น 1 แล้วครับ! กว่าจะถึงขั้นนี้ ทีมงานลุยอะไรกันไปบ้าง"</p><p style="margin:8px 0 0">ถ้าจรูญรัตนเขียนใหม่ อาจเป็น <b>"บ้านคุณ… อ.เมืองพะเยา EP.3 เทคานชั้นหนึ่งแล้ว ทำไมต้องรอให้ปูนแข็งก่อนถอดค้ำยัน"</b> <a href="${reel(a[3])}" target="_blank" rel="noopener">ดูคลิปต้นแบบ</a></p></div>`;
+
+/* ---------- formulas ---------- */
+const F=[
+ ['ส่งมอบบ้าน พร้อมความรู้สึกของเจ้าของ',['999911492959848','971826125793625','28804168835884608'],'คนดูไม่ได้ดูแค่ตัวบ้าน แต่ดูสีหน้าของคนที่กำลังจะได้บ้าน คลิปที่วิวสูงที่สุดในทุกคลิปที่สำรวจ (3.4 ล้าน) ก็เป็นแบบนี้','ถ่ายวันส่งมอบทุกหลัง ให้เจ้าของบ้านเปิดประตูเข้าบ้านครั้งแรก มอบกุญแจ แล้วถามคำถามเดียวว่ารู้สึกยังไง แคปชันใส่รหัสแบบ ตำบล อำเภอ และสโลแกนเดิมทุกครั้ง เหมือนที่จีพีโฮมทำ'],
+ ['ความรู้ ตอบคำถามเดียวว่า "ทำไม"',['3147849635370591','1820065872548280','1265437429140064'],'สั้น ตอบสิ่งที่คนจะสร้างบ้านสงสัยแต่ไม่รู้จะถามใคร คนจึงกดบันทึกและส่งต่อให้คนอื่น','ทำเป็นซีรีส์ "สร้างบ้านพะเยาต้องรู้" เช่น ทำไมต้องรอให้ปูนแข็งก่อนถอดค้ำยัน ดินพะเยาต้องถมสูงเท่าไหร่ ควรใช้ฐานแผ่หรือเสาเข็ม และทำไมต้องบดอัดดิน (ใช้ฟุตเทจถมดินที่มีอยู่แล้วได้)'],
+ ['ช่างตรวจงานหรือจับจุดที่ต้องแก้',['1693755081375086','1516992783620943','419345799289599'],'คนดูอยากรู้ว่าผู้รับเหมาตรวจงานจริงไหม ภาพคนปีนขึ้นไปดูเองทำให้คนดูจนจบ','ให้หัวหน้างานถือมือถือเดินตรวจ แล้วพูดว่า "ตรวจงานมุงหลังคาบ้านคุณ… จุดนี้ต้องดูอะไรบ้าง" ถ้าเจอจุดที่ต้องแก้ ให้ถ่ายตอนแก้ด้วย คลิปแบบนี้สร้างความเชื่อใจได้มากกว่าคลิปที่ทุกอย่างสมบูรณ์'],
+ ['เจ้าของบ้านพูดเอง',['982364321194019','931882683305039','1778244803149611'],'คนเชื่อเจ้าของบ้านมากกว่าที่บริษัทพูดเอง สัดส่วนคนกดถูกใจของคลิปแบบนี้สูงถึง 7.6%','กลับไปหาลูกค้าที่เข้าอยู่แล้วหกเดือนถึงหนึ่งปี ถามคำถามเดียวว่า "ถ้าย้อนกลับไปได้ ยังจะเลือกจรูญรัตนไหม" ถ่ายในบ้านจริง ยาว 30 ถึง 60 วินาที'],
+ ['ซีรีส์บ้านลูกค้าทีละตอน',['4562171747372315','1007866958767731','1787110615806110'],'คนกดติดตามเพื่อรอดูตอนจบ งานหน้างานธรรมดากลายเป็นเรื่องที่มีตอนต่อ','บ้านหนึ่งหลังเท่ากับหนึ่งซีรีส์ ตั้งชื่อ "บ้านคุณ… อ.… EP.1 ถึง EP.10" ถ่ายมุมเดิมทุกครั้ง แต่ละตอนบอกว่าวันนี้ทำอะไรและทำไมสำคัญหนึ่งประโยค ตอนสุดท้ายคือวันส่งมอบ'],
+ ['ความกลัวของคนจะสร้างบ้าน',['1831357387748510','1081855631362572','1560487406134600'],'ทิ้งงาน งบบานปลาย ลดสเปก เป็นเรื่องที่คนแชร์เพื่อเตือนกัน แต่ยอดวิวสูงๆ ของคลิปแบบนี้มักมาจากแอด','ทำคลิป "สามเรื่องที่คนพะเยากลัวเวลาสร้างบ้าน และจรูญรัตนป้องกันยังไง" ใช้เป็นแอดหลักในเดือนมีนาคม ตอบด้วยหลักฐานจริง เช่น หนังสือจดทะเบียน ตารางงวดงาน และคลิปรายงานทุกงวด'],
+ ['เรื่องของเจ้าของบ้านในพื้นที่',['4481263745522316','1506573258161847','822974972981838'],'คนท้องถิ่นดูแล้วเห็นตัวเองในคลิป เช่น ชาวสวนทุเรียน หรือลูกค้าจากอำเภอข้างเคียง','เล่าเรื่องแบบ "ลูกหลานไปทำงานกรุงเทพ กลับมาสร้างบ้านให้พ่อแม่ที่พะเยา" หรือ "เกษตรกรเก็บเงินจากนาข้าวมาสร้างบ้าน" ให้เจ้าของเล่าด้วยเสียงตัวเอง'],
+ ['บอกงบหรือราคาตรงๆ',['800804772803173','1417759566187917'],'ราคาเป็นคำถามแรกของทุกคน คลิปที่บอกงบได้คอมเมนต์และแชทมากกว่า','ใส่ "งบประมาณ X ล้าน" บนคลิปส่งมอบทุกตัว และทำคลิป "บ้านชั้นเดียว 100 ตารางเมตรที่พะเยา ใช้งบเท่าไหร่" ด้วยราคาจริงจากเจ้าของ']
+];
+$('flist').innerHTML=F.map(([h,ids,why,how])=>`<div class="card sec"><div class="g2" style="align-items:start"><div><h3>${esc(h)}</h3><p>${esc(why)}</p><div class="howto"><b>จรูญรัตนทำได้แบบนี้</b><br>${esc(how)}</div></div><div class="ex" style="grid-template-columns:repeat(3,minmax(0,1fr))">${minis(ids)}</div></div></div>`).join('');
+
+/* ---------- clip topics ---------- */
+const CT=[
+ ['แนะนำบริษัท','1 คลิปต่อเดือน','ให้คนรู้จักและไว้ใจ',
+  'คนที่เพิ่งเห็นเพจครั้งแรกอยากรู้ว่าใครอยู่เบื้องหลัง ทำมานานแค่ไหน มีทีมจริงไหม คลิปนี้ควรปักหมุดไว้บนสุดของเพจ เพราะคนที่ยังลังเลจะกดเข้ามาดูเป็นอย่างแรก สิ่งที่ทำให้น่าเชื่อคือการเห็นหน้าเจ้าของและทีมงานจริง ไม่ใช่แค่โลโก้',
+  ['เจ้าของพูดหน้ากล้องที่ออฟฟิศหรือหน้าไซต์งาน 30 ถึง 45 วินาที ว่าเป็นใคร ทำงานมากี่ปี สร้างบ้านไปแล้วกี่หลัง','ตัดสลับภาพทีมช่างกำลังทำงาน ภาพบ้านที่ส่งมอบแล้ว และป้ายบริษัท','บอกสามเรื่องที่ต่างจากเจ้าอื่น เช่น ทีมอยู่ในพะเยา จดทะเบียนเป็นห้างหุ้นส่วน และถ่ายคลิปรายงานทุกงวด','จบด้วยการชวนทักแชทหรือโทร'],
+  'สวัสดีครับ ผม… เจ้าของจรูญรัตน ทำบ้านที่พะเยามา … ปี วันนี้จะเล่าให้ฟังว่าเราทำงานกันยังไง',
+  ['1727118469137592','1831357387748510','1640051234449336']],
+ ['อัปเดตความคืบหน้าเป็นเปอร์เซ็นต์','4 คลิปต่อเดือน','ให้คนติดตามรอดูตอนต่อ',
+  'การบอกตัวเลขเปอร์เซ็นต์ทำให้คนดูเข้าใจทันทีว่าบ้านไปถึงไหนแล้ว และอยากกลับมาดูตอนที่ตัวเลขขึ้นไปอีก ทำเป็นซีรีส์ต่อเนื่องของบ้านหลังเดียว เจ้าของบ้านที่อยู่ไกลก็ได้ใช้คลิปนี้ติดตามงานด้วย ลูกค้าใหม่ที่ดูอยู่จะเห็นว่าถ้าจ้างเรา เขาก็จะได้รายงานแบบนี้เหมือนกัน',
+  ['ถ่ายมุมกว้างจากจุดเดิมทุกครั้ง ให้เห็นความต่างจากตอนก่อน','ใส่ตัวเลขใหญ่บนจอ เช่น "บ้านคุณสมชาย 40%" พร้อมแถบความคืบหน้า','หัวหน้างานพูดหนึ่งถึงสองประโยคว่าวันนี้ทำอะไรและงานถัดไปคืออะไร','ใส่จำนวนวันที่ผ่านไป เช่น "วันที่ 45" คนจะเห็นว่างานเดินตามแผน','ท้ายคลิปชวนกดติดตามรอดูตอนต่อไป'],
+  'บ้านคุณ… อ.ดอกคำใต้ ผ่านไป 45 วัน ตอนนี้ไปถึง 40% แล้ว',
+  ['2055918808422262','1007866958767731','4562171747372315']],
+ ['เดินชมหน้างานและแนะนำแต่ละห้อง','2 คลิปต่อเดือน','ให้คนเห็นภาพว่าอยู่จริงจะเป็นยังไง',
+  'คนที่กำลังจะสร้างบ้านอยากรู้ว่าบ้านขนาดนี้ จัดห้องแบบนี้ อยู่จริงจะกว้างหรือแคบแค่ไหน การเดินพาชมทีละห้องช่วยให้เขานึกภาพบ้านของตัวเองออก คลิปเดินชมบ้านที่เสร็จแล้วมักมีคนแชร์ให้คู่ชีวิตหรือครอบครัวดู',
+  ['ใช้ไม้กันสั่น เดินจากหน้าบ้านเข้าประตู ช้าๆ ไม่หันกล้องเร็ว','แต่ละห้องหยุดสามถึงห้าวินาที ใส่ตัวหนังสือบอกชื่อห้องและขนาด เช่น "ห้องนอนใหญ่ 4 x 4 เมตร"','ชี้จุดที่ออกแบบมาโดยเฉพาะ เช่น ทิศของหน้าต่าง ช่องลม หรือที่เก็บของ','ถ้าเป็นบ้านที่กำลังสร้าง ให้เดินแบบเดียวกันตอนขึ้นผนังแล้ว จะเห็นขนาดห้องจริงก่อนตกแต่ง','จบด้วยรหัสแบบบ้านและช่วงราคา'],
+  'พาเดินดูบ้าน 120 ตารางเมตร 3 ห้องนอน ทีละห้อง',
+  ['1810586456597980','978342974064894','1417759566187917']],
+ ['พูดคุยกับลูกค้า','2 คลิปต่อเดือน','ให้คนเชื่อจากปากเจ้าของบ้าน',
+  'คำชมจากเจ้าของบ้านน่าเชื่อกว่าที่บริษัทพูดเองหลายเท่า คลิปแบบนี้ได้สัดส่วนคนกดถูกใจสูงที่สุดในทุกแบบที่สำรวจ ไม่จำเป็นต้องรอบ้านเสร็จ คุยระหว่างก่อสร้างก็ได้ เช่น ทำไมถึงเลือกเรา หรือกังวลเรื่องอะไรตอนเริ่ม',
+  ['นัดเจ้าของบ้านล่วงหน้า บอกคำถามสองสามข้อให้เตรียมตัว ไม่ต้องให้ท่องบท','ถ่ายในบ้านหรือที่ไซต์ ให้เจ้าของบ้านนั่งหรือยืนสบายๆ หนีบไมค์ที่ปกเสื้อ','ถามคำถามเปิด เช่น "ตอนแรกกังวลเรื่องอะไร" "ถ้ามีเพื่อนจะสร้างบ้าน จะบอกเขาว่าอะไร"','ใช้ช่วงที่เจ้าของพูดจากใจ 30 ถึง 60 วินาที ไม่ต้องใส่ทุกคำตอบ','ขอความยินยอมให้ใช้ภาพและเสียงก่อนลงทุกครั้ง'],
+  'ผ่านไปหนึ่งปี กลับมาถามคุณ… ว่าถ้าย้อนกลับไปได้ จะยังเลือกเราไหม',
+  ['982364321194019','931882683305039','1778244803149611']],
+ ['แนะนำโปรโมชัน','1 คลิปต่อเดือน','ให้คนที่ลังเลตัดสินใจเร็วขึ้น',
+  'โปรโมชันช่วยให้คนที่คิดอยู่แล้วตัดสินใจเร็วขึ้น แต่ควรใช้ไม่บ่อย ถ้าลงโปรทุกสัปดาห์ คนจะรอโปรต่อไปแทนการจ้าง จากที่สำรวจ โปสเตอร์ที่ลิสต์ของแถมเป็นข้อๆ ได้วิวน้อยมาก โปรที่ได้ผลคือโปรที่ผูกกับเหตุผลและวันหมดเขต เช่น ราคาวัสดุจะขึ้น หรือคิวหน้าแล้งมีจำกัด',
+  ['เลือกโปรเดียวที่ชัด เช่น "เซ็นสัญญาภายใน 31 มี.ค. ฟรีถมดินไม่เกิน 50 คิว" ไม่ใส่ของแถมหลายอย่างรวมกัน','ให้เจ้าของพูดหน้ากล้องว่าทำไมถึงมีโปรนี้ เช่น อยากเริ่มงานก่อนหน้าฝน','ใช้ภาพบ้านจริงหรือหน้างานจริงประกอบ ไม่ใช่กราฟิกล้วน','บอกวันหมดเขตชัดเจน และให้พิมพ์คำเฉพาะเพื่อรับสิทธิ์ เช่น พิมพ์ "หน้าแล้ง" ทักแชท บอทจะตอบรายละเอียด','เงื่อนไขและมูลค่าโปรให้เจ้าของเป็นผู้กำหนด'],
+  'จองคิวสร้างบ้านก่อนหน้าฝนปีนี้ เหลือคิวอีก 3 หลัง',
+  ['2341767646605336','1727118469137592','1835511107472939']],
+ ['แนะนำผลงาน','2 คลิปต่อเดือน','ให้คนเห็นคุณภาพงานที่ทำเสร็จแล้ว',
+  'ผลงานที่เสร็จแล้วคือหลักฐานว่าเราทำได้จริง คลิปส่งมอบบ้านเป็นแบบที่ได้วิวสูงที่สุดในเกือบทุกภาค ผลงานเก่าที่ถ่ายไว้แล้วก็นำมาตัดใหม่ได้ เช่น อัลบั้มบ้าน คสล. ชั้นเดียวที่ส่งมอบเมื่อเดือนสิงหาคม',
+  ['เปิดด้วยภาพบ้านที่เสร็จแล้วมุมสวยที่สุด แล้วย้อนไปภาพตอนเริ่มสร้าง ทำให้เห็นความต่าง','ใส่ข้อมูลสามอย่างบนจอ คือ อำเภอ ขนาด และระยะเวลาสร้าง','ถ้าบอกงบได้ ให้บอก เพราะเป็นข้อมูลที่ทำให้คนทักมามากที่สุด','ใส่รหัสแบบบ้านทุกครั้ง เพื่อให้ลูกค้าพิมพ์ถามบอทได้','ทำวนซ้ำแบบเดิมทุกหลัง คนจะจำรูปแบบคลิปของเพจได้'],
+  'บ้านชั้นเดียว อ.เมืองพะเยา สร้างเสร็จใน 120 วัน งบ 1.5 ล้าน',
+  ['999911492959848','971826125793625','1700385867680490']]
+];
+$('ctmix').innerHTML=CT.map(c=>`<tr><td><b>${esc(c[0])}</b></td><td class="n">${esc(c[1])}</td><td>${esc(c[2])}</td></tr>`).join('');
+$('ctlist').innerHTML=CT.map(([n,fq,goal,why,how,hook,ids],i)=>`<div class="ct" id="ct-${i+1}"><div class="ct-h"><h3>${i+1}. ${esc(n)}</h3><span class="pill gold">${esc(fq)}</span><span class="pill">${esc(goal)}</span></div><div class="g2"><div><p>${esc(why)}</p><h4>ถ่ายอย่างไร</h4><ol>${how.map(h=>`<li>${esc(h)}</li>`).join('')}</ol><div class="howto"><b>ตัวอย่างประโยคเปิดคลิป</b>${cp([hook])}</div></div><div><h4>คลิปตัวอย่าง</h4><div class="ex">${minis(ids)}</div></div></div></div>`).join('');
+
+/* ---------- calendar ---------- */
+const RL='Reel',PO='โพสต์';
+const cal=[
+ ['สัปดาห์ที่ 1','4 ถึง 10 ม.ค. ให้คนรู้จัก',[['จ. 4 ม.ค.',RL,'แนะนำบริษัท พาชมออฟฟิศบ้านต๊ำและทีมงาน 30 วินาที','1727118469137592'],['อ. 5 ม.ค.',PO,'อัลบั้มบ้าน คสล. ชั้นเดียว เล่าใหม่ บอกขนาด จำนวนห้อง ระยะเวลา และงบ',''],['พ. 6 ม.ค.',RL,'ทำไมต้องบดอัดดินก่อนสร้าง (ใช้ฟุตเทจถมดินเดิม)','3147849635370591'],['ศ. 8 ม.ค.',RL,'ผลงาน ส่งมอบบ้าน คสล. ชั้นเดียว ตัดจากรูปและคลิปเดิม พร้อมเสียงเจ้าของบ้าน','971826125793625'],['ส. 9 ม.ค.',PO,'ให้ทายงบบ้านหลังนี้ เฉลยวันจันทร์','']]],
+ ['สัปดาห์ที่ 2','11 ถึง 17 ม.ค. ให้คนเชื่อใจ',[['จ. 11 ม.ค.',RL,'เฉลยงบ และเริ่มซีรีส์บ้านคุณ… EP.1 วันตีผัง','4562171747372315'],['อ. 12 ม.ค.',PO,'รีวิวลูกค้า รูปบ้านพร้อมข้อความจริง',''],['พ. 13 ม.ค.',RL,'ฐานแผ่หรือเสาเข็ม ดินแบบไหนใช้อะไร','1820065872548280'],['ศ. 15 ม.ค.',RL,'หัวหน้างานตรวจเหล็กและปูน เทียบกับสเปกในสัญญา','1693755081375086'],['ส. 16 ม.ค.',PO,'ให้เลือกระหว่างบ้านชั้นเดียวกับชั้นครึ่ง งบเท่ากัน','']]],
+ ['สัปดาห์ที่ 3','18 ถึง 24 ม.ค. ให้กล้าถามราคา',[['จ. 18 ม.ค.',RL,'บ้านคุณ… EP.2 ขึ้นโครงสร้าง ความคืบหน้า 25%','1007866958767731'],['อ. 19 ม.ค.',PO,'5 คำถามที่ลูกค้าถามบ่อยใน Messenger',''],['พ. 20 ม.ค.',RL,'บ้านชั้นเดียว 100 ตร.ม. ที่พะเยา ใช้งบเท่าไหร่ (ราคาจริง)','800804772803173'],['ศ. 22 ม.ค.',RL,'กลับไปคุยกับเจ้าของบ้านเก่า "ถ้าย้อนกลับไปได้…"','931882683305039'],['ส. 23 ม.ค.',PO,'เบื้องหลัง ทีมช่างกินข้าวเที่ยงที่หน้างาน','']]],
+ ['สัปดาห์ที่ 4','25 ถึง 31 ม.ค. ชวนทักมาคุย',[['จ. 25 ม.ค.',RL,'บ้านคุณ… EP.3 เทคานชั้นหนึ่ง และทำไมต้องรอให้ปูนแข็งก่อนถอดค้ำยัน','4562171747372315'],['อ. 26 ม.ค.',PO,'ตารางงวดงาน จ่ายเมื่องานเสร็จจริง (ปิดชื่อลูกค้า)',''],['พ. 27 ม.ค.',RL,'ตรวจรับงานงวด เช็กห้าจุดนี้ก่อนจ่ายเงิน','1516992783620943'],['ศ. 29 ม.ค.',RL,'เดินชมบ้านที่ขึ้นผนังแล้ว แนะนำทีละห้อง','1810586456597980'],['ส. 30 ม.ค.',PO,'โปรโมชันจองคิวสร้างบ้านหน้าแล้ง (เงื่อนไขตามที่เจ้าของกำหนด)','2341767646605336']]]
+];
+$('cal').innerHTML=cal.map(([w,s,d])=>`<div class="wk">${esc(w)} <span>${esc(s)}</span></div><div class="cal">${d.map(([day,k,t,ref])=>`<div class="c" data-k="${k===RL?'r':'p'}"><b>${esc(day)}</b><i class="${k===RL?'r':'p'}">${esc(k)}</i><div>${esc(t)}</div>${ref?`<a href="${reel(ref)}" target="_blank" rel="noopener">ดูคลิปต้นแบบ</a>`:''}</div>`).join('')}</div>`).join('');
+
+/* ---------- ads ---------- */
+const adplan=[['ม.ค.','บูสต์ Reel ที่ดีที่สุด สัปดาห์ละ 1 ถึง 2 ตัว วันละ ฿100 ครั้งละ 3 ถึง 5 วัน เพื่อหาว่าคลิปไหนคนดูจริง','≈ ฿3,000','10,000 ถึง 30,000 วิว (ราว ฿0.10 ถึง 0.30 ต่อวิว) ผู้ติดตามเพิ่ม 100 ถึง 300 คน'],['ก.พ.','แอดเพิ่มผู้ติดตามในภาคเหนือ ใช้คลิปที่ได้ผลดี วันละ ฿150 (ดูหัวข้อแอดเพิ่มผู้ติดตามภาคเหนือ)','≈ ฿4,500','ผู้ติดตามเพิ่ม 900 ถึง 2,200 คน (ราว ฿2 ถึง 5 ต่อคน)'],['มี.ค.','แอดให้คนทักแชท วันละ ฿200 ถึง 300 และยิงซ้ำหาคนที่เคยดูคลิป','≈ ฿7,500','40 ถึง 90 แชท (ราว ฿80 ถึง 180 ต่อแชท) นัดดูที่ดิน 4 ถึง 9 ราย']];
+$('adplan').innerHTML=adplan.map(r=>`<tr>${r.map((c,i)=>`<td${i===2?' class="n"':''}>${esc(c)}</td>`).join('')}</tr>`).join('');
+const fix=[['คนเลื่อนผ่านภายในสามวินาทีแรก','ช่วงเปิดคลิปยังไม่น่าสนใจพอ','เปลี่ยนภาพเปิดและตัวหนังสือบรรทัดแรก ยังไม่ต้องแตะกลุ่มเป้าหมาย'],['ค่าผู้ติดตามเกิน ฿5 ต่อคน','คลิปไม่ทำให้อยากดูตอนต่อ','เปลี่ยนไปใช้คลิปซีรีส์หรือคลิปความรู้แทนคลิปขาย'],['ค่าแชทเกิน ฿180 ต่อแชท','โฆษณายังไม่ชวนให้ทัก','ใส่ราคาเริ่มต้นหรือคำว่าประเมินราคาฟรีไว้ในคลิป'],['แชทเยอะ แต่ไม่ได้งาน','ได้คนที่แค่อยากรู้ราคา','ให้บอทถามคัดกรองเรื่องที่ดิน งบ และอำเภอ และจำกัดพื้นที่ให้แคบลง'],['คนเดียวเห็นโฆษณาเกิน 3 ครั้ง','คนเห็นซ้ำจนเบื่อ','เปลี่ยนคลิปใหม่ หรือขยายพื้นที่'],['ตอบแชทช้ากว่า 15 นาที','ลูกค้าไปทักเจ้าอื่นแล้ว','เปิดบอทตอบทันที และตั้งแจ้งเตือนในมือถือของคนที่รับผิดชอบ']];
+$('adfix').innerHTML=fix.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('');
+
+/* ---------- bots ---------- */
+const bots=[['Messenger ตอบกลับอัตโนมัติ (Meta Business Suite)','ตอบทันที มีปุ่มคำถามที่พบบ่อย ตอบตามคำที่พิมพ์ และข้อความนอกเวลา','฿0','ตอบได้เฉพาะคำที่ตั้งไว้ คำนวณราคาให้ไม่ได้'],['Meta Business AI ใน Messenger','AI ตอบแชทเหมือนคน เรียนรู้จากโพสต์ แอด และข้อมูลเพจ','ทดลองฟรี (เปิดในไทยราว มี.ค. 2569)','ยังไม่ยืนยันราคาหลังทดลอง ใช้ได้เฉพาะ Facebook และยังไม่มีช่องให้อัปโหลดตารางราคาโดยตรง'],['LINE OA แพ็กเกจฟรี','ข้อความทักทาย ตอบตามคำที่พิมพ์ และเมนูปุ่ม','฿0 (ส่งข้อความหาผู้ติดตามได้ 300 ข้อความต่อเดือน)','ข้อความตอบกลับไม่นับโควตา ถ้าต้องส่งหาผู้ติดตามมากขึ้นมีแพ็กเกจ ฿1,280 และ ฿1,780 ต่อเดือน'],['ZWIZ.AI','เชื่อม Facebook, LINE, IG และ TikTok ไว้ที่เดียว มี AI ช่วยตอบ','Premium ราว ฿417 ต่อเดือน Advanced ราว ฿750 ต่อเดือน (จ่ายรายปี)','AI ตอบได้ 1,000 ครั้งต่อปี ซื้อเพิ่ม 5,000 ครั้ง ฿2,000 ยังไม่ยืนยันว่าให้ AI อ่านตารางราคาที่อัปโหลดเองได้'],['Chatcone','เชื่อม Facebook และ LINE สอนบอทเพิ่มได้','ทดลองฟรี 90 วัน แพ็กเกจ Smart1 ฿7,500 ต่อปี (ราว ฿625 ต่อเดือน)','ยังไม่ยืนยันว่าเป็น AI ที่เข้าใจภาษาจริง'],['บอท AI เฉพาะ (จ้างนักพัฒนา)','AI อ่านตารางราคาและคำถามที่พบบ่อย แล้วตอบเองทั้ง Messenger และ LINE','ค่ารันราว ฿50 ถึง 150 ต่อ 1,000 บทสนทนา บวกค่าเซิร์ฟเวอร์ ฿0 ถึง 350 ต่อเดือน','มีค่าพัฒนาครั้งแรก 2 ถึง 5 วันทำงาน และต้องผ่านการตรวจแอปของ Meta']];
+$('bots').innerHTML=bots.map(r=>`<tr>${r.map((c,i)=>`<td${i===0?' style="font-weight:700"':''}>${esc(c)}</td>`).join('')}</tr>`).join('');
+
+/* ---------- budget plans ---------- */
+const plans=[['ประหยัด','ราว ฿3,000 ต่อเดือน',['แอด ฿3,000 ใช้บูสต์อย่างเดียว','บอทฟรีทั้ง Messenger และ LINE','ทีมถ่ายและตัดต่อเอง'],'ผู้ติดตามเพิ่ม 300 ถึง 600 คนต่อเดือน แชท 10 ถึง 20 แชทต่อเดือน'],['แนะนำ','ราว ฿5,000 ถึง 8,000 ต่อเดือน',['แอดตามแผนสามเดือน จาก ฿3,000 ขึ้นไปถึง ฿7,500','ZWIZ Premium ราว ฿417 ต่อเดือน เมื่อแชทเกิน 30','ทีมทำคลิปเอง ลงทุนอุปกรณ์และป้ายครั้งเดียว'],'ผู้ติดตาม 2,500 คนภายในสิ้นมีนาคม และ 30 แชทต่อเดือนในเดือนที่สาม'],['เร่งโต','ราว ฿18,000 ถึง 21,000 ต่อเดือน',['แอด ฿12,000','ZWIZ Advanced ราว ฿750 ต่อเดือน','จ้างตัดต่อ ฿5,000 ถึง 8,000 ต่อเดือน (ราว 10 คลิป)'],'ผู้ติดตามเพิ่ม 1,500 ถึง 3,000 คนต่อเดือน แชท 60 ถึง 120 แชทต่อเดือน']];
+$('plans').innerHTML=plans.map(([n,p,l,r],i)=>`<div class="card" style="${i===1?'border:2px solid var(--goldf)':''}">${i===1?'<span class="pill gold">แนะนำ</span>':''}<h3>${esc(n)}</h3><div style="font:700 24px Kanit,sans-serif;color:var(--blue)">${esc(p)}</div><ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div style="background:var(--okb);color:var(--ok);border-radius:8px;padding:8px 10px;font-weight:600;font-size:15px">${esc(r)}</div></div>`).join('');
+$('plans').insertAdjacentHTML('afterend','<p class="note">ผลที่คาดเป็นช่วงประมาณการ ขึ้นกับคุณภาพคลิปและความเร็วในการตอบแชท ไม่ใช่การรับประกัน</p>');
+const ksss=[['ok','ทำต่อ',['ลงอัลบั้มรูปส่งมอบบ้านทุกหลัง คู่กับคลิป','ถ่ายงานหน้างานแนวตั้ง','บอกความเป็นห้างหุ้นส่วนจดทะเบียนในแคปชันและหน้าเกี่ยวกับ']],['gold','ต้องแก้',['หมวดหมู่ ชื่อเพจ ชื่อผู้ใช้ และลิงก์ goo.gl','แคปชันต้องมีอำเภอ ขนาด จำนวนห้อง งบ และรหัสแบบ','คลิปหน้างานล้วน ให้เพิ่มประโยคเปิดและเรื่องของเจ้าของบ้าน']],['bad','ควรเลิก',['เว้นช่วงไม่โพสต์หลายเดือน','โพสต์ป้ายโฆษณาเดี่ยวๆ','ซื้อผู้ติดตาม']],['','ต้องเริ่ม',['Reels สัปดาห์ละ 3 ตัวตามปฏิทิน ครบ 6 ประเภทคลิป','รหัสแบบบ้านคู่กับบอทตอบราคา','ป้ายหน้าไซต์ LINE OA Google Maps และสมุดจดลูกค้า']]];
+$('ksss').innerHTML=ksss.map(([c,h,l])=>`<div class="card"><span class="pill ${c}">${esc(h)}</span><ul style="margin:0">${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+
+/* ================= v3: parts, steps, boxes ================= */
+const G={1:'วิเคราะห์สถานการณ์',2:'แผนคอนเทนต์',3:'เพิ่มผู้ติดตามและคนรู้จัก',4:'เปลี่ยนคนดูเป็นลูกค้า',5:'งบประมาณและการวัดผล',6:'เฟสถัดไป'};
+const GD={1:'เพจตอนนี้อยู่ตรงไหน คู่แข่งทำอะไร และอะไรที่ได้ผลจริง',2:'ขายอะไร ทำคลิปเรื่องอะไร ถ่ายยังไง และลงวันไหน',3:'ให้คนในพะเยาและภาคเหนือรู้จักและกดติดตาม ทั้งแบบฟรีและใช้งบ',4:'ทำให้คนที่ดูคลิปทักมาคุย และไม่มีลูกค้าตกหล่น',5:'ใช้เงินเท่าไหร่ ได้อะไร และวัดผลยังไง',6:'ขยายไป TikTok เมื่อ Facebook เดินได้แล้ว'};
+const num={};const cnt={};
+topics.forEach(([id,t,g])=>{cnt[g]=(cnt[g]||0)+1;num[id]=g+'.'+cnt[g]});
+let lg='';
+$('side').innerHTML=topics.map(([id,t,g])=>{const h=g!==lg?`<div class="gh"><b>${g}</b><span>PART ${g} · ${esc(G[g])}</span></div>`:'';lg=g;return h+`<a href="#${id}" data-id="${id}"><i>${num[id]}</i>${esc(t)}</a>`}).join('');
+$('tcards').innerHTML=Object.keys(G).map(g=>`<div><h4><b>${g}</b>${esc(G[g])}</h4><p>${esc(GD[g])}</p>${topics.filter(t=>t[2]===g).map(([id,t])=>`<a href="#${id}"><b>${num[id]}</b> ${esc(t)}</a>`).join('')}</div>`).join('');
+secs.forEach(s=>{const k=s.querySelector('.thead .k');if(k)k.textContent=`PART ${s.dataset.g} · ${G[s.dataset.g]} · STEP ${num[s.id]}`;s.querySelectorAll('.nextprev a b').forEach(b=>{const id=b.parentElement.getAttribute('href').slice(1);if(num[id])b.textContent=num[id]+' '+b.textContent})});
+
+/* ---------- do-first roadmap ---------- */
+const ROAD=[
+ ['1','21 ถึง 27 ธ.ค.','ทำก่อนทุกอย่าง','ยืนยันบริการและแบบบ้าน แล้วแก้หน้าเพจ 7 จุด',['services','audit'],'หน้าเพจคือที่ที่คนจากคลิปจะเข้ามาดู ต้องพร้อมก่อนลงคลิปแรก'],
+ ['2','28 ถึง 31 ธ.ค.','ทำก่อน','ตั้งบอทตอบแชทแบบฟรี เปิด LINE OA และปักหมุด Google Maps',['chatbot','extra'],'ไม่เสียเงิน และทำให้แชทแรกที่เข้ามาได้คำตอบทันที'],
+ ['3','28 ถึง 31 ธ.ค.','ทำก่อน','ซื้อไมค์และไม้กันสั่น ถ่ายและตัดคลิปสำรองไว้ 6 ตัว',['clips','cliptopics'],'มีคลิปพร้อมลงล่วงหน้า สัปดาห์แรกไม่ต้องรีบ'],
+ ['4','ม.ค. สัปดาห์ 1','เริ่มลง','ลงคลิปและโพสต์ตามปฏิทิน และชวนคนรู้จักกดติดตามเพจ',['calendar','followers','knowledge'],'ผู้ติดตามกลุ่มแรกช่วยกดถูกใจ ทำให้ Facebook ส่งคลิปไปให้คนอื่นเห็นต่อ'],
+ ['5','ม.ค. สัปดาห์ 2 ถึง 4','ใช้งบครั้งแรก','บูสต์คลิปที่ดีที่สุดของสัปดาห์ และติดป้ายหน้าไซต์',['ads','awareness'],'เริ่มใช้เงินกับคลิปที่พิสูจน์แล้วว่าคนดู ไม่เสี่ยงกับคลิปใหม่'],
+ ['6','ก.พ.','ขยาย','ยิงแอดเพิ่มผู้ติดตามในภาคเหนือ',['northads'],'เพจมีคลิปพอให้คนใหม่ดูแล้ว ผู้ติดตามที่ได้จะอยู่ต่อ'],
+ ['7','มี.ค.','หาลูกค้า','ยิงแอดให้คนทักแชท และใช้บอทคัดกรองลูกค้า',['ads','chatbot'],'มีผู้ติดตามและความน่าเชื่อถือพอแล้ว แอดทักแชทจะถูกลง'],
+ ['8','เม.ย.','เฟสถัดไป','เปิด TikTok ด้วยคลิปที่สะสมไว้',['tiktok'],'ใช้คลิปชุดเดิม ไม่ต้องถ่ายเพิ่ม'],
+];
+const tname=i=>(topics.find(t=>t[0]===i)||['',''])[1];
+const roadHTML=`<div class="sec"><h3>เริ่มจากตรงไหน: 8 STEP ตามลำดับ</h3><p class="lead">แผนนี้อ่านตามลำดับ PART 1 ถึง 6 ได้ แต่เวลาลงมือ ให้ทำตาม STEP ด้านล่าง ทำ STEP ก่อนหน้าให้เสร็จก่อนค่อยไปต่อ และทุกวันจันทร์ดูตัวเลขตามหัวข้อ ${num.results}</p><ol class="steps">${ROAD.map(([n,w,tag,t,ids,why])=>`<li><b>STEP ${n} · ${esc(t)}</b><div class="howto"><span class="pill gold">${esc(w)}</span> <span class="pill">${esc(tag)}</span><br>${esc(why)}<br>ดูวิธีทำ: ${ids.map(i=>`<a href="#${i}">${num[i]} ${esc(tname(i))}</a>`).join(' · ')}</div></li>`).join('')}</ol></div>`;
+{const sec=$('tcards').closest('.sec');(sec||$('tcards')).insertAdjacentHTML('beforebegin',roadHTML)}
+const stepOf={};ROAD.forEach(([n,w,tag,t,ids])=>ids.forEach(i=>{if(!stepOf[i])stepOf[i]=[n,w,tag]}));
+Object.assign(stepOf,{overview:['1','21 ธ.ค.','อ่านก่อน'],examples:['1','21 ธ.ค.','อ่านประกอบ'],library:['1','21 ธ.ค.','อ่านประกอบ'],formulas:['3','28 ธ.ค.','ใช้ตอนถ่ายคลิป'],budget:['1','21 ธ.ค.','ตัดสินใจก่อนเริ่ม'],results:['4','ทุกวันจันทร์','ทำตลอดแผน']});
+
+/* ---------- selling point + to-do boxes ---------- */
+const SELL={
+ overview:['แผน 90 วันที่ใช้ของที่จรูญรัตนมีอยู่แล้ว ไม่ต้องลงทุนก้อนใหญ่',['คู่แข่งในพะเยายังไม่มีใครเด่นในออนไลน์ คลิปที่ดีที่สุดได้ราว 2,000 วิว ใครเริ่มจริงจังก่อนได้เปรียบ','ฟุตเทจหน้างานจริงมีอยู่แล้ว ที่ขาดคือวิธีเล่า','เป้าใน 3 เดือน ผู้ติดตาม 2,500 คน และ 30 แชทต่อเดือน']],
+ audit:['แก้ 7 จุดนี้ใช้เวลาไม่ถึงวัน ไม่เสียเงิน แต่ทุกคลิปที่ลงหลังจากนี้จะได้ผลดีขึ้น',['คนที่กดเข้าเพจจากคลิป ตัดสินใจกดติดตามจากหน้าเพจภายในไม่กี่วินาที','ชื่อ หมวดหมู่ และรีวิว มีผลกับการค้นหาใน Facebook และ Google']],
+ examples:['เห็นคลิปจริง 44 ตัวจาก 6 ภาค ว่าแบบไหนคนดูจริง ไม่ต้องเดา',['กดดูคลิปต้นฉบับได้ทุกตัว','แยกให้เห็นว่าคลิปไหนวิวมาจากคนดูจริง คลิปไหนน่าจะมาจากแอด']],
+ library:['รู้จักคู่แข่งในพะเยาและภาคเหนือ ว่าใครเก่งเรื่องอะไร แล้วเลือกเรื่องที่จรูญรัตนชนะได้',['ทุกเพจมีเคสศึกษา จุดแข็ง ทำไมได้ผล และวิธีนำมาปรับใช้','กรองตามจังหวัดหรือค้นชื่อได้']],
+ formulas:['8 สูตรที่เจอซ้ำในคลิปยอดวิวสูง พร้อมวิธีทำด้วยงานของจรูญรัตนเอง',['ทุกสูตรใช้ฟุตเทจหน้างานที่มีอยู่แล้วได้','ไม่ต้องจ้างทีมถ่ายทำ']],
+ services:['จรูญรัตนรับงานได้กว้างกว่าเพจรับสร้างบ้านทั่วไป ตั้งแต่ถมดิน สร้างบ้าน อาคาร จนถึงงานถนน',['ลูกค้าหนึ่งรายจ้างได้หลายงาน ตั้งแต่ปรับที่ดินจนบ้านเสร็จ','มีบ้านที่ส่งมอบแล้วพร้อมรูปสวย ใช้เป็นผลงานได้ทันที']],
+ cliptopics:['6 ประเภทคลิปที่ครอบคลุมทุกช่วงการตัดสินใจ ตั้งแต่ยังไม่รู้จักจนพร้อมเซ็นสัญญา',['มีสัดส่วนต่อเดือนชัดเจน ไม่ต้องคิดใหม่ทุกสัปดาห์','ทุกประเภทมีประโยคเปิดคลิปให้คัดลอกไปใช้']],
+ knowledge:['ลูกค้าที่ได้ความรู้จากเรา จะนึกถึงเราก่อนเมื่อพร้อมสร้างบ้าน',['คลิปความรู้ได้วิวสูงที่สุดจากที่สำรวจ 2.1 ล้านวิว','คนกดบันทึกและแชร์ เพจโตได้โดยไม่ใช้เงิน']],
+ clips:['ถ่ายด้วยมือถือเครื่องเดียว ตัดต่อในแอปฟรี คนในทีมทำเองได้',['งานหนึ่งงานตัดได้หลายคลิป','ตัดต่อคลิปละไม่เกิน 30 นาที']],
+ calendar:['รู้ล่วงหน้าทั้งเดือนว่าวันไหนลงอะไร แยก Reels กับโพสต์ชัดเจน',['Reels สัปดาห์ละ 3 ตัว โพสต์สัปดาห์ละ 2 ชิ้น','มีมาตรฐานคุณภาพ ภาพไม่แตก ไม่มืด']],
+ followers:['ผู้ติดตามกลุ่มแรกมาจากคนรู้จักและลูกค้าเก่า ซึ่งเชื่อเราอยู่แล้ว',['ไม่เสียค่าใช้จ่าย','คนกลุ่มนี้กดถูกใจและแชร์ ทำให้ Facebook ส่งคลิปไปให้คนอื่นเห็นต่อ']],
+ northads:['ได้ผู้ติดตามที่อยู่ในพื้นที่ที่รับงานจริง ไม่เสียงบไปกับคนที่จ้างไม่ได้',['ราว ฿2 ถึง 5 ต่อผู้ติดตาม','แยกงบตามจังหวัด ดูได้ว่าจังหวัดไหนคุ้ม']],
+ awareness:['ทุกไซต์งานคือป้ายโฆษณาที่คนในหมู่บ้านเห็นทุกวัน',['ลงทุนครั้งเดียวราว ฿4,700 ถึง 8,800','ใช้คู่กับแอดรอบไซต์งาน คนแถวนั้นเห็นทั้งป้ายจริงและในเฟส']],
+ ads:['จ่ายเงินเพื่อให้ได้แชทจากคนที่สนใจจริง และรู้ว่าแต่ละแชทมีต้นทุนเท่าไหร่',['เริ่มจากดันคลิปที่ได้ผลอยู่แล้ว','มีตารางบอกว่าตัวเลขแบบไหนต้องแก้อะไร']],
+ chatbot:['ตอบลูกค้าได้ทันทีตลอด 24 ชั่วโมง เริ่มได้ฟรี',['ลูกค้าที่ได้คำตอบเร็วมีโอกาสคุยต่อมากกว่า','บอทช่วยคัดว่าใครมีที่ดินและงบพร้อม']],
+ extra:['ไม่มีลูกค้าตกหล่น และคนที่ค้นใน Google ก็เจอ',['Google Maps และ LINE OA ใช้ฟรี','สมุดจดลูกค้าทำให้ตามงานต่อได้ครบ']],
+ budget:['มีสามระดับให้เลือก เริ่มได้ตั้งแต่ ฿3,000 ต่อเดือน',['ทุกระดับบอกผลที่คาดไว้','ปรับขึ้นลงได้ตามผลจริงแต่ละเดือน']],
+ results:['รู้ทุกสัปดาห์ว่าแผนเดินถูกทางไหม ไม่ต้องรอสามเดือน',['ดูตัวเลข 15 นาทีทุกวันจันทร์','มีแผนรับมือถ้าเกิดปัญหา']],
+ tiktok:['ใช้คลิปชุดเดิมจาก Facebook เพิ่มช่องทางหาลูกค้ารุ่นใหม่',['เริ่มเมื่อ Facebook พร้อม ไม่แบ่งแรงทีมเร็วเกินไป','ไม่มีค่าใช้จ่ายเริ่มต้น']]
+};
+const TODO={
+ overview:[['อ่าน 8 STEP แล้วกำหนดวันเริ่ม','เลือกระดับงบ ('+num.budget+')','กำหนดคนดูแลเพจหนึ่งคน','ยืนยันบริการและแบบบ้าน ('+num.services+')'],'ภายในสัปดาห์แรก'],
+ audit:[['เปลี่ยนหมวดหมู่และชื่อเพจ','ตั้งชื่อผู้ใช้ของเพจ','เปิดรีวิวและขอรีวิวลูกค้าเก่า 5 ราย','เปลี่ยนลิงก์ goo.gl','เขียนคำแนะนำเพจใหม่','เปลี่ยนภาพปกและปักหมุดโพสต์'],'ใช้เวลาราว 2 ชั่วโมง ทำให้เสร็จก่อนลงคลิปแรก'],
+ examples:[['ดูคลิปตัวอย่างอย่างน้อยภาคละ 2 ตัว','จด 3 คลิปที่อยากทำตาม'],'ใช้เวลาราว 1 ชั่วโมง'],
+ library:[['กดติดตามเพจคู่แข่งในพะเยาทุกเพจ','เลือก 2 เคสศึกษาที่จะนำมาใช้เดือนแรก'],'ทบทวนเดือนละครั้ง'],
+ formulas:[['เลือก 3 สูตรที่จะเริ่มก่อน','จับคู่สูตรกับฟุตเทจที่มีอยู่'],'ทำพร้อม STEP 3'],
+ services:[['ยืนยันรายการบริการและพื้นที่รับงาน','ส่งรูปงานถนนและงานอาคารจริง','กรอกขนาด ห้อง และราคาเริ่มต้นของแต่ละแบบ','ทำอัลบั้มแบบบ้านและอัลบั้มบริการ'],'เจ้าของเป็นคนยืนยันข้อมูล'],
+ cliptopics:[['ถ่ายคลิปแนะนำบริษัทเป็นตัวแรก','เลือกบ้านหนึ่งหลังทำซีรีส์ความคืบหน้า','นัดลูกค้าเก่าหนึ่งรายถ่ายคลิปพูดคุย'],'ก่อนเริ่มลงคลิป'],
+ knowledge:[['เลือก 4 หัวข้อสำหรับเดือนแรก','ทำไฟล์เช็กลิสต์ก่อนสร้างบ้านใน Canva','ตั้งบอทให้ส่งไฟล์เมื่อมีคนพิมพ์ "เช็กลิสต์"'],'ลงสัปดาห์ละ 1 ตัว'],
+ clips:[['ซื้อไมค์หนีบและไม้กันสั่น','ติดตั้ง CapCut','ถ่ายตามรายการช็อตทุกครั้งที่ไปไซต์'],'ทำใน STEP 3'],
+ calendar:[['ตั้งค่าอัปโหลด HD ในมือถือทุกเครื่อง','ลงตารางในปฏิทินทีม','ตั้งเวลาโพสต์ล่วงหน้าใน Meta Business Suite'],'ทำทุกวันศุกร์สำหรับสัปดาห์ถัดไป'],
+ followers:[['เชิญเพื่อนกดถูกใจเพจ','ส่งลิงก์เพจให้ลูกค้าเก่าทุกราย','ตอบทุกคอมเมนต์ภายในวันเดียว'],'เริ่มพร้อมคลิปแรก'],
+ northads:[['ตั้งแอดชุด A พะเยาก่อน','รอ 3 ถึง 4 วันโดยไม่แก้','ดูว่าผู้ติดตามมาจากเมืองไหน'],'เริ่มเดือนกุมภาพันธ์'],
+ awareness:[['สั่งป้ายหน้าไซต์','ติดสติกเกอร์รถ','เปิดโปรแกรมแนะนำเพื่อน'],'เริ่มเดือนมกราคม'],
+ ads:[['ผูกบัตรใน Ads Manager','บูสต์ Reel ที่ดีที่สุดของสัปดาห์','ดูค่าต่อแชททุกวันจันทร์'],'บูสต์เริ่ม ม.ค. แอดทักแชทเริ่ม มี.ค.'],
+ chatbot:[['ตั้งข้อความทักทายและคำถามที่พบบ่อย','สมัคร LINE OA ฟรี','ใส่รหัสแบบบ้านในคำตอบอัตโนมัติ'],'ทำใน STEP 2'],
+ extra:[['ปักหมุดใน Google Maps','เริ่มสมุดจดลูกค้าใน Google Sheets'],'ทำใน STEP 2'],
+ budget:[['เลือกระดับงบ','แยกบัตรสำหรับจ่ายค่าแอด'],'ตัดสินใจก่อนเริ่ม'],
+ results:[['ตั้งเวลาดูตัวเลขทุกวันจันทร์','ส่งสรุปหนึ่งหน้าทุกสิ้นเดือน'],'ทำตลอดแผน'],
+ tiktok:[['สะสม Reels ให้ครบ 30 ตัว','จองชื่อบัญชี TikTok ไว้ก่อน'],'เริ่มเดือนเมษายน']
+};
+secs.forEach(s=>{const b=s.querySelector('.body');const id=s.id;if(!b||!SELL[id])return;const [h,pts]=SELL[id];const [td,dl]=TODO[id]||[[],''];const st=stepOf[id];
+ b.insertAdjacentHTML('afterbegin',`<div class="boxes"><div class="sell"><h4>จุดขายของหัวข้อนี้</h4><p>${esc(h)}</p><ul>${pts.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div class="todo"><h4>สิ่งที่ต้องทำ${st?` · STEP ${st[0]}`:''}</h4><ul>${td.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="dl">${st?`<span class="pill gold">${esc(st[1])}</span> <span class="pill">${esc(st[2])}</span> `:''}${esc(dl)}</div></div></div>`)});
+
+/* ---------- audit crops ---------- */
+const CR={name:[295,78,590,72],cat:[300,190,300,24],rev:[135,472,420,32],link:[135,680,420,65],intro:[300,170,260,22],post:[585,380,295,325]};
+document.querySelectorAll('li[data-crop]').forEach(li=>{const c=CR[li.dataset.crop];if(!c)return;const [x,y,w,h]=c;const b=li.querySelector('b');const d=`<div class="crop" role="img" aria-label="ภาพส่วนนี้บนหน้าเพจตอนนี้" style="width:min(100%,${w}px);aspect-ratio:${w}/${h};background-image:url(img/jrt_page.jpg);background-size:${(1316/w*100).toFixed(2)}% auto;background-position:${(x/(1316-w)*100).toFixed(2)}% ${(y/(917-h)*100).toFixed(2)}%"></div><small>ตอนนี้บนหน้าเพจ</small>`;(b||li).insertAdjacentHTML(b?'afterend':'afterbegin',d)});
+
+/* ---------- gantt + risks ---------- */
+const M=['ธ.ค.','ม.ค.','ก.พ.','มี.ค.','เม.ย.'];
+const GT=[['จัดหน้าเพจ',{0:['on','แก้ 7 จุด']}],['บริการและแบบบ้าน',{0:['on','ยืนยันข้อมูล'],1:['on','ทำอัลบั้ม']}],['ลงคลิปและโพสต์',{1:['on','Reels 3 โพสต์ 2'],2:['on','ต่อเนื่อง'],3:['on','ต่อเนื่อง'],4:['on','ต่อเนื่อง']}],['คลิปความรู้',{1:['on','สัปดาห์ละ 1'],2:['on','สัปดาห์ละ 1'],3:['on','สัปดาห์ละ 1'],4:['on','สัปดาห์ละ 1']}],['บูสต์คลิป',{1:['gd','฿3,000']}],['แอดผู้ติดตาม',{2:['gd','฿4,500']}],['แอดทักแชท',{3:['gd','฿7,500'],4:['gd','ปรับตามผล']}],['บอทตอบแชท',{0:['on','ตั้งบอทฟรี'],1:['on','ใช้งาน'],2:['on','ใช้งาน'],3:['on','เพิ่ม AI ถ้าแชทเยอะ'],4:['on','ใช้งาน']}],['ป้ายและออฟไลน์',{1:['on','ป้าย สติกเกอร์'],2:['on','ทุกไซต์ใหม่'],3:['on','วันเปิดไซต์'],4:['on','ทุกไซต์ใหม่']}],['TikTok',{4:['tt','เปิดบัญชี']}]];
+$('gantt').innerHTML='<div></div>'+M.map(m=>`<div class="h">${m}</div>`).join('')+GT.map(([n,c])=>`<div class="r">${esc(n)}</div>`+M.map((_,i)=>c[i]?`<div class="b ${c[i][0]}">${esc(c[i][1])}</div>`:'<div class="b"></div>').join('')).join('');
+const RK=[['คลิปไม่มีวิวติดกันสองสัปดาห์','ทีมหมดกำลังใจ เพจไม่โต','เปลี่ยนประโยคเปิดและภาพแรก ลองสูตรอื่นจากหัวข้อ '+num.formulas+' และบูสต์คลิปที่ดีที่สุด ฿300'],['ไม่มีเวลาทำคลิป','ลงไม่สม่ำเสมอ Facebook ส่งคลิปให้คนเห็นน้อยลง','ถ่ายสะสมวันละ 5 ช็อตทุกครั้งที่ไปไซต์ ตัดต่อรวดเดียวสัปดาห์ละครั้ง หรือจ้างตัดต่อตามงบแบบเร่งโต'],['ลูกค้าไม่ยอมให้ถ่าย','ไม่มีคลิปส่งมอบและคลิปพูดคุย','ใส่ข้อขอความยินยอมไว้ในสัญญา หรือถ่ายเฉพาะตัวบ้านโดยไม่เห็นหน้าและไม่บอกบ้านเลขที่'],['แชทเยอะแต่ไม่ได้งาน','เสียเวลาตอบ งบแอดไม่คุ้ม','ให้บอทถามเรื่องที่ดิน งบ และอำเภอก่อน และบอกราคาเริ่มต้นไว้ในคลิป'],['มีคอมเมนต์ด้านลบ','คนอื่นเห็นแล้วไม่มั่นใจ','ตอบภายในวันเดียวอย่างสุภาพ ชวนคุยต่อในแชท ไม่ลบคอมเมนต์ที่เป็นข้อเท็จจริง'],['บัญชีโฆษณาถูกจำกัด','ยิงแอดไม่ได้ช่วงหนึ่ง','ไม่ใช้คำเกินจริงหรือรับประกันผล ยืนยันตัวตนบัญชีล่วงหน้า และมีผู้ดูแลเพจสำรองสองคน']];
+$('risks').innerHTML=RK.map(r=>`<tr>${r.map((c,i)=>`<td${i===0?' style="font-weight:700"':''}>${esc(c)}</td>`).join('')}</tr>`).join('');
+
+/* ---------- services + house styles ---------- */
+let gid=0;
+const sky=(a,b)=>{gid++;return `<defs><linearGradient id="sk${gid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="100%" height="100%" fill="url(#sk${gid})"/>`};
+const SV={
+ renovate:`<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${sky('#5b8fd6','#cfe1f7')}<rect y="160" width="320" height="40" fill="#8a7b62"/><polygon points="40,95 120,55 200,95" fill="#3b3f4a"/><rect x="55" y="95" width="130" height="65" fill="#f3ede2"/><rect x="75" y="112" width="26" height="26" fill="#6b8fb8"/><rect x="130" y="118" width="30" height="42" fill="#8b5e3c"/><rect x="185" y="110" width="90" height="50" fill="#d9d2c4" stroke="#f2bd4a" stroke-width="3" stroke-dasharray="6 4"/><g stroke="#c98a1a" stroke-width="3"><line x1="190" y1="70" x2="190" y2="160"/><line x1="270" y1="70" x2="270" y2="160"/><line x1="190" y1="90" x2="270" y2="90"/><line x1="190" y1="125" x2="270" y2="125"/><line x1="190" y1="90" x2="270" y2="125"/></g></svg>`,
+ building:`<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${sky('#2c5fb0','#a9c7ee')}<rect y="170" width="320" height="30" fill="#6f6f6f"/><rect x="40" y="50" width="150" height="120" fill="#e9e6df"/><rect x="190" y="80" width="100" height="90" fill="#cfd6df"/>${[0,1,2].map(r=>[0,1,2,3].map(c=>`<rect x="${52+c*34}" y="${62+r*32}" width="24" height="20" fill="#4a6d96"/>`).join('')).join('')}<rect x="200" y="95" width="80" height="45" fill="#7c8a99"/><rect x="200" y="145" width="80" height="25" fill="#9aa5b1"/><rect x="40" y="44" width="150" height="8" fill="#0b2f80"/></svg>`,
+ road:`<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${sky('#3f7cc9','#d7e6f6')}<polygon points="0,110 320,110 320,200 0,200" fill="#6e9b4f"/><polygon points="140,110 180,110 300,200 20,200" fill="#b9b6ae"/><g fill="#f2bd4a"><polygon points="158,118 162,118 164,132 156,132"/><polygon points="155,142 165,142 168,165 152,165"/><polygon points="151,175 169,175 172,200 148,200"/></g><g stroke="#8f8b82" stroke-width="2"><line x1="140" y1="110" x2="20" y2="200"/><line x1="180" y1="110" x2="300" y2="200"/></g><path d="M0 110 Q80 92 160 104 T320 100 L320 110 L0 110Z" fill="#4f7d3a"/></svg>`
+};
+const SVC=[['HOUSE','รับสร้างบ้าน','บ้านเดี่ยว คสล. ชั้นเดียวและสองชั้น ตามแบบของลูกค้าหรือแบบของบริษัท ดูแลตั้งแต่ตีผังจนส่งมอบ','img/jr_house_wide.jpg','ภาพจริงจากเพจจรูญรัตน'],['RENOVATE','ต่อเติมและรีโนเวท','ต่อเติมห้อง ครัว โรงจอดรถ ยกพื้น เปลี่ยนหลังคา และปรับปรุงบ้านเก่าให้แข็งแรงขึ้น','renovate','ภาพประกอบ'],['BUILDING','อาคารพาณิชย์ สำนักงาน โกดัง','งานอาคาร คสล. และโครงเหล็ก สำหรับร้านค้า สำนักงาน และโกดังเก็บของ','building','ภาพประกอบ'],['STRUCTURE','งานโครงสร้าง คสล.','ฐานราก กำแพงกันดิน และงานคอนกรีตขนาดใหญ่ รวมถึงงานริมลำน้ำ','img/jr_site_river2.jpg','ภาพจริงจากเพจจรูญรัตน'],['ROAD','งานถนนและลานคอนกรีต','ถนนคอนกรีตในหมู่บ้านและในโครงการ ลานจอดรถ และทางเข้าบ้าน','road','ภาพประกอบ รอรูปงานจริง'],['SITE WORK','ถมดิน ปรับพื้นที่ ขุด บดอัด','ถมดินพร้อมบดอัด ขุดสระ ขุดลอก เคลียร์พื้นที่ มีรถขุดหลายขนาด','img/jr_excavator.jpg','ภาพจากโพสต์บริการรถขุดบนเพจ']];
+$('svc').innerHTML=SVC.map(([t,h,d,im,src])=>`<div class="sv">${im.startsWith('img/')?`<img src="${im}" alt="${esc(h)}" loading="lazy">`:SV[im]}<div class="t"><span class="tag">${t}</span><h3>${esc(h)}</h3><p>${esc(d)}</p><small>${esc(src)}</small></div></div>`).join('');
+const hs=(a,b,body)=>`<svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${sky(a,b)}<rect y="290" width="300" height="110" fill="#5d7f45"/><rect y="285" width="300" height="10" fill="#7a9a5c"/>${body}</svg>`;
+const HS={
+ modern:hs('#9fc3ea','#eaf2fb',`<rect x="40" y="170" width="150" height="120" fill="#efefef"/><rect x="150" y="120" width="110" height="170" fill="#d9d9d9"/><rect x="35" y="162" width="160" height="10" fill="#333"/><rect x="145" y="112" width="120" height="10" fill="#333"/><rect x="60" y="195" width="70" height="60" fill="#5f7f9e"/><rect x="170" y="140" width="70" height="60" fill="#5f7f9e"/><rect x="170" y="220" width="34" height="70" fill="#7b5236"/>`),
+ muji:hs('#f2d6a8','#f9efe0',`<polygon points="30,180 150,110 270,180" fill="#4a4640"/><rect x="50" y="180" width="200" height="110" fill="#f6f1e7"/><rect x="50" y="180" width="200" height="22" fill="#b8875a"/><rect x="70" y="215" width="60" height="50" fill="#6b8aa6"/><rect x="160" y="215" width="36" height="75" fill="#9c6b44"/><rect x="210" y="215" width="26" height="40" fill="#6b8aa6"/>`),
+ nordic:hs('#b9cbe0','#eef3f8',`<polygon points="70,190 150,70 230,190" fill="#3d3f44"/><rect x="80" y="190" width="140" height="100" fill="#fbfbfb"/><rect x="132" y="130" width="36" height="40" fill="#6c8db3"/><rect x="95" y="210" width="40" height="45" fill="#6c8db3"/><rect x="165" y="215" width="34" height="75" fill="#5a5a5a"/>`),
+ contemporary:hs('#f0b27a','#fbe3c6',`<polygon points="25,190 75,140 225,140 275,190" fill="#7d4a35"/><rect x="45" y="190" width="210" height="100" fill="#f1e8dc"/><rect x="60" y="210" width="55" height="50" fill="#5f84ac"/><rect x="130" y="210" width="40" height="80" fill="#8a5a3a"/><rect x="185" y="210" width="55" height="50" fill="#5f84ac"/>`),
+ thai:hs('#8fc0d8','#e4f1f6',`<polygon points="40,160 150,80 260,160" fill="#8b3a1e"/><polygon points="20,175 60,150 240,150 280,175" fill="#a2482a"/><rect x="60" y="160" width="180" height="70" fill="#b98b5c"/><g fill="#6e4a2c"><rect x="70" y="230" width="10" height="60"/><rect x="145" y="230" width="10" height="60"/><rect x="220" y="230" width="10" height="60"/></g><rect x="60" y="226" width="180" height="8" fill="#6e4a2c"/><rect x="85" y="178" width="40" height="35" fill="#e8d6b8"/><rect x="175" y="178" width="40" height="35" fill="#e8d6b8"/>`)
+};
+const ST=[['JR-101','บ้านชั้นเดียวโทนไม้','ผลงานจริง 3 ห้องนอน 2 ห้องน้ำ ห้องแต่งตัว ระเบียงหน้าบ้าน งบเริ่มต้น 1.4 ถึง 1.8 ล้านบาท ไม่รวมบิวท์อิน','img/jr_house_front.jpg',1],['JR-102','โมเดิร์น','หลังคาแบน เส้นตรง กระจกบานใหญ่ · ขนาด ___ ตร.ม. · ___ ห้องนอน · เริ่ม ___ บาท','modern',0],['JR-103','มินิมอล มูจิ','หลังคาจั่วต่ำ ผนังขาวครีมคู่ไม้ · ขนาด ___ ตร.ม. · ___ ห้องนอน · เริ่ม ___ บาท','muji',0],['JR-104','นอร์ดิก','หลังคาจั่วสูงชัน ทรงโปร่ง สีขาวเทา · ขนาด ___ ตร.ม. · ___ ห้องนอน · เริ่ม ___ บาท','nordic',0],['JR-105','คอนเทมโพรารี','หลังคาปั้นหยา ชายคากันฝน ผนังเรียบ · ขนาด ___ ตร.ม. · ___ ห้องนอน · เริ่ม ___ บาท','contemporary',0],['JR-106','ไทยประยุกต์ ใต้ถุนสูง','ใต้ถุนโล่งรับลม หลังคาทรงสูง เหมาะกับอากาศภาคเหนือ · ขนาด ___ ตร.ม. · เริ่ม ___ บาท','thai',0]];
+$('styles').innerHTML=ST.map(([c,h,d,im,real])=>`<div class="st">${im.startsWith('img/')?`<img src="${im}" alt="${esc(h)}" loading="lazy">`:HS[im]}<span class="bd${real?'':' il'}">${real?'ผลงานจริง':'ภาพประกอบสไตล์'}</span><span class="cd">${c}</span><div class="t"><b>${esc(h)}</b><p>${esc(d)}</p></div></div>`).join('');
+$('styles').insertAdjacentHTML('afterend','<p class="note" style="margin-top:10px">หมายเหตุ: ช่อง ___ ให้เจ้าของกรอกขนาด จำนวนห้อง และราคาเริ่มต้นจริง แบบที่ไม่รับทำให้ลบออก ภาพประกอบสไตล์ให้เปลี่ยนเป็นรูปผลงานจริงเมื่อมี</p>');
+
+/* ---------- knowledge ---------- */
+const KN=[['ก่อนเริ่ม','เตรียมเงินและที่ดิน',[['สร้างบ้านหนึ่งหลังต้องเตรียมเงินเท่าไหร่','ค่าก่อสร้างต่อตารางเมตร ค่าถมดิน ค่าขอไฟและน้ำ และเฟอร์นิเจอร์ที่คนมักลืม'],['กู้สร้างบ้านต่างจากกู้ซื้อบ้านยังไง','ธนาคารจ่ายเป็นงวดตามงาน ต้องมีเงินสำรองก่อนงวดแรก และเอกสารที่ต้องเตรียม'],['ที่ดินแบบไหนต้องระวังก่อนซื้อ','ที่ลุ่มน้ำท่วม ทางเข้าออก ไฟฟ้าและประปาถึงไหม ประเภทเอกสารสิทธิ์'],['ถมดินสูงแค่ไหนถึงพอ','ดูระดับถนนและระดับน้ำปีที่ท่วมสูงสุด และทำไมต้องรอดินยุบตัว']]],
+ ['วางแผน','เลือกแบบและผู้รับเหมา',[['บ้านชั้นเดียวหรือสองชั้น แบบไหนคุ้มกว่า','เทียบค่าก่อสร้าง พื้นที่ใช้สอย และการใช้ชีวิตของคนในบ้าน'],['ขออนุญาตก่อสร้างที่ไหน ใช้เวลานานแค่ไหน','ยื่นที่เทศบาลหรือ อบต. และแบบที่ต้องมีวิศวกรรับรอง'],['อ่านใบเสนอราคาให้เป็น','BOQ คืออะไร เทียบราคาสองเจ้าต้องดูอะไร และรายการที่มักไม่รวม'],['สัญญาก่อสร้างต้องมีข้ออะไรบ้าง','งวดงาน ระยะเวลา ค่าปรับ และการรับประกันงาน']]],
+ ['ระหว่างสร้าง','ตรวจงานให้เป็น',[['เสาเข็มหรือฐานแผ่ ดินแบบไหนใช้อะไร','ทดสอบดินคืออะไร และทำไมบางพื้นที่ต้องใช้เสาเข็ม'],['ตรวจงานแต่ละงวดต้องดูอะไร','เหล็ก ปูน ระยะ และสิ่งที่ควรถ่ายเก็บไว้ก่อนจ่ายเงิน'],['ทำไมต้องรอให้ปูนแข็งก่อนถอดค้ำยัน','ถอดเร็วเกินไปเสี่ยงอะไร'],['หน้าฝนสร้างบ้านได้ไหม','งานไหนทำได้ งานไหนควรเลื่อน']]],
+ ['ก่อนรับบ้าน','ตรวจรับและอยู่ให้สบาย',[['ตรวจรับบ้านก่อนส่งมอบ เช็กอะไรบ้าง','น้ำรั่ว ประตูหน้าต่าง ระบบไฟ และความลาดของพื้นห้องน้ำ'],['รอยร้าวแบบไหนอันตราย แบบไหนไม่ต้องกังวล','ร้าวที่ผิวปูนฉาบกับร้าวที่โครงสร้างต่างกันยังไง'],['วางทิศบ้านยังไงให้ไม่ร้อน','แดดบ่ายทิศตะวันตก ชายคา และช่องลม สำหรับอากาศภาคเหนือ']]]];
+let kc=0;$('kn').innerHTML=KN.map(([h,sub,l])=>{const st=kc+1;return `<div><h4>${esc(h)}</h4><div class="sub">${esc(sub)}</div><ol start="${st}">${l.map(([q,a])=>(kc++,`<li><b>${esc(q)}</b><span>${esc(a)}</span></li>`)).join('')}</ol></div>`}).join('');
+$('knex').innerHTML=['3147849635370591','1820065872548280','1265437429140064','1217526147885286','3703655469939639'].map(id=>{const x=byId(id);return x?clipCard(x):''}).join('');
+
+/* ---------- library ---------- */
+const PV={phayao:'พะเยา',cr:'เชียงราย',cm:'เชียงใหม่',lp:'ลำปาง',pr:'แพร่',nan:'น่าน',lpn:'ลำพูน',north:'ภาคเหนือหลายจังหวัด',other:'ภาคอื่น'};
+const PK={niyom:'phayao',siriwat:'phayao',chantra:'phayao',rattana:'phayao',maipa:'cr',gphome:'cr',home888:'cm',ngc:'cm',meesab:'north',thanat:'north'};
+const CASE={
+ niyom:['บอกงบก่อสร้างตรงๆ ในคลิปส่งมอบ เช่น "งบ 1.3 ล้าน"','ผู้ติดตามไม่ถึง 600 คน พอๆ กับจรูญรัตน แต่คลิปได้ 2,000 วิว สามเท่าของผู้ติดตาม ตัวเลขงบทำให้คนที่กำลังหาข้อมูลหยุดดู','ใส่งบประมาณบนคลิปส่งมอบทุกตัว และทำคลิป "บ้านแบบนี้ที่พะเยาใช้งบเท่าไหร่"'],
+ siriwat:['ผู้ติดตามมากที่สุดในพะเยา ทำคลิปเป็นซีรีส์ EP และบอกหมู่บ้านกับอำเภอทุกครั้ง','ข้อสังเกต คลิปได้ราว 470 ถึง 650 วิว น้อยเมื่อเทียบกับผู้ติดตามหนึ่งหมื่นคน แปลว่าผู้ติดตามส่วนใหญ่ไม่ได้ดูคลิป และคลิปยังไม่มีประโยคเปิดที่ดึงคน','บอกพิกัดและทำซีรีส์เหมือนกัน แต่เปิดคลิปด้วยคำถามหรือตัวเลข ซึ่งเป็นจุดที่สิริวัฒน์ยังไม่ทำ จรูญรัตนแซงได้ตรงนี้'],
+ chantra:['คลิปช่างตรวจงานมุงหลังคาสั้นๆ','คนกดถูกใจ 3.7% ของคนดู สูงที่สุดในพะเยา คนดูเห็นว่ามีคนตรวจงานจริง ไม่ใช่สร้างแล้วจบ','ทำคลิปหัวหน้างานตรวจงานแต่ละขั้น 15 ถึง 30 วินาที สัปดาห์ละครั้ง'],
+ rattana:['ลงผลงานพร้อมชื่อตำบลและอำเภอ','คนในอำเภอเดียวกันเห็นชื่อพื้นที่ตัวเองแล้วรู้สึกใกล้ แต่ยังลงไม่สม่ำเสมอและไม่มีเรื่องเล่า','ใส่ชื่อตำบลและอำเภอในตัวหนังสือบนคลิปและในแคปชันทุกตัว'],
+ maipa:['คลิปความรู้ที่ตอบคำถามเดียวจบในคลิป และคลิปโชว์วัสดุที่ใช้จริง','คลิป "ทำไมทางเดินปูนไม่เทติดกับตัวบ้าน" ได้ 2.1 ล้านวิว เป็นเรื่องที่ทุกคนเคยเห็นแต่ไม่รู้คำตอบ คนจึงดูจนจบ บันทึก และแชร์ต่อ','ทำคลิปความรู้สัปดาห์ละหนึ่งตัวตามหัวข้อ '+num.knowledge+' เลือกคำถามที่คนพะเยาเจอจริง'],
+ meesab:['ภาพจริงจากหน้างาน พูดน้อย และคลิปส่งมอบที่บอกชื่อครอบครัวลูกค้า','คลิปช่างปีนขึ้นไปตรวจหลังคาได้ 1.4 ล้านวิว แคปชันมีไม่กี่คำ แต่ภาพทำให้อยากรู้ว่าข้างบนเจออะไร','ถ่ายมุมมองช่างตอนตรวจงานจริง เช่น ปีนขึ้นหลังคา มุดใต้พื้น ให้คนดูรู้สึกว่าได้ไปตรวจด้วย'],
+ home888:['ตั้งชื่อสไตล์บ้านชัดเจน เช่น มูจิมินิมอล สไตล์ญี่ปุ่น และทำซีรีส์พาชมบ้านต่อเนื่องถึง EP.20','บ้านสไตล์ชัดมีคนแชร์ 1,200 ครั้ง เพราะคนส่งให้คู่ชีวิตหรือครอบครัวดูว่าอยากได้แบบนี้','ตั้งชื่อสไตล์และรหัสให้แบบบ้านทุกแบบ (หัวข้อ '+num.services+') และทำคลิปเดินชมทุกหลังที่ส่งมอบ'],
+ thanat:['ให้เจ้าของบ้านพูดเอง และกล้าลงคลิปตรวจงานที่เจอปัญหาแล้วแก้ให้ดู','คลิปรีวิวลูกค้าได้คนกดถูกใจ 7.6% ของคนดู สูงที่สุดในทุกคลิปที่สำรวจ คนเชื่อเจ้าของบ้านมากกว่าบริษัท','นัดลูกค้าเก่าถ่ายคลิปพูดคุยเดือนละ 2 ราย'],
+ ngc:['กลับไปหาเจ้าของบ้านหลังเข้าอยู่แล้วหนึ่งปี','ผู้ติดตามไม่ถึงสามพันคน แต่คลิปนี้ได้ 4 หมื่นวิว คำถาม "ถ้าย้อนกลับไปได้ จะยังเลือกเราไหม" ทำให้อยากฟังคำตอบ','ทำคลิปแบบเดียวกันกับลูกค้าเก่าของจรูญรัตน ใช้คำถามเดียวกันได้เลย'],
+ gphome:['ผู้ติดตามมากที่สุดในเชียงราย ใส่รหัสแบบ ตำบล อำเภอ และคำว่า "งบไม่บาน" ในทุกคลิปส่งมอบ','รหัสแบบทำให้ลูกค้าทักมาถามได้ทันที คำว่าตรงปกและงบไม่บานตอบความกลัวของคนจะสร้างบ้าน','ใส่รหัสแบบ JR-xxx ในคลิป และตั้งบอทให้ตอบตามรหัส'],
+ ja:['เจ้าของบริษัทไปส่งมอบบ้านด้วยตัวเอง','ได้ 3.4 ล้านวิว คนกดถูกใจราว 5% เป็นวิวจากคนดูจริง ความดีใจของเจ้าของบ้านคือสิ่งที่คนอยากดู','เจ้าของจรูญรัตนไปส่งมอบบ้านเองและถ่ายไว้ทุกหลัง'],
+ aab:['คลิปความรู้ที่คนทั่วไปสงสัย เช่น จัดผังห้องนอน บ้านแต่ละประเภทต่างกันยังไง','ไม่ต้องมีหน้างาน ใช้ภาพประกอบอธิบายก็ได้วิวหลักแสน','ทำคลิปความรู้ในวันที่ไม่มีงานหน้าไซต์ให้ถ่าย'],
+ webuild:['คลิปที่พูดถึงความกลัวของคนจะสร้างบ้าน','คนแชร์เพื่อเตือนกัน แต่แคปชันเดียวกันที่ลงซ้ำได้แค่หลักร้อยวิว ยอดวิวสูงจึงน่าจะมาจากแอด','ใช้หัวข้อนี้เป็นคลิปยิงแอด ไม่ใช่คลิปที่หวังวิวฟรี'],
+ b2b:['ให้ลูกค้าพูดเหตุผลที่เลือกบริษัท','เหตุผลจากปากลูกค้าน่าเชื่อกว่าบริษัทพูดเอง','ถามลูกค้าทุกรายตอนเซ็นสัญญาว่าทำไมเลือกจรูญรัตน แล้วขออนุญาตถ่ายไว้'],
+ arthomene:['พาลูกค้าไปดูบ้านจริงที่สร้างเสร็จ และถ่ายการสำรวจหน้างานก่อนสร้าง','ยอดวิวสูงแต่คนกดถูกใจน้อย น่าจะใช้แอด แต่ไอเดียพาลูกค้าดูบ้านจริงยังใช้ได้ดี','ชวนลูกค้าใหม่ไปดูบ้านที่สร้างเสร็จ ถ่ายบรรยากาศและคำถามของลูกค้า'],
+ asa:['วางภาพแบบสามมิติเทียบกับงานจริงที่กำลังสร้าง','คนเห็นว่าบ้านจริงตรงกับแบบ ตอบความกลัวเรื่องไม่ตรงปก','ถ้ามีภาพแบบสามมิติ ทำคลิปเทียบแบบกับของจริงทุกงวด'],
+ pd:['อัปเดตความคืบหน้างานก่อสร้างทีละขั้น','ลูกค้าและคนที่กำลังจะสร้างติดตามดูเป็นซีรีส์','ทำซีรีส์ความคืบหน้าบอกเปอร์เซ็นต์ (หัวข้อ '+num.cliptopics+')'],
+ pn:['คลิปส่งมอบบ้านที่ขอบคุณลูกค้าด้วยชื่อ','เพจมี 2.4 พันคน แต่คลิปได้ 2.1 หมื่นวิว เกือบเก้าเท่าของผู้ติดตาม','ทำคลิปส่งมอบทุกหลัง แม้เพจยังเล็ก'],
+ sahachok:['เล่าเรื่องอาชีพของเจ้าของบ้าน เช่น ชาวสวนทุเรียน','คนในพื้นที่เห็นตัวเองในเรื่อง และรู้สึกว่าบริษัทเข้าใจคนท้องถิ่น','เล่าเรื่องลูกค้าพะเยา เช่น ลูกหลานกลับจากกรุงเทพมาสร้างบ้านให้พ่อแม่'],
+ seacon:['คลิปเจาะทำเล "มีที่ดินว่างใน…"','พูดกับคนที่มีที่ดินในพื้นที่นั้นตรงๆ','ทำคลิป "มีที่ดินว่างในอำเภอ… อย่าปล่อยไว้" ทีละอำเภอของพะเยา'],
+ nathum:['รีวิวบ้านจากลูกค้าที่สไตล์ชัด (นอร์ดิก)','คลิปทั่วไปของเพจได้ราว 168 วิว แต่คลิปนี้ได้ 3.2 หมื่น สไตล์ที่สวยชัดทำให้คนหยุดดู','ถ่ายบ้านที่ส่งมอบตอนแสงสวย เน้นจุดเด่นของสไตล์'],
+ arthomee:['ซีรีส์บ้านลูกค้าทีละตอน คลิปปัญหาหน้างาน และคลิปเดินชมทุกห้อง','งานเทคานธรรมดากลายเป็นตอนหนึ่งของเรื่อง คนติดตามเพื่อรอดูตอนต่อ','งานเทคานแบบเดียวกับคลิปของจรูญรัตน ใส่ชื่อบ้านและ EP แล้วเล่าว่าวันนี้ทำอะไร'],
+ pet:['คลิปชวนปรึกษา และอัปเดตงานที่บอกว่าทำไมขั้นนั้นสำคัญ','งานก่ออิฐธรรมดากลายเป็นความรู้เมื่ออธิบายเหตุผล','ทุกคลิปหน้างานเพิ่มประโยคเดียวว่าขั้นนี้สำคัญยังไง'],
+ great:['พาลูกค้าเยี่ยมชมไซต์จริง','ลูกค้าใหม่เห็นงานจริงก่อนตัดสินใจ','จัดวันเปิดไซต์ให้ลูกค้าที่กำลังตัดสินใจ (หัวข้อ '+num.awareness+')'],
+ pim:['ถ่ายพิธีลงเสาเอก','เป็นวันสำคัญของเจ้าของบ้าน ครอบครัวแชร์ต่อ','ถ่ายพิธีเสาเอกทุกหลัง แล้วส่งให้เจ้าของบ้านแชร์']
+};
+const LIB=Object.entries(P).map(([k,[n,f,u]])=>({prov:PK[k]||'other',name:n,url:u,followersText:f,top:X.filter(x=>x[1]===k).sort((a,b)=>b[4]-a[4]).slice(0,3).map(x=>({id:x[3],views:x[4],file:x[2]})),c:CASE[k]}));
+try{JSON.parse(document.getElementById('libextra').textContent).forEach(e=>LIB.push(e))}catch(_){}
+const fmtF=e=>e.followersText||(e.followers!=null?fmt(e.followers):'ไม่แสดง');
+const libCard=e=>`<div class="lc" data-p="${e.prov}" data-s="${esc((e.name+' '+(e.district||'')+' '+(PV[e.prov]||'')).toLowerCase())}"><div class="lh"><div><b>${esc(e.name)}</b><span>${esc(PV[e.prov]||'')}${e.district?' · '+esc(e.district):''}</span></div><a href="${esc(e.url)}" target="_blank" rel="noopener">เปิดเพจ</a></div><div class="nums"><span>ผู้ติดตาม <b>${esc(fmtF(e))}</b></span>${e.medianViews?`<span>วิวต่อคลิปโดยทั่วไป <b>${fmt(e.medianViews)}</b></span>`:''}${e.top&&e.top[0]?`<span>คลิปวิวสูงสุด <b>${fmt(e.top[0].views)}</b></span>`:''}</div>${e.top&&e.top.length?`<div class="lth">${e.top.map(t=>`<a href="${reel(t.id)}" target="_blank" rel="noopener"><img src="img/${esc(t.file)}.jpg" alt="ภาพปกคลิปของ ${esc(e.name)}" loading="lazy" width="270" height="480"><span>▶ ${fmt(t.views)}</span></a>`).join('')}</div>`:''}${e.c?`<div class="case"><p><b>จุดแข็ง</b>${esc(e.c[0])}</p><p><b>ทำไมได้ผล</b>${esc(e.c[1])}</p><p class="use"><b>จรูญรัตนเอาไปใช้</b>${esc(e.c[2])}</p></div>`:''}</div>`;
+const provOrder=Object.keys(PV);
+const fnum=e=>e.followers!=null?e.followers:(()=>{const m=String(e.followersText||'').match(/([\d.]+)\s*(แสน|หมื่น|พัน)?/);if(!m)return 0;return parseFloat(m[1])*({'แสน':1e5,'หมื่น':1e4,'พัน':1e3}[m[2]]||1)})();
+LIB.sort((a,b)=>provOrder.indexOf(a.prov)-provOrder.indexOf(b.prov)||fnum(b)-fnum(a));
+$('lib').innerHTML=LIB.map(libCard).join('');
+const pc={};LIB.forEach(e=>pc[e.prov]=(pc[e.prov]||0)+1);
+$('libf').innerHTML=`<button type="button" data-p="all" aria-pressed="true">ทั้งหมด ${LIB.length}</button>`+provOrder.filter(p=>pc[p]).map(p=>`<button type="button" data-p="${p}" aria-pressed="false">${PV[p]} ${pc[p]}</button>`).join('')+'<input type="search" id="libq" placeholder="ค้นชื่อเพจหรืออำเภอ" aria-label="ค้นหาเพจ">';
+let lp='all';const libApply=()=>{const q=($('libq').value||'').trim().toLowerCase();let n=0;document.querySelectorAll('#lib .lc').forEach(c=>{const ok=(lp==='all'||c.dataset.p===lp)&&(!q||c.dataset.s.includes(q));c.hidden=!ok;if(ok)n++});$('libcount').textContent=`แสดง ${n} เพจ`};
+$('libf').addEventListener('click',e=>{const b=e.target.closest('button[data-p]');if(!b)return;lp=b.dataset.p;$('libf').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));libApply()});
+$('libq').addEventListener('input',libApply);libApply();
+
+/* ---------- calendar filter ---------- */
+$('calf').addEventListener('click',e=>{const b=e.target.closest('button[data-f]');if(!b)return;$('calf').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelectorAll('#cal .c').forEach(c=>c.hidden=!(b.dataset.f==='all'||c.dataset.k===b.dataset.f))});
+
+/* ---------- highlights ---------- */
+const HL=/(฿\s?\d[\d,.]*(?:\s?ถึง\s?(?:฿\s?)?\d[\d,.]*)?(?:\s?ต่อ(?:เดือน|วัน|คน|แชท|วิว))?|\d[\d,.]*\s?(?:ถึง\s?\d[\d,.]*\s?)?(?:ล้าน|แสน|หมื่น|พัน)?\s?(?:วิว|คน|แชท|%|เท่า))/g;
+document.querySelectorAll('.topic .body').forEach(body=>{const w=document.createTreeWalker(body,NodeFilter.SHOW_TEXT,{acceptNode:n=>{const p=n.parentElement;if(!p||p.closest('.copy,table,.cost,button,mark,a,.todo,.sell,.svc,.styles,.lib,h3,h4,.gantt,.clip,.kn,.lib-f,.wk,.cal,.pill,.note,input,.boxes')||!p.closest('p,li,.howto,.ins,.les,.lead'))return NodeFilter.FILTER_REJECT;HL.lastIndex=0;return HL.test(n.nodeValue)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT}});const ns=[];while(w.nextNode())ns.push(w.currentNode);ns.forEach(n=>{const sp=document.createElement('span');sp.innerHTML=esc(n.nodeValue).replace(HL,'<mark>$1</mark>');n.replaceWith(...sp.childNodes)})});
+
+show();
+}
+</script>
+</body>
+</html>
