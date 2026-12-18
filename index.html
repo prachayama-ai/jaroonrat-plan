@@ -276,6 +276,10 @@ mark{background:linear-gradient(transparent 52%,light-dark(#ffd76a,#7a5a0c) 52%)
 @media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 10px;padding-inline-start:8.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute);font-weight:600}.stack td:empty{display:none}}
 
 /* v4 */
+.styles .st:first-child{grid-column:span 2;aspect-ratio:auto;min-height:100%}
+.styles .st .stl{position:absolute;inset:0;z-index:1}
+.styles .st .t{pointer-events:none}.styles .st .t a{pointer-events:auto}
+.styles .st .bd,.styles .st .cd{z-index:2}
 .heroph{margin:0;border-radius:18px;overflow:hidden;position:relative;align-self:center}
 .heroph img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
 .heroph figcaption{position:absolute;left:10px;bottom:10px;background:rgba(0,0,0,.62);color:#fff;font-size:13px;padding:3px 10px;border-radius:7px}
@@ -520,7 +524,7 @@ body.at-must .mustfab{display:none}
    <p class="note" style="margin-top:8px">หมายเหตุ: โพสต์ส่งมอบบ้านหลังนี้ระบุชื่อทีมงานก่อสร้างและช่างบิวท์อินอื่นร่วมด้วย ก่อนใช้เป็นผลงานในคลิปหรือโฆษณา ให้เจ้าของยืนยันว่าเป็นงานที่จรูญรัตนรับผิดชอบ</p>
   </div>
   <div class="sec"><h3>แบบบ้านที่รับสร้าง</h3>
-   <p class="lead">จัดแบบบ้านเป็นชุดพร้อมรหัส ใช้ทั้งในอัลบั้มแคตตาล็อก ในคลิป และในบอทตอบแชท ลูกค้าเห็นแบบที่ชอบแล้วพิมพ์รหัสถามได้ทันที ใบแรกเป็นผลงานจริงของจรูญรัตน อีก 5 ใบเป็นรูปบ้านจริงจากเพจรับสร้างบ้านอื่น เลือกมาเป็นตัวอย่างสไตล์ที่คนนิยมและได้ยอดวิวสูง ทุกใบมีชื่อเพจที่มาของภาพ ใช้คุยกับเจ้าของว่ารับทำสไตล์ไหน ไม่ใช่รูปสำหรับลงเพจ</p>
+   <p class="lead">จัดแบบบ้านเป็นชุดพร้อมรหัส ใช้ทั้งในอัลบั้มแคตตาล็อก ในคลิป และในบอทตอบแชท ลูกค้าเห็นแบบที่ชอบแล้วพิมพ์รหัสถามได้ทันที ใบแรกเป็นผลงานจริงของจรูญรัตน อีก 7 ใบเป็นรูปบ้านจริงที่สวยและเป็นที่นิยม จากเว็บไซต์บ้านและสวน ครบทุกสไตล์รวมถึงไทยประยุกต์ใต้ถุนสูง ทุกใบมีชื่อและลิงก์เว็บที่มา ใช้คุยกับเจ้าของว่ารับทำสไตล์ไหน ไม่ใช่รูปสำหรับลงเพจ</p>
    <div class="styles" id="styles"></div>
   </div>
   <div class="sec"><h3>ลงโพสต์แบบบ้านให้เยอะ คือสิ่งที่เพจขาดมากที่สุด</h3>
@@ -1424,15 +1428,25 @@ let gid=0;
 const sky=(a,b)=>{gid++;return `<defs><linearGradient id="sk${gid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="100%" height="100%" fill="url(#sk${gid})"/>`};
 const SVC=[['HOUSE','รับสร้างบ้าน','บ้านเดี่ยว คสล. ชั้นเดียวและสองชั้น ตามแบบของลูกค้าหรือแบบของบริษัท ดูแลตั้งแต่ตีผังจนส่งมอบ','img/jr_house_wide.jpg','ภาพจริงจากเพจจรูญรัตน'],['RENOVATE','ต่อเติมและรีโนเวท','ต่อเติมห้อง ครัว โรงจอดรถ ยกพื้น เปลี่ยนหลังคา และปรับปรุงบ้านเก่าให้แข็งแรงขึ้น','img/jr_reel_beam.jpg','ภาพหน้างานจริงของจรูญรัตน ยังไม่มีรูปงานต่อเติมที่เสร็จ ขอจากเจ้าของ'],['BUILDING','อาคารพาณิชย์ สำนักงาน โกดัง','งานอาคาร คสล. และโครงเหล็ก สำหรับร้านค้า สำนักงาน และโกดังเก็บของ','img/jr_reel_shore.jpg','ภาพหน้างานจริงของจรูญรัตน ยังไม่มีรูปอาคารที่เสร็จ ขอจากเจ้าของ'],['STRUCTURE','งานโครงสร้าง คสล.','ฐานราก กำแพงกันดิน และงานคอนกรีตขนาดใหญ่ รวมถึงงานริมลำน้ำ','img/jr_site_river2.jpg','ภาพจริงจากเพจจรูญรัตน'],['ROAD','งานถนนและลานคอนกรีต','ถนนคอนกรีตในหมู่บ้านและในโครงการ ลานจอดรถ และทางเข้าบ้าน','img/jr_reel_fill.jpg','ภาพจริงจากคลิปบดอัดถนนบนเพจจรูญรัตน'],['SITE WORK','ถมดิน ปรับพื้นที่ ขุด บดอัด','ถมดินพร้อมบดอัด ขุดสระ ขุดลอก เคลียร์พื้นที่ มีรถขุดหลายขนาด','img/jr_excavator.jpg','ภาพจากโพสต์บริการรถขุดบนเพจ']];
 $('svc').innerHTML=SVC.map(([t,h,d,im,src])=>`<div class="sv"><img src="${im}" alt="${esc(h)}" loading="lazy"><div class="t"><span class="tag">${t}</span><h3>${esc(h)}</h3><p>${esc(d)}</p><small>${esc(src)}</small></div></div>`).join('');
+const SRC={
+ modern:['BL','https://www.baanlaesuan.com/370129/houses/modern-single-storey-houses/'],
+ muji:['BL','https://www.baanlaesuan.com/174221/houses/muji_house/'],
+ nordic:['BL','https://www.baanlaesuan.com/326193/houses/provincial-nordic-house/'],
+ hip:['BL','https://www.baanlaesuan.com/356702/houses/hip-roof-houses/'],
+ thai:['BL','https://www.baanlaesuan.com/109454/houses/thai-modern-2/'],
+ two:['BL','https://www.baanlaesuan.com/175379/houses/box-house-2/'],
+ court:['BL','https://www.baanlaesuan.com/189391/houses/modern_storey_house-3/']};
 const ST=[
- ['JR-101','บ้านชั้นเดียวโทนไม้ หน้าต่างโค้งและวงกลม','ผลงานจริง 3 ห้องนอน 2 ห้องน้ำ ห้องแต่งตัว ระเบียงหน้าบ้าน งบเริ่มต้น 1.4 ถึง 1.8 ล้านบาท ไม่รวมบิวท์อิน','img/jr_a_front2.jpg',''],
- ['','มินิมอลชั้นเดียว หลังคาจั่ว','ผนังขาวคู่ไม้ หน้าต่างวงกลม ระเบียงหน้าบ้าน เป็นสไตล์ที่ใกล้กับผลงานของจรูญรัตนที่สุด','img/ref_home888_minimal.jpg','home888'],
- ['','มูจิมินิมอล 2 ชั้น','จั่วสูง กระจกบานใหญ่ โทนขาวเทาคู่ไม้ คลิปพาชมบ้านแบบนี้ได้ 7.3 แสนวิว','img/ref_home888_muji2.jpg','home888'],
- ['','นอร์ดิก จั่วสูงชัน','หลังคาจั่วแหลม ผนังขาวคู่ไม้ระแนงแนวตั้ง หน้าต่างสูง ภาพจากเพจในภาคตะวันออก','img/ref_nathum_nordic.jpg','nathum'],
- ['','คอนเทมโพรารี ปั้นหยาชั้นเดียว','หลังคาปั้นหยากันฝน ผนังเรียบตัดไม้ หน้าต่างวงกลม เหมาะกับฝนภาคเหนือ','img/ref_gp_contemporary.jpg','gphome'],
- ['','โมเดิร์นคลาสสิก ผนังหิน','หลังคาปั้นหยา เสาหน้าบ้านกรุหิน ระเบียงกว้าง','img/ref_maipa_modern.jpg','maipa']];
-$('styles').innerHTML=ST.map(([c,h,d,im,src])=>{const p=src&&P[src];return `<div class="st"><img src="${im}" alt="${esc(h)}" loading="lazy"><span class="bd${src?' il':''}">${src?'ตัวอย่างสไตล์จากเพจอื่น':'ผลงานจริงจรูญรัตน'}</span>${c?`<span class="cd">${c}</span>`:''}<div class="t"><b>${esc(h)}</b><p>${esc(d)}</p>${p?`<a class="src" href="${esc(p[2])}" target="_blank" rel="noopener">ภาพจาก ${esc(p[0])}</a>`:''}</div></div>`}).join('');
-$('styles').insertAdjacentHTML('afterend','<p class="note" style="margin-top:10px">หมายเหตุ: ภาพสไตล์ 5 ใบเป็นบ้านที่เพจอื่นสร้าง ใช้คุยกับเจ้าของว่ารับทำสไตล์ไหน และเป็นแนวทางการถ่ายรูป ห้ามนำไปลงในเพจจรูญรัตน เมื่อสร้างสไตล์ไหนเสร็จ ให้ถ่ายรูปจริงมาแทน แล้วตั้งรหัส JR-102 เป็นต้นไป พร้อมขนาด จำนวนห้อง และราคาเริ่มต้น</p>');
+ ['JR-101','บ้านชั้นเดียวโทนไม้ หน้าต่างโค้งและวงกลม','ผลงานจริงของจรูญรัตน 3 ห้องนอน 2 ห้องน้ำ ห้องแต่งตัว ระเบียงหน้าบ้าน งบเริ่มต้น 1.4 ถึง 1.8 ล้านบาท ไม่รวมบิวท์อิน','img/jr_a_front2.jpg',''],
+ ['','โมเดิร์นชั้นเดียว','เส้นสายเรียบ กระจกบานใหญ่ หลังคาจั่วต่ำ เปิดรับวิวสวน','img/ext_modern.jpg','modern'],
+ ['','มินิมอล มูจิ','ทรงจั่วเรียบง่าย ผนังไม้ ชานบ้านกว้าง โทนสีธรรมชาติ','img/ext_muji.jpg','muji'],
+ ['','นอร์ดิก','หลังคาจั่วสูงชัน สีขาวทั้งหลัง หน้าต่างสูง บ้านหลังเล็กในต่างจังหวัด','img/ext_nordic.jpg','nordic'],
+ ['','บ้านไม้หลังคาปั้นหยา','หลังคาปั้นหยาคุ้มแดดคุ้มฝน ชายคายื่น โครงไม้ เหมาะกับฝนภาคเหนือ','img/ext_hiproof.jpg','hip'],
+ ['','ไทยประยุกต์ ใต้ถุนสูง','ยกใต้ถุนโล่งรับลมและหนีน้ำ ใช้ใต้ถุนเป็นพื้นที่นั่งเล่น กลิ่นอายไทยร่วมสมัย','img/ext_thai.jpg','thai'],
+ ['','โมเดิร์น 2 ชั้น','ทรงกล่อง ระเบียงกระจก ผนังไม้ตัดสีขาวเทา','img/ext_two.jpg','two'],
+ ['','บ้านชั้นเดียว มีสวนกลางบ้าน','ล้อมคอร์ทสวนไว้กลางบ้าน ทุกห้องเห็นสีเขียว ได้แสงและลม','img/ext_court.jpg','court']];
+$('styles').innerHTML=ST.map(([c,h,d,im,src])=>{const p=src&&SRC[src];return `<div class="st">${p?`<a class="stl" href="${esc(p[1])}" target="_blank" rel="noopener" aria-label="ดูต้นฉบับ ${esc(h)}"></a>`:''}<img src="${im}" alt="${esc(h)}" loading="lazy"><span class="bd${src?' il':''}">${src?'ตัวอย่างสไตล์ ไม่ใช่ผลงานจรูญรัตน':'ผลงานจริงจรูญรัตน'}</span>${c?`<span class="cd">${c}</span>`:''}<div class="t"><b>${esc(h)}</b><p>${esc(d)}</p>${p?`<a class="src" href="${esc(p[1])}" target="_blank" rel="noopener">ภาพจาก ${p[0]==='BL'?'บ้านและสวน (baanlaesuan.com)':esc(p[0])}</a>`:''}</div></div>`}).join('');
+$('styles').insertAdjacentHTML('afterend','<p class="note" style="margin-top:10px">หมายเหตุ: ภาพสไตล์ 7 ใบเป็นบ้านจริงจากบทความในเว็บไซต์บ้านและสวน กดที่ชื่อแหล่งที่มาใต้ภาพเพื่อดูบทความต้นฉบับ ใช้คุยกับเจ้าของว่ารับทำสไตล์ไหน และเป็นแนวทางถ่ายรูปบ้าน ห้ามนำภาพไปลงในเพจจรูญรัตน เพราะเป็นลิขสิทธิ์ของเว็บต้นฉบับ เมื่อสร้างสไตล์ไหนเสร็จ ให้ถ่ายรูปจริงมาแทน แล้วตั้งรหัส JR-102 เป็นต้นไป พร้อมขนาด จำนวนห้อง และราคาเริ่มต้น</p>');
 
 const HXR=(id,a)=>{$(id).innerHTML=a.map(([f,r,v,pg,l])=>`<a href="${reel(r)}" target="_blank" rel="noopener"><div class="im"><img src="img/${esc(f)}.jpg" alt="ภาพปกคลิปของ ${esc(pg)}" loading="lazy" width="270" height="480"><span>▶ ${fmt(v)}</span></div><b>${esc(l)}</b><small>${esc(pg)}</small></a>`).join('')};
 HXR('hxhouse',[["lib_cm_viriyotha_1", "1503852374976937", 70000, "วิริโยธา - รับสร้างบ้าน รีโนเวทบ้าน บ้านโครงการ", "บ้าน 2 ชั้นคอนเทมโพรารี บอกราคาในพาดหัว"], ["lib_lp_phacharakhun_1", "1741158760335775", 46000, "บริษัท พชรคุณการก่อสร้าง รับสร้างบ้านทั่วภาคเหนือ เชียงใหม่ ลำปาง ครบวงจร", "บ้านชั้นเดียวมินิมอล บอกสไตล์ชัด"], ["lib_pr_bannerhome_1", "4090636737905828", 82000, "รับสร้างบ้าน Banner Home", "บ้าน 4 ห้องนอน 3 ห้องน้ำ"], ["lib_cr_tphouse_1", "1111725565147471", 36000, "รับสร้างบ้านเชียงราย พะเยา ช่างบลู", "ส่งมอบบ้านพร้อมรหัสแบบ"], ["lib_lp_95lampang_1", "1120977187426988", 11000, "รับสร้างบ้านลำปาง ภาคเหนือ บริษัท ไนน์ตี้ไฟว์ คอนสตรัคชั่น ลำปาง จำกัด", "บ้านงบ 6.5 แสน"], ["lib_cm_khongpao_1", "302617442875856", 17000, "Khongpaopipat Co.,Ltd รับสร้างบ้านเชียงใหม่ ลำพูน", "บ้านโมเดิร์นอาหรับ 3 ห้องนอน"]]);
